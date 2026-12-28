@@ -1,0 +1,13 @@
+name = "Every Compat (Stone Zone)"
+filename = "stonezone-1.21-2.11.23-fabric.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/uYwn8IP5/versions/kCgn0qJQ/stonezone-1.21-2.11.23-fabric.jar"
+hash-format = "sha512"
+hash = "bdd4dc8cc17591c02f97c1d83d6766df2feb492c48527bca75f9a31eed68f59e23de9925204a557f9ef649f4edca8f7217bc6fa736be62f2890af5fbddc85006"
+
+[update.modrinth]
+mod-id = "uYwn8IP5"
+version = "kCgn0qJQ"

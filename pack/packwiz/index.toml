@@ -195,6 +195,11 @@ hash = "a860eb0d6061336725862b127f682e6d48f736793e74403dda0cb4ff5d4db14a"
 metafile = true
 
 [[files]]
+file = "mods/every-compat.pw.toml"
+hash = "0a67c794cd8fcdfda51365d55bd3607127cf22b40658faeff4a18ce0ce8761e1"
+metafile = true
+
+[[files]]
 file = "mods/exposure.pw.toml"
 hash = "b4c162fef359ecfe4ca54eafe8097e3974e50bede2006ca4026fef35718ef80d"
 metafile = true
@@ -626,6 +631,11 @@ metafile = true
 [[files]]
 file = "mods/spuds-shops.pw.toml"
 hash = "f58be9fc28c0b854afec0a5d83aa5e126016b6dd9d741f9055b1540df8b1276d"
+metafile = true
+
+[[files]]
+file = "mods/stone-zone.pw.toml"
+hash = "4eec9e5f0ee9bccb1d77e756bd0735c6c564e5b0776e5ad4c04dac2d9ff2bf22"
 metafile = true
 
 [[files]]

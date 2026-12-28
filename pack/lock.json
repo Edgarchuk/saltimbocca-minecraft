@@ -787,6 +787,26 @@
       "root": true
     },
     {
+      "path": "mods/everycomp-1.21-2.11.66-fabric.jar",
+      "slug": "every-compat",
+      "name": "Every Compat (Wood Good)",
+      "project-id": "eiktJyw1",
+      "version-id": "5QwroQ8N",
+      "version": "1.21-2.11.66",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "9bfbe3449bfbce1610d3ebeda1eb6ba97dc1640f",
+        "sha512": "02c566cf66b0bdbab4be3a83d2b6e5da573cd3dfecdd50627a16c8472aba86cf3a67f469bb6df478304525bf7ceefff2e0747870ac13be99609f2d7ee1986009"
+      },
+      "url": "https://cdn.modrinth.com/data/eiktJyw1/versions/5QwroQ8N/everycomp-1.21-2.11.66-fabric.jar",
+      "size": 2358406,
+      "root": true
+    },
+    {
       "path": "mods/exposure-fabric-1.21.1-1.9.21.jar",
       "slug": "exposure",
       "name": "Exposure",
@@ -2518,6 +2538,26 @@
       },
       "url": "https://cdn.modrinth.com/data/sHFbDnFN/versions/E9OkDfuk/spuds-shops-1.21.1-1.9.0.jar",
       "size": 1037914,
+      "root": true
+    },
+    {
+      "path": "mods/stonezone-1.21-2.11.23-fabric.jar",
+      "slug": "stone-zone",
+      "name": "Every Compat (Stone Zone)",
+      "project-id": "uYwn8IP5",
+      "version-id": "kCgn0qJQ",
+      "version": "1.21-2.11.23",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "bdd4dc8cc17591c02f97c1d83d6766df2feb492c48527bca75f9a31eed68f59e23de9925204a557f9ef649f4edca8f7217bc6fa736be62f2890af5fbddc85006",
+        "sha1": "dee29423b7bd12cd39165bcfe7e0411a8fdce6e5"
+      },
+      "url": "https://cdn.modrinth.com/data/uYwn8IP5/versions/kCgn0qJQ/stonezone-1.21-2.11.23-fabric.jar",
+      "size": 825966,
       "root": true
     },
     {
