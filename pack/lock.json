@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.14-pilot",
+  "version": "0.1.15-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "files": [
@@ -455,26 +455,6 @@
       "url": "https://cdn.modrinth.com/data/ilvNBzFn/versions/8Ci3W6fL/critical_strike-fabric-1.0.4%2B1.21.1.jar",
       "size": 157796,
       "root": false
-    },
-    {
-      "path": "mods/diegesis-fabric-1.21.1-1.0.0-beta.35.jar",
-      "slug": "diegesis-api",
-      "name": "Diegesis",
-      "project-id": "pyljrXOa",
-      "version-id": "AEFjh7LT",
-      "version": "1.0.0-beta.35+1.21.1-fabric",
-      "channel": "beta",
-      "sides": [
-        "client",
-        "server"
-      ],
-      "hashes": {
-        "sha1": "ba680ba4824a7ebb3174b596cb99df205512ccaa",
-        "sha512": "e4c3d46eebd433104ae1f6a752a51a5aed708aeb3fdfb48cb20192449ca4df66b29242773eddd22c03d3cb30984ecf214a15d367bf55d08c27147f86169d33fc"
-      },
-      "url": "https://cdn.modrinth.com/data/pyljrXOa/versions/AEFjh7LT/diegesis-fabric-1.21.1-1.0.0-beta.35.jar",
-      "size": 2164607,
-      "root": true
     },
     {
       "path": "mods/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
@@ -982,26 +962,6 @@
       "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar",
       "size": 669054,
       "root": false
-    },
-    {
-      "path": "mods/handson_letsdo-fabric-1.21.1-1.4.0.jar",
-      "slug": "handson-letsdo",
-      "name": "Hands-On Let's Do",
-      "project-id": "NQ7Q28qp",
-      "version-id": "7k0a2fF1",
-      "version": "1.4.0+1.21.1-fabric",
-      "channel": "release",
-      "sides": [
-        "client",
-        "server"
-      ],
-      "hashes": {
-        "sha512": "8188d18df8edeb71f60b86d1fb91bffef57a9c4a9e1df2ef62ad0b7f2d5afcb6709c92ca6875ec9b797af613f88fc73b0ee8513d36a0025684bce3918cb8f1c6",
-        "sha1": "b16d9b4374896e44bfeb10b6ceeaf48fbe3129b1"
-      },
-      "url": "https://cdn.modrinth.com/data/NQ7Q28qp/versions/7k0a2fF1/handson_letsdo-fabric-1.21.1-1.4.0.jar",
-      "size": 1372714,
-      "root": true
     },
     {
       "path": "mods/ImmediatelyFast-Fabric-1.6.16+1.21.1.jar",

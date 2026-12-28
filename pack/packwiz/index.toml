@@ -111,11 +111,6 @@ hash = "2cfb669d5ce2e4f3f4404e3d6363e3cb1c6ab2d0cf935a71bd61b7457b47a2ac"
 metafile = true
 
 [[files]]
-file = "mods/diegesis-api.pw.toml"
-hash = "886bf00d074fb0a041cbad2080262e5d12981a839979f144d6ef924768ea5733"
-metafile = true
-
-[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "bc63a699daab301de8326de417e4cb373e8d6a27939117fc4494f05cff855e47"
 metafile = true
@@ -228,11 +223,6 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "81159c44cd5641a852d9877888c9433a1dfa180f6dd80f7d5b832466bd82c2e0"
-metafile = true
-
-[[files]]
-file = "mods/handson-letsdo.pw.toml"
-hash = "fdfb3f7cf402df75a5f694001e7658ad899b1d66777560204448d8317106407e"
 metafile = true
 
 [[files]]

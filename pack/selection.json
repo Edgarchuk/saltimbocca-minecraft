@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.14-pilot",
+  "version": "0.1.15-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "side-overrides": {
@@ -90,8 +90,6 @@
       "LNE Archers": "FPA041Ug",
       "LNE Rogues": "QGSMkXu2",
       "Farm & Charm": "Si1XB1sv",
-      "Hands-On Let's Do": "7k0a2fF1",
-      "Diegesis API": "AEFjh7LT",
       "Spud's Shops": "E9OkDfuk",
       "Corn Expansion": "gluadd4G",
       "Bakery Compat": "glNI0nRE",

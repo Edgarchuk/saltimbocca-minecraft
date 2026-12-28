@@ -1,14 +1,18 @@
-# Saltimbocca Vanilla+ 0.1.14-pilot
+# Saltimbocca Vanilla+ 0.1.15-pilot
 
-Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. [Примечания к выпуску](../release-notes/v0.1.14-pilot.md) · [Выпуск и автообновление](deploy/README.md).
+Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. [Примечания к выпуску](../release-notes/v0.1.15-pilot.md) · [Выпуск и автообновление](deploy/README.md).
 
-## Изменения в 0.1.14-pilot
+## Изменения в 0.1.15-pilot
+
+Hands-On Let’s Do и его зависимость Diegesis API удалены с клиента и сервера. Кухонные станции работают как в исходных модах Let’s Do.
+
+Собрать локально: `python3 pack/build.py`. Архивы: `dist/saltimbocca-0.1.15-pilot.mrpack` и `dist/saltimbocca-0.1.15-pilot-server.zip`. Для серверного архива с Idle Pregen 0.3.0 передайте `--pregen-jar /путь/к/saltimbocca-player-pregen-0.3.0.jar`. Для основного сервера используйте штатное автообновление из GitHub Releases.
+
+## Предыдущий выпуск 0.1.14-pilot
 
 Добавлены все 15 проектов [YUNG’s](https://modrinth.com/user/YUNGNICKYOUNG) с этим названием и файлами для Fabric 1.21.1: Menu Tweaks — только клиент; Cave Biomes с TerraBlender и YUNG’s API — обе стороны; 12 остальных модулей генерации — только выделенный сервер. Better Caves закреплён на 3.1.6: файл 3.1.7 опубликован как `-dev.jar`. Tectonic и Epic Structures сохранены.
 
 На сервер добавлен [неофициальный порт Let’s Do Addon: Structures 1.7.2](https://www.curseforge.com/minecraft/mc-mods/lets-do-addon-structures-unofficial/files/9329900) для Fabric 1.21.1. [Оригинал](https://modrinth.com/datapack/lets-do-addon-structures) не имеет файла для 1.21.1. Порт использует уже установленные Meadow, Vinery и BloomingNature; его JAR не нужен клиентам при подключении к серверу. Модули с пометкой «только сервер» не устанавливаются в клиентский профиль из `.mrpack` и не действуют в одиночной игре из этого профиля.
-
-Собрать локально: `python3 pack/build.py`. Архивы: `dist/saltimbocca-0.1.14-pilot.mrpack` и `dist/saltimbocca-0.1.14-pilot-server.zip`. Для серверного архива с Idle Pregen 0.3.0 передайте `--pregen-jar /путь/к/saltimbocca-player-pregen-0.3.0.jar`. Для основного сервера используйте штатное автообновление из GitHub Releases.
 
 ## Предыдущий выпуск 0.1.13-pilot
 
