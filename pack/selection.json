@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.13-pilot-test.1",
+  "version": "0.1.13-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "side-overrides": {
@@ -42,7 +42,6 @@
       "Elder Scrolls Core": "4F6T7K82",
       "Artifacts": "cTss6Iq4",
       "Lootr": "YEKG3CzF",
-      "Villager Quests & Companions": "daoqhyDk",
       "Exposure": "V8jUhCBa",
       "AppleSkin": "b5ZiCjAr",
       "Final Breath": "8p9g1jWl",

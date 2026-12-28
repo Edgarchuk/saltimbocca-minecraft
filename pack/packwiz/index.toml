@@ -416,11 +416,6 @@ hash = "99ebcc0e53d52ebd9a6229ca947855cfadddb17020fa6af57fa9095e3490fd18"
 metafile = true
 
 [[files]]
-file = "mods/mebahels-rpg-villager-quests-and-companions.pw.toml"
-hash = "9edc31f42c4de02a70dc9f81427989dc873adaa186c8802b994e0d0a03701b1b"
-metafile = true
-
-[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "47cae19d8b880293660f9e0bb7c30b34f65a0bcebec728857c5ac765b4000d96"
 metafile = true

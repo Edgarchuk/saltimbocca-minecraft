@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.13-pilot-test.1",
+  "version": "0.1.13-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "files": [
@@ -1714,26 +1714,6 @@
       },
       "url": "https://cdn.modrinth.com/data/HZwC68Ys/versions/4F6T7K82/mebahel-elder-scrolls-core-1.4.7-fabric-1.21.1.jar",
       "size": 3077582,
-      "root": true
-    },
-    {
-      "path": "mods/mebahel-rpg-quest-5.1.2-fabric-1.21.1.jar",
-      "slug": "mebahels-rpg-villager-quests-and-companions",
-      "name": "Mebahel's RPG - Villager Quests and Companions",
-      "project-id": "jNqtpcJu",
-      "version-id": "daoqhyDk",
-      "version": "5.1.2-fabric-1.21.1",
-      "channel": "release",
-      "sides": [
-        "client",
-        "server"
-      ],
-      "hashes": {
-        "sha1": "289fdddc23f1ceceb8903986b190d89f0c324b16",
-        "sha512": "283833ee0d842febe3a30ed7519589b6224adde9d4f9c145295e2a3a70608eccf2801288054c3f5cb6e161238468459b7fbddf7f2178ac005d94f243a8f0d66a"
-      },
-      "url": "https://cdn.modrinth.com/data/jNqtpcJu/versions/daoqhyDk/mebahel-rpg-quest-5.1.2-fabric-1.21.1.jar",
-      "size": 4244589,
       "root": true
     },
     {
