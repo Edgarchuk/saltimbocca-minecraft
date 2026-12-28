@@ -50,6 +50,11 @@ hash = "a17c498d9f45287fdefb2a07c382b06dbeb94235e36d538dc811e3d2ad9ffb9d"
 metafile = true
 
 [[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "90e0164fe6a3a5946fd923095e94e7248f81aa38cb165252341979e5ba9bd479"
+metafile = true
+
+[[files]]
 file = "mods/azurelib.pw.toml"
 hash = "3a7b7ac13cd57a86a1837a2e778789eead196a556e24a5be7557c8327db446db"
 metafile = true
@@ -82,6 +87,11 @@ metafile = true
 [[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "dfe46032ff7b6306fc2c354d53d3e8f225f76123408866dec94d7988678a6beb"
+metafile = true
+
+[[files]]
+file = "mods/chipped.pw.toml"
+hash = "f6cd7ef4afd051ff4661b1110d0597ae91459945cd066544f28052eb667edfb0"
 metafile = true
 
 [[files]]
@@ -227,6 +237,11 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "81159c44cd5641a852d9877888c9433a1dfa180f6dd80f7d5b832466bd82c2e0"
+metafile = true
+
+[[files]]
+file = "mods/illager-invasion.pw.toml"
+hash = "7b60761f2dfb3c59cc23fce8ddc8f9c20d638a1dea877cf7bb41522fbcaaa142"
 metafile = true
 
 [[files]]
@@ -390,6 +405,11 @@ hash = "f3a41417b3fe1a8c5eaedf333e84d7ec21f0e48ef809004aa4de2a6e829f9ca8"
 metafile = true
 
 [[files]]
+file = "mods/loot-n-explore.pw.toml"
+hash = "2d1de8c4e5f11f16364818be324f0220bc56ebdc4fe163dbe44d8d83749c610b"
+metafile = true
+
+[[files]]
 file = "mods/lootr.pw.toml"
 hash = "c993ba1034b6606ed4e95cf259161f1c2b688e416f44f0034d529c0f3d017280"
 metafile = true
@@ -402,11 +422,6 @@ metafile = true
 [[files]]
 file = "mods/mebahels-api.pw.toml"
 hash = "65793ee7ae02f4cc97dde5fffbd6ed3c9e6620b576accc4b9bc5252cea16b1dd"
-metafile = true
-
-[[files]]
-file = "mods/mebahels-creatures-draugr.pw.toml"
-hash = "2a2b113b06bdcb73e20871f134283216d00461b1849874b65781d345135d0915"
 metafile = true
 
 [[files]]
@@ -485,6 +500,11 @@ hash = "5123eea5b4e94f45d1185641cf7ac44e8b6ca77d4d6b76c8422ccf44fda04e9a"
 metafile = true
 
 [[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "129f5bb8a27ce5aec0e2a9d869ee166388bad250b76026567009c5864c8e92d2"
+metafile = true
+
+[[files]]
 file = "mods/ranged-weapon-api.pw.toml"
 hash = "3481d995a1dc001d83eb3d6cada2a491d64b34095e1ebe5d08651b42177b7fed"
 metafile = true
@@ -492,6 +512,11 @@ metafile = true
 [[files]]
 file = "mods/relics-rpg.pw.toml"
 hash = "d905011d6946665cb45a53997139b7578abf65c94d4fdc157db853964f560d29"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "d5585aeedf7e26bb9ead7b08a30e98f34aebafcfcb17029f87acad11b3571d10"
 metafile = true
 
 [[files]]

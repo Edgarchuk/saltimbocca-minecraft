@@ -1,0 +1,13 @@
+name = "Loot & Explore"
+filename = "loot_n_explore-fabric-1.1.3+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/GxOv67AE/versions/GxGK9GI0/loot_n_explore-fabric-1.1.3%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "100e1a22f0cb9aaec8528d484919ba803a8b979222db55921a3972add36e86450131893bbc5d9a60e0723b3baea98225d370828984dd7d7ab1e4e70578e69395"
+
+[update.modrinth]
+mod-id = "GxOv67AE"
+version = "GxGK9GI0"

@@ -1,9 +1,10 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.16-pilot",
+  "version": "0.1.17-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "side-overrides": {
+    "athena-ctm": ["client", "server"],
     "biolith": ["client", "server"],
     "lithostitched": ["client", "server"],
     "path-exponential": ["client", "server"],
@@ -62,7 +63,8 @@
       "Let's Do Foundation": "VeHYvair",
       "Moonlight Lib": "wummQGeJ",
       "Skill Tree": "DW1WcXvI",
-      "Draugr Invasion": "1am31JbC",
+      "Loot & Explore": "GxGK9GI0",
+      "Illager Invasion": "rfLsSsrL",
       "Elder Scrolls Core": "4F6T7K82",
       "Artifacts": "cTss6Iq4",
       "Lootr": "YEKG3CzF",
