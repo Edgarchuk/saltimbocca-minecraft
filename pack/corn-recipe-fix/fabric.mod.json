@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "saltimbocca_corn_recipe_fix",
+  "version": "1.0.0",
+  "name": "Saltimbocca: Corn Recipe Fix",
+  "description": "Skip only the empty cutting board recipe in Corn Expansion 1.3.1.",
+  "depends": {
+    "minecraft": "1.21.1",
+    "cornexpansion": "1.3.1",
+    "fabric-resource-conditions-api-v1": "*"
+  }
+}

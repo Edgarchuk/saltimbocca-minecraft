@@ -149,13 +149,13 @@ def resolve(sel):
     return {**{k: sel[k] for k in ('name', 'version', 'minecraft', 'fabric-loader')}, 'files': files}
 
 
-def zip_create(path, entries):
-    with zipfile.ZipFile(path, 'w', compression=zipfile.ZIP_DEFLATED) as z:
+def zip_create(path, entries, compression=zipfile.ZIP_DEFLATED):
+    with zipfile.ZipFile(path, 'w', compression=compression) as z:
         for name, data, mode in sorted(entries):
             zi = zipfile.ZipInfo(name, (1980, 1, 1, 0, 0, 0))
             zi.external_attr = (0o100000 | mode) << 16
             zi.create_system = 3
-            zi.compress_type = zipfile.ZIP_DEFLATED
+            zi.compress_type = compression
             z.writestr(zi, data)
 
 
@@ -193,6 +193,15 @@ version = {q(f['version-id'])}
         path = f"{folder}/{f['slug']}.pw.toml"
         (editable / path).write_text(text, encoding='utf-8')
         tracked.append((path, sha256(text.encode()), True))
+    # Keep the Packwiz hash independent of zlib. This data-only mod also covers singleplayer.
+    if not any(f['version-id'] == 'gluadd4G' for f in mods):
+        raise ValueError('Recheck the empty polenta recipe before changing Corn Expansion')
+    fix = ROOT / 'corn-recipe-fix'
+    fix_path = 'mods/saltimbocca-corn-recipe-fix.jar'
+    zip_create(editable / fix_path, [(p.relative_to(fix).as_posix(), p.read_bytes(), 0o644)
+                                     for p in fix.rglob('*.json')], compression=zipfile.ZIP_STORED)
+    fix_data = (editable / fix_path).read_bytes()
+    tracked.append((fix_path, sha256(fix_data), False))
     cfgs, client_cfgs, server_cfgs = [], [], []
     for f in sorted(OVERRIDES.rglob('*')):
         if f.is_file():
@@ -234,11 +243,12 @@ fabric = {q(lock['fabric-loader'])}
                      for f in mods if f.get('source') != 'curseforge']}
     prefix = 'saltimbocca-' + lock['version']
     zip_create(dist / (prefix + '.mrpack'), [('modrinth.index.json', json.dumps(idx, ensure_ascii=False, indent=2).encode(), 0o644)] +
+               [('overrides/' + fix_path, fix_data, 0o644)] +
                [('overrides/' + p, data, mode) for p, data, mode in cfgs] +
                [('client-overrides/' + p, data, mode) for p, data, mode in client_cfgs] +
                [('server-overrides/' + p, data, mode) for p, data, mode in server_cfgs])
     server = ROOT / 'server'
-    local_mods = []
+    local_mods = [('local-mods/' + Path(fix_path).name, fix_data, 0o644)]
     if pregen_jar is not None:
         metadata = read_json(ROOT / 'player-pregen' / 'fabric.mod.json')
         with zipfile.ZipFile(pregen_jar) as jar:

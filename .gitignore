@@ -3,5 +3,7 @@
 __pycache__/
 *.py[cod]
 *.jar
+# First-party, reproducible resource mod included in the Packwiz index.
+!/pack/packwiz/mods/saltimbocca-corn-recipe-fix.jar
 .env*
 .DS_Store

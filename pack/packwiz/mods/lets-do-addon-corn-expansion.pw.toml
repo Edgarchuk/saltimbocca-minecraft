@@ -1,0 +1,13 @@
+name = "[Let's Do Addon] Corn Expansion"
+filename = "cornexpansion-fabric-1.3.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/20p2kirx/versions/gluadd4G/cornexpansion-fabric-1.3.1.jar"
+hash-format = "sha512"
+hash = "85cee187b997eaab4e78a8d9bd1946d06d0046bfd4721ef675036731819bbf4ee3bc70d13b9b5319da93f551433968cfaf43e996a5b6590847abc661bb3abfc1"
+
+[update.modrinth]
+mod-id = "20p2kirx"
+version = "gluadd4G"

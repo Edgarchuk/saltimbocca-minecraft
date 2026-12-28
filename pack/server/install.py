@@ -47,6 +47,10 @@ def main():
     local_mods = sorted((HERE / 'local-mods').glob('saltimbocca-player-pregen-*.jar'))
     if len(local_mods) > 1:
         p.error('Only one Idle Pregen JAR is supported')
+    recipe_fix = HERE / 'local-mods' / 'saltimbocca-corn-recipe-fix.jar'
+    if not recipe_fix.is_file():
+        p.error('Missing Corn Expansion recipe fix; extract the complete pilot test archive')
+    local_mods.append(recipe_fix)
     expected_names = {Path(f['path']).name for f in files} | {f.name for f in local_mods}
     unexpected = [f.name for f in mods.glob('*.jar') if f.name not in expected_names]
     if unexpected:

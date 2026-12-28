@@ -1,6 +1,18 @@
-# Saltimbocca Vanilla+ 0.1.12-pilot
+# Saltimbocca Vanilla+ 0.1.13-pilot-test.1
 
-Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. Это пилот, не постоянный мир.
+Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. Тестовая сборка отдельной ветки; не устанавливать на основной мир и не отправлять в автообновление.
+
+## Тестовый набор
+
+На клиент и сервер добавлены [Hands-On Let’s Do 1.4.0](https://modrinth.com/mod/handson-letsdo/version/7k0a2fF1), обязательный [Diegesis API 1.0.0-beta.35](https://modrinth.com/mod/diegesis-api/version/AEFjh7LT), [Spud’s Shops 1.9.0](https://modrinth.com/mod/spuds-shops/version/E9OkDfuk) и [Corn Expansion 1.3.1](https://modrinth.com/mod/lets-do-addon-corn-expansion/version/gluadd4G). Прежние пины сохранены.
+
+У Corn Expansion пустой `data/cornexpansion/recipe/farm_and_charm/cutting_board_assembly/buttery_polenta.json`. [Ресурсный мод Saltimbocca](corn-recipe-fix) помечает только этот путь условием `fabric:false`. Исходный JAR не меняется, рабочий рецепт `cornexpansion:cutting_board_assembly/buttery_polenta` остаётся единственным рецептом поленты для разделочной доски. Исправление автоматически входит в Packwiz, `.mrpack` и серверный ZIP; при обновлении Corn Expansion его нужно перепроверить.
+
+Собрать локально: `python3 pack/build.py`. Архивы: `dist/saltimbocca-0.1.13-pilot-test.1.mrpack` и `dist/saltimbocca-0.1.13-pilot-test.1-server.zip`. Для серверного архива с Idle Pregen 0.3.0 передайте `--pregen-jar /путь/к/saltimbocca-player-pregen-0.3.0.jar`. Тестовый ZIP не предназначен для релизного автообновления.
+
+На Java 21 локальный сервер со всеми модами дошёл до `Done`, перезагрузил датапаки и сохранил временный мир через `stop`. Без исправления ошибка воспроизводится; с исправлением её нет ни при старте, ни после `reload`. В реестре до и после `reload` найден ровно один ID рецепта поленты для разделочной доски. Несвязанные ошибки рецептов Supplementaries и Witcher остались. Отдельный клиент из `.mrpack` вошёл на `127.0.0.1:25864`; Idle Pregen был на паузе, задач Chunky не было. Механики магазинов и приготовление поленты вручную не проверяли.
+
+## Опубликованный пилот 0.1.12-pilot
 
 - [Клиент для Modrinth App / Prism Launcher](https://github.com/Edgarchuk/saltimbocca-minecraft/releases/download/v0.1.12-pilot/saltimbocca-0.1.12-pilot.mrpack): импортировать в новый профиль. В архиве манифест и пресеты; лаунчер сам скачивает JAR и ресурспаки.
 - [Серверный архив с Idle Pregen](https://github.com/Edgarchuk/saltimbocca-minecraft/releases/download/v0.1.12-pilot/saltimbocca-0.1.12-pilot-server.zip) и [инструкция запуска и прегена](server/OPERATIONS.md).
