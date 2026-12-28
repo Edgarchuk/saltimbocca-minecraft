@@ -1,0 +1,13 @@
+name = "Tavern Brawl (RPG Series Plus)"
+filename = "tavern_brawl-fabric-0.1.3+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/PHJJhJPd/versions/MMEuYc00/tavern_brawl-fabric-0.1.3%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "3684ce9d4a78c257c9935b0d3416e003c587b2fac2de2d7a54bfb055a9b710a016aa25588d66538a7b70618175de63e632f3fc8551a1fd6e265a1c2941f49728"
+
+[update.modrinth]
+mod-id = "PHJJhJPd"
+version = "MMEuYc00"

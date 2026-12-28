@@ -1,0 +1,8 @@
+{
+  "configVersion": 2,
+  "header": "",
+  "footer": "§7TPS: §f#TPS §8| §7MSPT: §f#MSPT",
+  "motd": "",
+  "refreshTickInterval": 40,
+  "enabled": true
+}

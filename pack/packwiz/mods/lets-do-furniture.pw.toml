@@ -1,0 +1,13 @@
+name = "[Let's Do] Furniture"
+filename = "letsdo-furniture-fabric-1.1.11.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/3JQDJrYW/versions/vDVlzKtd/letsdo-furniture-fabric-1.1.11.jar"
+hash-format = "sha512"
+hash = "be4fdbb557dcfbf924fc37981310d2428c294e31f5b849b7e4387e59cfc76f4ca06bd67a24788241d84e80bc7502cb375b4c91fe3c02d82c0b3456adf1371e74"
+
+[update.modrinth]
+mod-id = "3JQDJrYW"
+version = "vDVlzKtd"

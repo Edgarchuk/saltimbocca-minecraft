@@ -1,0 +1,13 @@
+name = "Bard (RPG Series Plus)"
+filename = "bards_rpg-fabric-1.2.3-1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/kL7Bjgmw/versions/YCAMjKYk/bards_rpg-fabric-1.2.3-1.21.1.jar"
+hash-format = "sha512"
+hash = "07a777bc67c420f9850fe574b41ae3e5010f566e5d0f962b9bf707b8428801ee6deb02b6249eba13b3847288551882ff82cb20d8ea0c31c9ef04344741e404cb"
+
+[update.modrinth]
+mod-id = "kL7Bjgmw"
+version = "YCAMjKYk"

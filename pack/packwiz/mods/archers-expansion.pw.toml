@@ -1,0 +1,13 @@
+name = "Archers Expansion (RPG Series Plus)"
+filename = "archers_expansion-fabric-2.2.3+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/1BHIIm4m/versions/M7hkm8sl/archers_expansion-fabric-2.2.3%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "cbb9e24dc8ab611455250685ee7a8c30660e8d1ce57037bd0b6e204dd4e1d54272d9c0e8ee446425cd6df719ebccfac95b4b055d08be58a4652a0d149ab20c45"
+
+[update.modrinth]
+mod-id = "1BHIIm4m"
+version = "M7hkm8sl"

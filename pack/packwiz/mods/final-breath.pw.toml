@@ -1,0 +1,13 @@
+name = "Final Breath"
+filename = "finalbreath-fabric-1.0.0+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/mPefGmhd/versions/8p9g1jWl/finalbreath-fabric-1.0.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "767de14f4c334ac884df96db3add3ee7f563f41a456fde8612b7112f943587f6ee9fca9f2e9d2d969c6a6d50b6fecf0ecc0f23244e7682313a1b2f7bd3e6def9"
+
+[update.modrinth]
+mod-id = "mPefGmhd"
+version = "8p9g1jWl"

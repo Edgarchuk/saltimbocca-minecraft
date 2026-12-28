@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "saltimbocca_player_pregen",
+  "version": "0.3.0",
+  "name": "Saltimbocca Idle Pregen",
+  "description": "Runs one resumable Chunky task only while the server is empty.",
+  "environment": "server",
+  "entrypoints": {"server": ["saltimbocca.pregen.IdlePregen"]},
+  "depends": {"minecraft": "1.21.1", "java": ">=21", "fabricloader": ">=0.16.0", "fabric-lifecycle-events-v1": "*", "chunky": "1.4.23"}
+}

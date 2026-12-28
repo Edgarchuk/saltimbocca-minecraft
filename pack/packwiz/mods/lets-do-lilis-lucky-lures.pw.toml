@@ -1,0 +1,13 @@
+name = "[Let's Do] Lili's Lucky Lures"
+filename = "letsdo-lilis_lucky_lures-fabric-1.1.6.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/DMDVFZSF/versions/ZM6OI3Wa/letsdo-lilis_lucky_lures-fabric-1.1.6.jar"
+hash-format = "sha512"
+hash = "b9dbe50466680983965f39edd110acc38b8e07e43c20fee34d1a160df471ab4fdc6e7fe06f63ef91fa1e14f2fe6738e7fcc53ffd603e3e45b998baf0513d871e"
+
+[update.modrinth]
+mod-id = "DMDVFZSF"
+version = "ZM6OI3Wa"

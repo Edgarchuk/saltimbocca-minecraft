@@ -1,0 +1,13 @@
+name = "[Let's Do] Meadow"
+filename = "letsdo-meadow-fabric-1.4.13.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/ra7o6Sl7/versions/gMXSGm0f/letsdo-meadow-fabric-1.4.13.jar"
+hash-format = "sha512"
+hash = "876f790e3925c40325c37b37145b4dbeffa6ec32c8d78c6b0ec35fe464dc86117b26726a3e44d99a2b93da3691d98969933cfd24f01c7f07096de172e9ff1771"
+
+[update.modrinth]
+mod-id = "ra7o6Sl7"
+version = "gMXSGm0f"

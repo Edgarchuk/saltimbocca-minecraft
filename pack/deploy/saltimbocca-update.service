@@ -1,0 +1,10 @@
+[Unit]
+Description=Install a published Saltimbocca modpack release
+Wants=network-online.target
+After=network-online.target saltimbocca-recover.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/lib/saltimbocca/update.py
+TimeoutStartSec=45min
+UMask=0022

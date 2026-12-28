@@ -1,0 +1,13 @@
+name = "Smooth Gui"
+filename = "smoothgui-fabric-2.1.1+mc1.21.jar"
+side = "client"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/j6yrZogB/versions/qa0ECsp5/smoothgui-fabric-2.1.1%2Bmc1.21.jar"
+hash-format = "sha512"
+hash = "cd5d4a198aad11b618c547406c835023d3baf7401c21c26944566b55ca6ff66fadd1c55420ad69141230184face0b8a6af4ee769a137c62d6e710ce2f5a9155c"
+
+[update.modrinth]
+mod-id = "j6yrZogB"
+version = "qa0ECsp5"

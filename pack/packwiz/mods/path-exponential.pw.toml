@@ -1,0 +1,13 @@
+name = "Path Exponential"
+filename = "path_exponential-1.1.0-fabric-1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/X6cfXT9u/versions/4Pb9Bjyv/path_exponential-1.1.0-fabric-1.21.1.jar"
+hash-format = "sha512"
+hash = "57d4fa6da109d6789b8988727ee2ea9b8b04f7d96c05184e37b26d8d8134e7dc1aba6a7f7e939da42b09b4c9bbeae245d31763a1296289107a744c517ba0ad34"
+
+[update.modrinth]
+mod-id = "X6cfXT9u"
+version = "4Pb9Bjyv"

@@ -1,0 +1,7 @@
+/dist/
+/.bb/
+__pycache__/
+*.py[cod]
+*.jar
+.env*
+.DS_Store

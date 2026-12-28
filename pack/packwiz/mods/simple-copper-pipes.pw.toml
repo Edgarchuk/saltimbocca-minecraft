@@ -1,0 +1,13 @@
+name = "Simple Copper Pipes"
+filename = "SimpleCopperPipes-mc1.21.1-2.0.7.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/9r4ZkgSN/versions/fqnHjgrV/SimpleCopperPipes-mc1.21.1-2.0.7.jar"
+hash-format = "sha512"
+hash = "941268d8b372906a9fbbe67ce2e933532223f8c2288a1aa4275ee1e5dd89982bde5adf06f459eaab93046a52fc5d97effa84237068867d292f8065fb291a66c1"
+
+[update.modrinth]
+mod-id = "9r4ZkgSN"
+version = "fqnHjgrV"

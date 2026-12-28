@@ -1,0 +1,13 @@
+name = "Forcemaster (RPG Series Plus)"
+filename = "forcemaster_rpg-fabric-3.2.1+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/K3yHebFL/versions/u4BoKflr/forcemaster_rpg-fabric-3.2.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "269ee1d8e297e6c27e841b3fbe7c294679d36ebbf3c28927b753fad3093824d444737e90b3799659527db7dbf86a21f8e243d4df07a12f63a875dc2afb7fcbbe"
+
+[update.modrinth]
+mod-id = "K3yHebFL"
+version = "u4BoKflr"

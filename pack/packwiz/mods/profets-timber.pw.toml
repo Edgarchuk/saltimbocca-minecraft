@@ -1,0 +1,9 @@
+name = "Profet's Timber"
+filename = "vanilla_timber-2.3.11-1.21.1-fabric.jar"
+side = "server"
+pin = true
+
+[download]
+url = "https://edge.forgecdn.net/files/9946/523/vanilla_timber-2.3.11-1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "b25cf45bf653d82e437e98b255c5298033ffe30e4068a094821a3fcaa94570c7307f1c982f5bd8df1156a0cee1ccb61df33fb57dbc3f57789fa7a97b0b26a838"

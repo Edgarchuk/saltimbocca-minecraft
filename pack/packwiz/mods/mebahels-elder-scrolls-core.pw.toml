@@ -1,0 +1,13 @@
+name = "Mebahel's Elder Scrolls Core"
+filename = "mebahel-elder-scrolls-core-1.4.7-fabric-1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/HZwC68Ys/versions/4F6T7K82/mebahel-elder-scrolls-core-1.4.7-fabric-1.21.1.jar"
+hash-format = "sha512"
+hash = "cf8863923068b173ed63913dd5dfd1d856fe73cd7828b91b0adb2566c3e5a0fcdf5262be8dbde3cf5cad421ff3d0c87560abb3b3f7b9933c6adf099b65df92ac"
+
+[update.modrinth]
+mod-id = "HZwC68Ys"
+version = "4F6T7K82"

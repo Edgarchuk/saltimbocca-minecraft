@@ -1,0 +1,13 @@
+name = "Tab List"
+filename = "tab-list-fabric-2.3.0+mc1.21.1.jar"
+side = "server"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/9J38edBm/versions/FHJ02vVA/tab-list-fabric-2.3.0%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "562bf3413ca23e194b99a434c1174055a21288c6a2a4f642d8f8ebdd636a8b2739846adb6d433e2b932629a37110a41cb12f21daad66f387567805f6f664e19a"
+
+[update.modrinth]
+mod-id = "9J38edBm"
+version = "FHJ02vVA"

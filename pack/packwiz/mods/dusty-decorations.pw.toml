@@ -1,0 +1,13 @@
+name = "Dusty Decorations"
+filename = "dustydecorations-fabric+1.21.1-2.3.2.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/KgFOuaiZ/versions/NAjB56fr/dustydecorations-fabric%2B1.21.1-2.3.2.jar"
+hash-format = "sha512"
+hash = "7ca2254f861171d742cd93fc2fcd6077ad9f1f389b206982ad33eb28488a0b7a4ef7c5035a6e05d472f366dca9015e716758a1c4566366211c0d6918df34e64a"
+
+[update.modrinth]
+mod-id = "KgFOuaiZ"
+version = "NAjB56fr"

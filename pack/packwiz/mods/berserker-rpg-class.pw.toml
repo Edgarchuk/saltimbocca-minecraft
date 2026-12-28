@@ -1,0 +1,13 @@
+name = "Berserker (RPG Series Plus)"
+filename = "berserker_rpg-fabric-3.2.2+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/8hqOZzxM/versions/aGhHftpF/berserker_rpg-fabric-3.2.2%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "7f8e379e370412e0f2aa70634a02f6e825a77d0fe70a11c574e60b03032f59e205ea90bc455bcb37627806f06833279e3cea9c9396ebd6e1b99c624b0892fe0c"
+
+[update.modrinth]
+mod-id = "8hqOZzxM"
+version = "aGhHftpF"

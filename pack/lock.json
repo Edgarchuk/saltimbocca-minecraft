@@ -1,0 +1,2424 @@
+{
+  "name": "Saltimbocca Vanilla+",
+  "version": "0.1.9-pilot",
+  "minecraft": "1.21.1",
+  "fabric-loader": "0.20.1",
+  "files": [
+    {
+      "path": "mods/aa4-atlas-1.1.2+1.21.jar",
+      "slug": "aa4-atlas",
+      "name": "AA4 Atlas",
+      "project-id": "aR9FhY20",
+      "version-id": "6qNlFux1",
+      "version": "1.1.2",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "83ab02fdbdd36662f0ef59e3338c1585285520e0",
+        "sha512": "36d238f745195b38f24c709a5b099cac0a2f7f55e65688d6e15e97c07022584888358defa0d110acb408d99529009404e327fd1754c16ed43d3dd3fc11e79151"
+      },
+      "url": "https://cdn.modrinth.com/data/aR9FhY20/versions/6qNlFux1/aa4-atlas-1.1.2%2B1.21.jar",
+      "size": 31015,
+      "root": true
+    },
+    {
+      "path": "mods/AmbientSounds_FABRIC_v6.4.1_mc1.21.1.jar",
+      "slug": "ambientsounds",
+      "name": "AmbientSounds",
+      "project-id": "fM515JnW",
+      "version-id": "TU7GvIBB",
+      "version": "6.4.1",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "505642cd6b1544c495efcebf0ec56f24c22379d2",
+        "sha512": "81c9c94f927d5e22df3a7a1ea7a6284820f55969d724cc76cb7435525db19eff630068e68c14c8b2b60b9ce86f8d8b9e88db35278efcc57d3f7ef9cc04e65e26"
+      },
+      "url": "https://cdn.modrinth.com/data/fM515JnW/versions/TU7GvIBB/AmbientSounds_FABRIC_v6.4.1_mc1.21.1.jar",
+      "size": 85242600,
+      "root": true
+    },
+    {
+      "path": "mods/antique-atlas-3.1.2+1.21.jar",
+      "slug": "antique-atlas-4",
+      "name": "Antique Atlas 4",
+      "project-id": "Y5Ve4Ui4",
+      "version-id": "2sDsTAId",
+      "version": "3.1.2+1.21",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "e920516b107f009d8a671c4b07a65afc0060a11fe3d2918169eb8320408cb3a71b4bdfa7d58a59ff73d8161a545ba220f4e5d766434d46aa08de14e7fe6368cc",
+        "sha1": "97b7c41cbcfcfb86e8ba80b316b1133ff1903e72"
+      },
+      "url": "https://cdn.modrinth.com/data/Y5Ve4Ui4/versions/2sDsTAId/antique-atlas-3.1.2%2B1.21.jar",
+      "size": 891461,
+      "root": true
+    },
+    {
+      "path": "mods/archers-fabric-3.1.3+1.21.1.jar",
+      "slug": "archers",
+      "name": "Archers (RPG Series)",
+      "project-id": "QgooUXAJ",
+      "version-id": "PADcptb0",
+      "version": "3.1.3+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "1f70fddb9cd442094a92bf76ca3ffb383772e20a",
+        "sha512": "f0c117c9b2e1518467288ad9bb8cfbc461af9cffe7cdfbe95f19cc0e20b94fb24139355eb5342408d68a6ad3a3e15bfdd1dc02259b6bece3ead6c0440f3f63ab"
+      },
+      "url": "https://cdn.modrinth.com/data/QgooUXAJ/versions/PADcptb0/archers-fabric-3.1.3%2B1.21.1.jar",
+      "size": 922649,
+      "root": true
+    },
+    {
+      "path": "mods/archers_expansion-fabric-2.2.3+1.21.1.jar",
+      "slug": "archers-expansion",
+      "name": "Archers Expansion (RPG Series Plus)",
+      "project-id": "1BHIIm4m",
+      "version-id": "M7hkm8sl",
+      "version": "2.2.3+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "bfebee1f22c7650d5cecf2787884a75fe25f8da5",
+        "sha512": "cbb9e24dc8ab611455250685ee7a8c30660e8d1ce57037bd0b6e204dd4e1d54272d9c0e8ee446425cd6df719ebccfac95b4b055d08be58a4652a0d149ab20c45"
+      },
+      "url": "https://cdn.modrinth.com/data/1BHIIm4m/versions/M7hkm8sl/archers_expansion-fabric-2.2.3%2B1.21.1.jar",
+      "size": 1018167,
+      "root": true
+    },
+    {
+      "path": "mods/architectury-13.0.12-fabric.jar",
+      "slug": "architectury-api",
+      "name": "Architectury API",
+      "project-id": "lhGA9TYQ",
+      "version-id": "WklfM1A0",
+      "version": "13.0.12+fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "e436b24aa54f9401bd0c3bfff95fd8df1fe44ebb7ea6e41aca0b337e09413265fbf96761065b8d7ebf3fabe45bd0fad0dee43d302efbf43e7bb8853dc9c821af",
+        "sha1": "40207f77dcce4b19e64d2ad8ec53ecdf53147278"
+      },
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar",
+      "size": 600949,
+      "root": false
+    },
+    {
+      "path": "mods/armor_model_api-fabric-1.1.0+1.21.1.jar",
+      "slug": "armor-model-api",
+      "name": "Armor Model API",
+      "project-id": "onz2NN2n",
+      "version-id": "eqjiejBH",
+      "version": "1.1.0+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "a48eb22e1334a8a09fbf1a8e010c0dcc626e61dd0eeddd81565ba64b63a4a112006890603a5ee2053fab2f3e4b6fa095c455a7789861322e99fb8c1678006d5f",
+        "sha1": "a16daaa6a159ce4659bbbc63ebe730891f44b42e"
+      },
+      "url": "https://cdn.modrinth.com/data/onz2NN2n/versions/eqjiejBH/armor_model_api-fabric-1.1.0%2B1.21.1.jar",
+      "size": 92823,
+      "root": false
+    },
+    {
+      "path": "mods/artifacts-fabric-13.2.4.jar",
+      "slug": "artifacts",
+      "name": "Artifacts",
+      "project-id": "P0Mu4wcQ",
+      "version-id": "cTss6Iq4",
+      "version": "13.2.4",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "58c9d21078945dec2d20df05aeacd635be9d3502",
+        "sha512": "9c119bd0b7c3752ede281acf227936306a6b0bd533fdd52c1dd7e1ac296ddfa500ed8f015162c549e4b3cb4394834d9a410e8b693e8b37cebf255ba0d32a5dd9"
+      },
+      "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/cTss6Iq4/artifacts-fabric-13.2.4.jar",
+      "size": 1487812,
+      "root": true
+    },
+    {
+      "path": "mods/azurelib-fabric-1.21.1-3.2.14.jar",
+      "slug": "azurelib",
+      "name": "AzureLib",
+      "project-id": "7zlUOZvb",
+      "version-id": "3Jw8UYb7",
+      "version": "3.2.14",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "08efde58d71770ba64cefbbfb4dae1229ccf5d8b",
+        "sha512": "5e297bb78ab71403463e7d5a6b6c4b92e9696450dd605a824dffeca711388e654fa97deda906374dfd57c2b9079901cf2b78085685892747f67c993c0eab83f0"
+      },
+      "url": "https://cdn.modrinth.com/data/7zlUOZvb/versions/3Jw8UYb7/azurelib-fabric-1.21.1-3.2.14.jar",
+      "size": 1460030,
+      "root": false
+    },
+    {
+      "path": "mods/bards_rpg-fabric-1.2.3-1.21.1.jar",
+      "slug": "bard-more-rpg-classes",
+      "name": "Bard (RPG Series Plus)",
+      "project-id": "kL7Bjgmw",
+      "version-id": "YCAMjKYk",
+      "version": "1.2.3-1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "07a777bc67c420f9850fe574b41ae3e5010f566e5d0f962b9bf707b8428801ee6deb02b6249eba13b3847288551882ff82cb20d8ea0c31c9ef04344741e404cb",
+        "sha1": "b0eb77b5efb6657b9419799ce05bc0f83bbefb3d"
+      },
+      "url": "https://cdn.modrinth.com/data/kL7Bjgmw/versions/YCAMjKYk/bards_rpg-fabric-1.2.3-1.21.1.jar",
+      "size": 9702915,
+      "root": true
+    },
+    {
+      "path": "mods/berserker_rpg-fabric-3.2.2+1.21.1.jar",
+      "slug": "berserker-rpg-class",
+      "name": "Berserker (RPG Series Plus)",
+      "project-id": "8hqOZzxM",
+      "version-id": "aGhHftpF",
+      "version": "3.2.2+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "7f8e379e370412e0f2aa70634a02f6e825a77d0fe70a11c574e60b03032f59e205ea90bc455bcb37627806f06833279e3cea9c9396ebd6e1b99c624b0892fe0c",
+        "sha1": "c0b970c387f5fbe825a01d5339a4b94dc92cc24d"
+      },
+      "url": "https://cdn.modrinth.com/data/8hqOZzxM/versions/aGhHftpF/berserker_rpg-fabric-3.2.2%2B1.21.1.jar",
+      "size": 624878,
+      "root": true
+    },
+    {
+      "path": "resourcepacks/Better-Leaves-9.6.zip",
+      "slug": "better-leaves",
+      "name": "Motschen's Better Leaves",
+      "project-id": "uvpymuxq",
+      "version-id": "w4ReEpuG",
+      "version": "9.6",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "793dacaca4c200656e8875195e42975ecb628af114e13aad2059368b51cf45f00280f86075368e9adf492e847718a9d593bdf481664e10cf1aa9628d2a51a8d6",
+        "sha1": "fa3a961b82a9f15a4e80b1f7f021bc121649f073"
+      },
+      "url": "https://cdn.modrinth.com/data/uvpymuxq/versions/w4ReEpuG/Better-Leaves-9.6.zip",
+      "size": 1977146,
+      "root": true
+    },
+    {
+      "path": "mods/biolith-fabric-3.0.14.jar",
+      "slug": "biolith",
+      "name": "Biolith",
+      "project-id": "iGEl6Crx",
+      "version-id": "aBinwigO",
+      "version": "3.0.14",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "804f41e18b368222b74295911f8487579d83e3e0",
+        "sha512": "3d0f05a9ae4b001f33437cfb789b1fd9d5a90dde1075197f9ea97fe9b5b01505c2936baf748df641b4476cb1bb30ad229926c3afc310800e7bef076186d8fd81"
+      },
+      "url": "https://cdn.modrinth.com/data/iGEl6Crx/versions/aBinwigO/biolith-fabric-3.0.14.jar",
+      "size": 218094,
+      "root": false
+    },
+    {
+      "path": "mods/bundle-api-fabric-1.1.0.jar",
+      "slug": "bundle-api",
+      "name": "Bundle API",
+      "project-id": "n8QN6Z1a",
+      "version-id": "b87XqtPa",
+      "version": "1.1.0-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "192bd50cb5277e492006e8a6673b10d98096dcd0",
+        "sha512": "2ce5825b7122e42195ee4b1f984631d7354bb1ce3733ccdaebf332322ddf8c9babff328ca5c7c5da11026c35f1fe4a1414e62b6006e0796128b7f74c2696bad4"
+      },
+      "url": "https://cdn.modrinth.com/data/n8QN6Z1a/versions/b87XqtPa/bundle-api-fabric-1.1.0.jar",
+      "size": 63338,
+      "root": false
+    },
+    {
+      "path": "mods/carryon-fabric-1.21.1-2.2.8.jar",
+      "slug": "carry-on",
+      "name": "Carry On",
+      "project-id": "joEfVgkn",
+      "version-id": "ortckY6P",
+      "version": "2.2.8",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "9d24d2368cb42e9bec431be2a2c5307913b011ad379942733c49db06dee8e85b433d2b4854ebd70a8f84e19e8d0f3dfad19100055f2d64406e40ca2b523476bc",
+        "sha1": "8f08766e92f4b99dfa09ae8b704c185b5b9a31c0"
+      },
+      "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/ortckY6P/carryon-fabric-1.21.1-2.2.8.jar",
+      "size": 374793,
+      "root": true
+    },
+    {
+      "path": "mods/chat_heads-0.15.7-fabric-1.21.jar",
+      "slug": "chat-heads",
+      "name": "Chat Heads",
+      "project-id": "Wb5oqrBJ",
+      "version-id": "5t3tM2L3",
+      "version": "0.15.7",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "2d34ad4031fcf9f8cef8e88d3a69ed2c2d8e0ad32c5571f551e82f045a17c20ed896771c9cd731c8183a4a9134141172a4db733684adfb35e789237d30fec0a9",
+        "sha1": "5f37d428e0cc5ff08ed73a21ee11af0dde4105c2"
+      },
+      "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/5t3tM2L3/chat_heads-0.15.7-fabric-1.21.jar",
+      "size": 86944,
+      "root": true
+    },
+    {
+      "path": "mods/Chunky-Fabric-1.4.23.jar",
+      "slug": "chunky",
+      "name": "Chunky",
+      "project-id": "fALzjamp",
+      "version-id": "RVFHfo1D",
+      "version": "1.4.23",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha512": "02ca6af1ed31e9ebc51af20948a2afb670fe653c80aaeb990947caf6b655d6ab8eda3f1b64ef478633b67ef5d2fd0d1fe67e2107a4a522ef45fd1f183c9a6c9c",
+        "sha1": "6c8098fc0f124c7b6492de60db0108747f7f9821"
+      },
+      "url": "https://cdn.modrinth.com/data/fALzjamp/versions/RVFHfo1D/Chunky-Fabric-1.4.23.jar",
+      "size": 342979,
+      "root": true
+    },
+    {
+      "path": "mods/cloth-config-15.0.166-fabric.jar",
+      "slug": "cloth-config",
+      "name": "Cloth Config API",
+      "project-id": "9s6osm5g",
+      "version-id": "cJ3qekXn",
+      "version": "15.0.166+fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "7953cdac56f2849b7232c68e8bebb9168c8e312f",
+        "sha512": "f6f45ffb35a534d86cffd04131109c5011843ce910a17599485a9658e0697528e2735e8f2253fd7fc3ec8f46d7e0404275ff1bac2327644ed7219961aeaf9551"
+      },
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar",
+      "size": 1157952,
+      "root": false
+    },
+    {
+      "path": "mods/Controlling-fabric-1.21.1-19.0.7.jar",
+      "slug": "controlling",
+      "name": "Controlling",
+      "project-id": "xv94TkTM",
+      "version-id": "MlF11VHz",
+      "version": "19.0.7",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "6026fe05c3d550bd21e3e7e3a298942bf9bb2fb1",
+        "sha512": "6394e12a42c12d161d8a2bce6c91b94e499df93ef601072083bc72b8002a02c4dc36d598e8b63eed3fcdcc8c44762ca03c3d5f28059b0d0fd721355bf9b52d7e"
+      },
+      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/MlF11VHz/Controlling-fabric-1.21.1-19.0.7.jar",
+      "size": 83680,
+      "root": true
+    },
+    {
+      "path": "mods/coolrain-1.4.0-1.21.1.jar",
+      "slug": "coolrain",
+      "name": "Cool Rain",
+      "project-id": "iDyqnQLT",
+      "version-id": "i2dHlstR",
+      "version": "1.4.0-1.21.1",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "32271790c96dfcb71134f6a40e8a5bf8179375f3",
+        "sha512": "b633504f970a4170622d8f29904ca0a26eae3daa64472561922f93514fdb08bb6a98ffe99cdef7590daa8b11d99cf397f7138fb8ef218cdd82beba4b186b9854"
+      },
+      "url": "https://cdn.modrinth.com/data/iDyqnQLT/versions/i2dHlstR/coolrain-1.4.0-1.21.1.jar",
+      "size": 4134713,
+      "root": true
+    },
+    {
+      "path": "mods/CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar",
+      "slug": "creativecore",
+      "name": "CreativeCore",
+      "project-id": "OsZiaDHq",
+      "version-id": "FnfWJFcY",
+      "version": "2.13.60",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "ac6e93c46bfb05c6ac8bf90675f5d33418921f7c2480c291d90db8c6ef3b599087b1562bbb4b01009c2c1ce23dae5458a1fcbba2d845453187f31285ae0b6c7c",
+        "sha1": "aebb774cc06773e20eb42170776703ee8915152c"
+      },
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/FnfWJFcY/CreativeCore_FABRIC_v2.13.60_mc1.21.1.jar",
+      "size": 1265376,
+      "root": false
+    },
+    {
+      "path": "mods/critical_strike-fabric-1.0.4+1.21.1.jar",
+      "slug": "critical-strike",
+      "name": "Critical Strike",
+      "project-id": "ilvNBzFn",
+      "version-id": "8Ci3W6fL",
+      "version": "1.0.4+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "4fd5ccb380cba23b48fa4985b28178d6941a3670b6328a981ebbccb568a3286ca4bcb5fd245b5114857ca084d0532adfdfa4e23fae134ccaa59c0fcbe7ebab84",
+        "sha1": "dc6aa4eed5d9478b3e33fb0d6ff8a6fcb4a6e997"
+      },
+      "url": "https://cdn.modrinth.com/data/ilvNBzFn/versions/8Ci3W6fL/critical_strike-fabric-1.0.4%2B1.21.1.jar",
+      "size": 157796,
+      "root": false
+    },
+    {
+      "path": "mods/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+      "slug": "distanthorizons",
+      "name": "Distant Horizons",
+      "project-id": "uCdwusMi",
+      "version-id": "tEprc6zx",
+      "version": "3.5.0-1.21.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "796018fcae060183766e11ae803f8064c722b9e3",
+        "sha512": "0d939a77f8431c2c609617633b13c7fd9bc407c2a1c5fd73b8362e55c64705544e7bd2d0944f5c2069fce7cd081f7334f4e5a231cdc5cdaf156b7420e83e130b"
+      },
+      "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/tEprc6zx/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+      "size": 30336220,
+      "root": true
+    },
+    {
+      "path": "resourcepacks/Drigo 3D Lantern's x Punchy.zip",
+      "slug": "drigo-3d-lanterns-x-punchy",
+      "name": "Drigo 3D Lantern`s x Punchy",
+      "project-id": "X4S78Ho4",
+      "version-id": "QOcINZ2E",
+      "version": "1.1.0",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "b8b9db7bf5d4bbdc9223f5e93dd73d61c0eca30b2b509e656dd2b57a2b7f42505c3cb1da7cf84d2935fd5affb786f2de85254c17cad9fe6ad883109e7bfd1791",
+        "sha1": "be467ad8ed1d7823e13c3d61361aa70ff74dd6aa"
+      },
+      "url": "https://cdn.modrinth.com/data/X4S78Ho4/versions/QOcINZ2E/Drigo%203D%20Lantern%27s%20x%20Punchy.zip",
+      "size": 5841542,
+      "root": true
+    },
+    {
+      "path": "mods/druids-fabric-1.4+1.21.1.jar",
+      "slug": "druids",
+      "name": "Druids (RPG Series Plus)",
+      "project-id": "flHIknzE",
+      "version-id": "3cyHZsow",
+      "version": "1.4+fabric-1.21.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "11b264585438d4b6f8d9d2d88eafd60f5753c261",
+        "sha512": "19a8aa84d3db795043c24e4bf0c2915ea10aca0591e2cac338b2e341d35d1c7a921d36660c1e579b7fdf7c036da2e8c60eda882af351f3f32bffdc6c4c8409ef"
+      },
+      "url": "https://cdn.modrinth.com/data/flHIknzE/versions/3cyHZsow/druids-fabric-1.4%2B1.21.1.jar",
+      "size": 466643,
+      "root": true
+    },
+    {
+      "path": "mods/dustydecorations-fabric+1.21.1-2.3.2.jar",
+      "slug": "dusty-decorations",
+      "name": "Dusty Decorations",
+      "project-id": "KgFOuaiZ",
+      "version-id": "NAjB56fr",
+      "version": "2.3.2",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "7ca2254f861171d742cd93fc2fcd6077ad9f1f389b206982ad33eb28488a0b7a4ef7c5035a6e05d472f366dca9015e716758a1c4566366211c0d6918df34e64a",
+        "sha1": "f0c752c8e83a734e5d8eeea37cb7d1168281fada"
+      },
+      "url": "https://cdn.modrinth.com/data/KgFOuaiZ/versions/NAjB56fr/dustydecorations-fabric%2B1.21.1-2.3.2.jar",
+      "size": 3047390,
+      "root": true
+    },
+    {
+      "path": "mods/elemental_wizards_rpg-fabric-3.2.3+1.21.1.jar",
+      "slug": "elemental-wizards-rpg",
+      "name": "Elemental Wizards (RPG Series Plus)",
+      "project-id": "PeZ4h4i0",
+      "version-id": "9s4F2FkO",
+      "version": "3.2.3+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "d73ee033aa7f08e9714420b896169b9298cbf07c",
+        "sha512": "f6cacd7d4eb2f39bc4abfc7413a9d03d84b1e08acc2b2c3c56a3bc6d4413c7787f7f932361e0e2275fa916f27b97264791bfef8c06e0e32de4ad080fb904e8bb"
+      },
+      "url": "https://cdn.modrinth.com/data/PeZ4h4i0/versions/9s4F2FkO/elemental_wizards_rpg-fabric-3.2.3%2B1.21.1.jar",
+      "size": 1382375,
+      "root": true
+    },
+    {
+      "path": "mods/emi-1.1.24+1.21.1+fabric.jar",
+      "slug": "emi",
+      "name": "EMI",
+      "project-id": "fRiHVvU7",
+      "version-id": "on5GT1qh",
+      "version": "1.1.24+1.21.1+fabric",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "6abcf2a10a629e401bff73a8fd1ad328a72b1482",
+        "sha512": "2680e7b0a93152d4220afdc30a0452c911dc4b5c9ce1db1b7246c21b777bc2a1945fe97c98c09941d31b7478ae357135a1ef51cd3ba92d08dce35202a830b70d"
+      },
+      "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/on5GT1qh/emi-1.1.24%2B1.21.1%2Bfabric.jar",
+      "size": 1098223,
+      "root": true
+    },
+    {
+      "path": "mods/entity_model_features-3.3.17-1.21-fabric.jar",
+      "slug": "entity-model-features",
+      "name": "[EMF] Entity Model Features",
+      "project-id": "4I1XuqiY",
+      "version-id": "VE3yM5zj",
+      "version": "3.3.17-fabric-1.21",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "a4625827b49ab6c8f5058872cb97f69eb7620c83",
+        "sha512": "da86201202026fb638462aae340c7f7d825ebdccf3b5911bee42d295a7cea398544a317e21ad0aae3001864960ed42f7c43a0192e176afe427e85ca21fe9fc22"
+      },
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/VE3yM5zj/entity_model_features-3.3.17-1.21-fabric.jar",
+      "size": 676268,
+      "root": true
+    },
+    {
+      "path": "mods/entity_texture_features-7.2.11-1.21-fabric.jar",
+      "slug": "entitytexturefeatures",
+      "name": "[ETF] Entity Texture Features",
+      "project-id": "BVzZfTc1",
+      "version-id": "O5yHc5yn",
+      "version": "7.2.11-fabric-1.21",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "c10165e8cf4476739c5f46bb166059a5656e16858fa288ffcd44480d3daa12182c751591a5458b137157b8e655de95f3dbb486ea1388703773f747c087f24ed0",
+        "sha1": "2b66b6b02b3122118ec72d0023633b6c41f3e24e"
+      },
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/O5yHc5yn/entity_texture_features-7.2.11-1.21-fabric.jar",
+      "size": 830397,
+      "root": true
+    },
+    {
+      "path": "mods/envelope-fabric-1.21.1-0.8.2.jar",
+      "slug": "envelope",
+      "name": "Envelope",
+      "project-id": "bINSbhYK",
+      "version-id": "d5eMJMiw",
+      "version": "0.8.2",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "a0d420d4183c4e8f9f2d95d77d6cc955d6a93e7d",
+        "sha512": "2a98b97b480b8216b22149d3cc406e38cd24dc3586c44586b443b0c91b8b7fe0de7f161d4056bce849f4ef28a1045fccef08d1c5319762facc6628fd01d95227"
+      },
+      "url": "https://cdn.modrinth.com/data/bINSbhYK/versions/d5eMJMiw/envelope-fabric-1.21.1-0.8.2.jar",
+      "size": 2268620,
+      "root": true
+    },
+    {
+      "path": "mods/epic-structures-dungeons-1.2.9.jar",
+      "slug": "epic-structures-dungeons",
+      "name": "Epic Structures: Dungeons",
+      "project-id": "t0YT91nL",
+      "version-id": "rOO1d5v3",
+      "version": "1.2.9+mod",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha512": "8ecb5d6ec45d4b4e9b15fc232c027c4bdd8ff8b232528f9b4052f1957c1fee892e10256a4bf565e4f060395637de4538231f43aa3a50b681c6b982a4681d8ff4",
+        "sha1": "1b2d189e4f30c32a4feefc3841ed04c78550060f"
+      },
+      "url": "https://cdn.modrinth.com/data/t0YT91nL/versions/rOO1d5v3/epic-structures-dungeons-1.2.9.jar",
+      "size": 17609741,
+      "root": true
+    },
+    {
+      "path": "mods/epic-structures-igloo-1.0.5.jar",
+      "slug": "epic-structures-igloo",
+      "name": "Epic Structures: Igloo",
+      "project-id": "r5cwIwhb",
+      "version-id": "nXW1eymX",
+      "version": "1.0.5+mod",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha512": "cc97d47b48917d36744ebd1b6e7fb9249eeb950780ed21c1b4580e0fbd954d9369fe2bd43ef57db1d0b3209ad8ebc28ee88f6c14bc19d0feb6b9af7b22b55575",
+        "sha1": "053231a3d2b00420d933a9d608b42b84b0d907ad"
+      },
+      "url": "https://cdn.modrinth.com/data/r5cwIwhb/versions/nXW1eymX/epic-structures-igloo-1.0.5.jar",
+      "size": 3996267,
+      "root": true
+    },
+    {
+      "path": "mods/Epic Jungle Temples v1.0.2.jar",
+      "slug": "epic-structures-jungle-temples",
+      "name": "Epic Structures: Jungle Temples",
+      "project-id": "Zs1qzXyd",
+      "version-id": "aN4PmOt6",
+      "version": "1.0.2",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha1": "a93405ca7e625f56cba52f0b36ce358eba512844",
+        "sha512": "003460d1d61f2587dd786cd9381e731ec4618cc2bcfab3905c5e6fd8df56357f65d0216fa3d411bec91e1c8742e15222fae00f2cfe714b29638c4b8420d3dea4"
+      },
+      "url": "https://cdn.modrinth.com/data/Zs1qzXyd/versions/aN4PmOt6/Epic%20Jungle%20Temples%20v1.0.2.jar",
+      "size": 4221257,
+      "root": true
+    },
+    {
+      "path": "mods/epic-structures-villages-2.0.1.jar",
+      "slug": "epic-structures-villages",
+      "name": "Epic Structures: Villages",
+      "project-id": "4OeMBkiG",
+      "version-id": "K0ZGj4xI",
+      "version": "2.0.1+mod",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha1": "ae47ce9479a0abbf6dab0aaf7db94b9601faa1ae",
+        "sha512": "eed39e8b6fdbbee82159fc7a7da18466161c4d7210122440318897b3dbb9bf4f2ed83ed9c88ec6e66233e2d6f22b86da781f3e2fa64ee887224784de6d2a9e98"
+      },
+      "url": "https://cdn.modrinth.com/data/4OeMBkiG/versions/K0ZGj4xI/epic-structures-villages-2.0.1.jar",
+      "size": 18739559,
+      "root": true
+    },
+    {
+      "path": "mods/Epic Witch Huts v1.3.1.jar",
+      "slug": "epic-structures-witch-huts",
+      "name": "Epic Structures: Witch Huts",
+      "project-id": "7KOwcKlK",
+      "version-id": "WAWShTQy",
+      "version": "1.3.1",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha512": "9eee5ab9cbe4d2da6a683149c5ae21358b0393729c4ede7f2cd169241f5a8b17c9520e19fc192221cb0440ce214e94e3b33ff96fa9c49e767310e2fed55572c1",
+        "sha1": "265d377147deea2416e29de88ae506d3a3c06467"
+      },
+      "url": "https://cdn.modrinth.com/data/7KOwcKlK/versions/WAWShTQy/Epic%20Witch%20Huts%20v1.3.1.jar",
+      "size": 2200720,
+      "root": true
+    },
+    {
+      "path": "resourcepacks/FA+Player-v1.1.zip",
+      "slug": "fa-player-extension",
+      "name": "Fresh Animations: Player Extension",
+      "project-id": "TAIMVZCL",
+      "version-id": "Wj7NeGjP",
+      "version": "1.1.0",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "122e397af111e3dc5fb6b60004aad9464980f13a",
+        "sha512": "d2a5c46ae53e4bb6355604a1ade253ab49f1deb205f5ee69085014965241d3c9623204951ab174a5dbdaf24d9b25ecae9a1638cc6a13d780b398a6d70d157a4e"
+      },
+      "url": "https://cdn.modrinth.com/data/TAIMVZCL/versions/Wj7NeGjP/FA%2BPlayer-v1.1.zip",
+      "size": 110203,
+      "root": true
+    },
+    {
+      "path": "mods/fabric-api-0.116.19+1.21.1.jar",
+      "slug": "fabric-api",
+      "name": "Fabric API",
+      "project-id": "P7dR8mSH",
+      "version-id": "xAFIszFy",
+      "version": "0.116.19+1.21.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "f63299c1af20f56938b34cfdd800dceb867906cd02c4c9ff05181c5f2bf4b4511febe4e0ff47541ed22684db560974b4de93952c11cc5ea77165a7c614f26b82",
+        "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf"
+      },
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+      "size": 2453994,
+      "root": false
+    },
+    {
+      "path": "mods/ferritecore-7.0.3-fabric.jar",
+      "slug": "ferrite-core",
+      "name": "FerriteCore",
+      "project-id": "uXXizFIs",
+      "version-id": "sOzRw3CG",
+      "version": "7.0.3-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "3ad31620fac4ff44327dc7dedbe162b2d978f3f246dc16255a6e400ce9592a0d326fe36a626f3c1bf30a11f813093cbb4dcc107af039cff724d0cdf648541fdf",
+        "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad"
+      },
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
+      "size": 123450,
+      "root": true
+    },
+    {
+      "path": "mods/finalbreath-fabric-1.0.0+1.21.1.jar",
+      "slug": "final-breath",
+      "name": "Final Breath",
+      "project-id": "mPefGmhd",
+      "version-id": "8p9g1jWl",
+      "version": "Fabric-1.0.0+1.21.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "767de14f4c334ac884df96db3add3ee7f563f41a456fde8612b7112f943587f6ee9fca9f2e9d2d969c6a6d50b6fecf0ecc0f23244e7682313a1b2f7bd3e6def9",
+        "sha1": "966571c1bd73f3d52c7440504b141aea771beb6d"
+      },
+      "url": "https://cdn.modrinth.com/data/mPefGmhd/versions/8p9g1jWl/finalbreath-fabric-1.0.0%2B1.21.1.jar",
+      "size": 1120401,
+      "root": true
+    },
+    {
+      "path": "mods/forcemaster_rpg-fabric-3.2.1+1.21.1.jar",
+      "slug": "forcemaster-rpg-class",
+      "name": "Forcemaster (RPG Series Plus)",
+      "project-id": "K3yHebFL",
+      "version-id": "u4BoKflr",
+      "version": "3.2.1+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "269ee1d8e297e6c27e841b3fbe7c294679d36ebbf3c28927b753fad3093824d444737e90b3799659527db7dbf86a21f8e243d4df07a12f63a875dc2afb7fcbbe",
+        "sha1": "a33481928cf590a1a8376f50917e0db3f41d6a14"
+      },
+      "url": "https://cdn.modrinth.com/data/K3yHebFL/versions/u4BoKflr/forcemaster_rpg-fabric-3.2.1%2B1.21.1.jar",
+      "size": 674691,
+      "root": true
+    },
+    {
+      "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "slug": "forge-config-api-port",
+      "name": "Forge Config API Port",
+      "project-id": "ohNO6lps",
+      "version-id": "N5qzq0XV",
+      "version": "v21.1.6-1.21.1-Fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "18bf1f21cd2db6dcd4e42db85eae54e2a49a48ee",
+        "sha512": "cd9296e78ba969f7aed6e3692aa25eb61c102c79c55ca5f9592576bacaa26feab5d5d48fa30cf07ca852e0f1d42afc4d4558feff69a67b225183d2bc15898cf9"
+      },
+      "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "size": 633065,
+      "root": false
+    },
+    {
+      "path": "resourcepacks/FreshAnimations_v1.11.3_1.20+.zip",
+      "slug": "fresh-animations",
+      "name": "Fresh Animations",
+      "project-id": "50dA9Sha",
+      "version-id": "Mhvuk1Hn",
+      "version": "1.11.3",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "93b351858ff374e187f9e87dce88fbd2ea69e865",
+        "sha512": "caf0f158dca509c5182156e2dfa8e959e302548062942982e1a4ba8b0f4813c3553c91ffcc8eda4dd2169db67ddc053a04237aeb1c4265de3fe0a3ca0d5fa23a"
+      },
+      "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/Mhvuk1Hn/FreshAnimations_v1.11.3_1.20%2B.zip",
+      "size": 743111,
+      "root": true
+    },
+    {
+      "path": "mods/FrozenLib-2.2.4-mc1.21.1.jar",
+      "slug": "frozenlib",
+      "name": "FrozenLib",
+      "project-id": "9KawNmQc",
+      "version-id": "GdadG0oj",
+      "version": "2.2.4-mc1.21.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "2fe0816d77ea68a644efec183050f6e0a2f7c7f228dfb8267f015cc13fb2e78af89820692234a7279673710116adc668f39d24fe066d205c0c2bb78408ffd0c5",
+        "sha1": "a50b9fe98350bde7e5493abc96af49b81d24107c"
+      },
+      "url": "https://cdn.modrinth.com/data/9KawNmQc/versions/GdadG0oj/FrozenLib-2.2.4-mc1.21.1.jar",
+      "size": 1665090,
+      "root": false
+    },
+    {
+      "path": "mods/fwa+1.21.1-1.3.15-patch.1.jar",
+      "slug": "fwa",
+      "name": "Fancy World Animations [FWA]",
+      "project-id": "IAzUFvS6",
+      "version-id": "6dhfXpdF",
+      "version": "1.3.15-patch.1",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "8f93ee38ff17d7aabb8f6d9f5ed8495a194b40173a257a9468b408b3113b00d97a26d5364049721ca1c12980783f8c40ba442f9cbe889e819bc3bed4645952ee",
+        "sha1": "a403e98909a62a67a29e5935a1640ab00d6691c2"
+      },
+      "url": "https://cdn.modrinth.com/data/IAzUFvS6/versions/6dhfXpdF/fwa%2B1.21.1-1.3.15-patch.1.jar",
+      "size": 425486,
+      "root": true
+    },
+    {
+      "path": "mods/geckolib-fabric-1.21.1-4.9.6.jar",
+      "slug": "geckolib",
+      "name": "Geckolib",
+      "project-id": "8BmcQJ2H",
+      "version-id": "RqHzSFlo",
+      "version": "4.9.6",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "8cad3c9fb8a9005fc9ce8f7f115f4186fac01c7a",
+        "sha512": "5ae4a66aee1e1e1d9d1c03ffd6b5adc81f59c5b572a34c0c9e10ae91032afb0b2f01f8b2af5d45fc700c48c7a3752c06d0b7c7f2132703871fe14332816d91d9"
+      },
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar",
+      "size": 669054,
+      "root": false
+    },
+    {
+      "path": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
+      "slug": "jade",
+      "name": "Jade 🔍",
+      "project-id": "nvQzSEkH",
+      "version-id": "adpNvTZS",
+      "version": "15.10.6+fabric",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "bed67c605cbc991f474b270581cfa04ed48228df",
+        "sha512": "fbae1c796368a09c579dd780a1d510fa5ab73f0eca370ddbfe0a9e6ca162e1b806261577306a259773f309dc4938a839b2065c5eef98b2810855c241addf17f5"
+      },
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/adpNvTZS/Jade-1.21.1-Fabric-15.10.6.jar",
+      "size": 740746,
+      "root": true
+    },
+    {
+      "path": "mods/jei-1.21.1-fabric-19.76.1.484.jar",
+      "slug": "jei",
+      "name": "Just Enough Items (JEI)",
+      "project-id": "u6dRKJwZ",
+      "version-id": "VCxABAyw",
+      "version": "19.76.1.484",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "8751468c71ff32b9e6f34a9826cefb971ba84981965e76e6cec10fa65aaa22fb2daaded42aa3a8983077917c1e3dd716b180be47ea8b7a4f0b70bc2a2a98edb2",
+        "sha1": "657edddc98fa3e387426548d0079aec60a803dbf"
+      },
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/VCxABAyw/jei-1.21.1-fabric-19.76.1.484.jar",
+      "size": 7141160,
+      "root": true
+    },
+    {
+      "path": "mods/lambdynamiclights-4.8.12+1.21.1.jar",
+      "slug": "lambdynamiclights",
+      "name": "LambDynamicLights - Dynamic Lights",
+      "project-id": "yBW8D80W",
+      "version-id": "bOIG2u1l",
+      "version": "4.8.12+1.21.1",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3",
+        "sha512": "53015918a84822896fb86bcd43e0d15c4e8550c157299463f2069b031a04ae41412028f5b57ec42814fd18c694a1735fc1f6ccc9647a00fdcb15033f9e7a0948"
+      },
+      "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar",
+      "size": 2023379,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-alpinewhispers-fabric-1.0.6.jar",
+      "slug": "lets-do-alpine-whispers",
+      "name": "[Let's Do] Alpine Whispers",
+      "project-id": "SSPTBIrB",
+      "version-id": "9GXlwg7m",
+      "version": "1.0.6",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "e90439df1541abf2312735c55f99e4875c28f255",
+        "sha512": "a585ceece2b5fc765dd218be2c423b360cdf7b57cc0b335aefe86616c86d3ebec2ed70043be03a74fa2232f93266bd67e4900c5e681c324e7372ddbea468daf0"
+      },
+      "url": "https://cdn.modrinth.com/data/SSPTBIrB/versions/9GXlwg7m/letsdo-alpinewhispers-fabric-1.0.6.jar",
+      "size": 3242077,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-bakery-fabric-2.1.12.jar",
+      "slug": "lets-do-bakery-farmcharm-compat",
+      "name": "[Let's Do] Bakery - Farm&Charm Compat",
+      "project-id": "oNB5jhlA",
+      "version-id": "glNI0nRE",
+      "version": "2.1.12",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "dd43d8eabde00001579650d8b8e37fe51500b6ec",
+        "sha512": "a0b4d965be722d142d065ff2648ebd25d3368d12c30a7382da419ecec8fc678ee35b7652bd4a415846a262ee4e1991c853ef88ea037638c4f0e539b1a478c7ab"
+      },
+      "url": "https://cdn.modrinth.com/data/oNB5jhlA/versions/glNI0nRE/letsdo-bakery-fabric-2.1.12.jar",
+      "size": 1074277,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-beachparty-fabric-2.1.7.jar",
+      "slug": "lets-do-beachparty",
+      "name": "[Let's Do] Beachparty",
+      "project-id": "GyKzAh3l",
+      "version-id": "U9SUH5a3",
+      "version": "2.1.7",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "2c3ab9e552e086d7c1d3a4efeefad2b48d8cc5a0",
+        "sha512": "1c9da7d403d581781e601579f8db9b000cc6caa48b3c53a5ec4cbdd5be2049fc4c1d5402841d96312ec9288dea0242c3c02f357445c97f3b0ae7f9a2ce311912"
+      },
+      "url": "https://cdn.modrinth.com/data/GyKzAh3l/versions/U9SUH5a3/letsdo-beachparty-fabric-2.1.7.jar",
+      "size": 7695821,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-bloomingnature-fabric-1.1.15.jar",
+      "slug": "lets-do-bloomingnature",
+      "name": "[Let's Do] BloomingNature",
+      "project-id": "4Vno77MY",
+      "version-id": "IZKgbWxy",
+      "version": "1.1.15",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "ae6a451cfc28cb74a3c6ddffb62614dbe721b7633f3998606e238052ac026868fbb6ad8a4e3424db428a8196b9108a240074a3a54322511303af5d0a0a3b1c3d",
+        "sha1": "c4ca455ab35b069187cd6fe58a7eef9db81974e2"
+      },
+      "url": "https://cdn.modrinth.com/data/4Vno77MY/versions/IZKgbWxy/letsdo-bloomingnature-fabric-1.1.15.jar",
+      "size": 3473275,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-brewery-fabric-2.1.15.jar",
+      "slug": "lets-do-brewery-farmcharm-compat",
+      "name": "[Let's Do] Brewery - Farm&Charm Compat",
+      "project-id": "b7NV2plI",
+      "version-id": "5vnMzRy1",
+      "version": "2.1.15",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "0cb435c5b17565f034fca77332cb24ec8efbcd2e70e8bb331d4eead83a93145e5f07772591d9f449abf13a771701c7b522c5ba03585255bf45c268b0391cc356",
+        "sha1": "1fce0f89a5906980c36dbc63437bb759f13c5619"
+      },
+      "url": "https://cdn.modrinth.com/data/b7NV2plI/versions/5vnMzRy1/letsdo-brewery-fabric-2.1.15.jar",
+      "size": 1667779,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-camping-fabric-2.1.7.jar",
+      "slug": "lets-do-camping",
+      "name": "[Let's Do] Camping",
+      "project-id": "uJXTNuf0",
+      "version-id": "WSQ0veGX",
+      "version": "2.1.7",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "1f9e9c0e02f7e830003b18d3b8f010266b5d2f16",
+        "sha512": "cc073e0293f5403021173db5040659dfe1c924758fee1e82d3ae9137e6a7b7cc25d9e3a4692493c1167474ae9ccf74a5a947f034a30d11241972cab666f6dacd"
+      },
+      "url": "https://cdn.modrinth.com/data/uJXTNuf0/versions/WSQ0veGX/letsdo-camping-fabric-2.1.7.jar",
+      "size": 796313,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-candlelight-fabric-2.1.17.jar",
+      "slug": "lets-do-candlelight-farmcharm-compat",
+      "name": "[Let's Do] Candlelight - Farm&Charm compat",
+      "project-id": "qwbArkQk",
+      "version-id": "1Jci8MUt",
+      "version": "2.1.17",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "bb3ac4ce50449514bad8330a422934d9fb3653e1fed7199ba4f19bdde1c5e56bea31d77ef05c21732633c8466ff5ca293565d67c300a5753eecfee1e7624ee67",
+        "sha1": "e3f05fcd69b6668ea6b53511f10e239b8d212356"
+      },
+      "url": "https://cdn.modrinth.com/data/qwbArkQk/versions/1Jci8MUt/letsdo-candlelight-fabric-2.1.17.jar",
+      "size": 2489727,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-farm_and_charm-fabric-1.1.31.jar",
+      "slug": "lets-do-farm-charm",
+      "name": "[Let's Do] Farm & Charm",
+      "project-id": "HJetCzWo",
+      "version-id": "Si1XB1sv",
+      "version": "1.1.31",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "ac3a787bb3cf8b56b3d262cf03fa753f544878da",
+        "sha512": "7b8c5eb59f25a54bbf126e62b1fd7a5e17aaed8dfb84e7591bd56c4f9928064a583a9905581be59aee8e14967db7c482e6f084d650fda9fc7504591d6d940f62"
+      },
+      "url": "https://cdn.modrinth.com/data/HJetCzWo/versions/Si1XB1sv/letsdo-farm_and_charm-fabric-1.1.31.jar",
+      "size": 2844578,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-foundation-fabric-1.1.3.jar",
+      "slug": "lets-do-foundation",
+      "name": "[Let's Do] Foundation",
+      "project-id": "fUmGbGfK",
+      "version-id": "VeHYvair",
+      "version": "1.1.3-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "49d8852c4798af5fb0c0b3ded3fa82bf20acc354",
+        "sha512": "3ba1096b7429f0bb4c925cfdae80338fbb41d22c8ddee61c22241516291cff222327dbfce6c9feb252a140adff36cacb76b8ccc5fa395b8970b08431dfa80881"
+      },
+      "url": "https://cdn.modrinth.com/data/fUmGbGfK/versions/VeHYvair/letsdo-foundation-fabric-1.1.3.jar",
+      "size": 1222220,
+      "root": false
+    },
+    {
+      "path": "mods/letsdo-furniture-fabric-1.1.11.jar",
+      "slug": "lets-do-furniture",
+      "name": "[Let's Do] Furniture",
+      "project-id": "3JQDJrYW",
+      "version-id": "vDVlzKtd",
+      "version": "1.1.11",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "be4fdbb557dcfbf924fc37981310d2428c294e31f5b849b7e4387e59cfc76f4ca06bd67a24788241d84e80bc7502cb375b4c91fe3c02d82c0b3456adf1371e74",
+        "sha1": "4bbdbcbb17099ba14db792869c1073c0349455d8"
+      },
+      "url": "https://cdn.modrinth.com/data/3JQDJrYW/versions/vDVlzKtd/letsdo-furniture-fabric-1.1.11.jar",
+      "size": 4355244,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-hearth_and_timber-fabric-1.0.7.jar",
+      "slug": "lets-do-hearth-timber",
+      "name": "[Let's Do] Hearth & Timber",
+      "project-id": "paO4gjmE",
+      "version-id": "x49Odwme",
+      "version": "1.0.7",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "06726a381cace683132941eb994f4d39ab067601",
+        "sha512": "779c05ad4f3e9cb2202227a23e65b63f0d4111509ffb09c33a930319298832e15f4955a6e501a72fb3977d8d58d2a086d40520ebf9626ff30843fa8be09a255c"
+      },
+      "url": "https://cdn.modrinth.com/data/paO4gjmE/versions/x49Odwme/letsdo-hearth_and_timber-fabric-1.0.7.jar",
+      "size": 1936051,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-herbalbrews-fabric-1.1.4.jar",
+      "slug": "lets-do-herbalbrews",
+      "name": "[Let's Do] HerbalBrews",
+      "project-id": "Eh11TaTm",
+      "version-id": "43g8sVYA",
+      "version": "1.1.4",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "eaeaea2f5a80485cf4a747036385f7056e8c15a8",
+        "sha512": "08dc756092b5ffa7bf820761ad43ff4e87cb10b46f4c9fbfe54b4b2dc917c15c5ca98a672ed7f146d956e56b93f3d56d603d307c5b68d5756fca6c9d9f890490"
+      },
+      "url": "https://cdn.modrinth.com/data/Eh11TaTm/versions/43g8sVYA/letsdo-herbalbrews-fabric-1.1.4.jar",
+      "size": 752135,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-lilis_lucky_lures-fabric-1.1.6.jar",
+      "slug": "lets-do-lilis-lucky-lures",
+      "name": "[Let's Do] Lili's Lucky Lures",
+      "project-id": "DMDVFZSF",
+      "version-id": "ZM6OI3Wa",
+      "version": "1.1.6",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "b9dbe50466680983965f39edd110acc38b8e07e43c20fee34d1a160df471ab4fdc6e7fe06f63ef91fa1e14f2fe6738e7fcc53ffd603e3e45b998baf0513d871e",
+        "sha1": "572e1891dd77986610b69c9467f71559a6417d48"
+      },
+      "url": "https://cdn.modrinth.com/data/DMDVFZSF/versions/ZM6OI3Wa/letsdo-lilis_lucky_lures-fabric-1.1.6.jar",
+      "size": 505611,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-lilis_pottery-fabric-1.0.3.jar",
+      "slug": "lets-do-lilis-pottery",
+      "name": "[Let's Do] Lili's Pottery",
+      "project-id": "sHiqiJIU",
+      "version-id": "rVL93Byz",
+      "version": "1.0.3",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "4bf8613fc26c88f4a5c60cf30f7af3aa88f68195e55d031ee2c154d4af40be127dd9296d8fb21a9e9db6eec42eaac3cf912ecab37542215a9a34c2252b929090",
+        "sha1": "d1346909f89f37d5249e33e78cd90dd2a4fe38f0"
+      },
+      "url": "https://cdn.modrinth.com/data/sHiqiJIU/versions/rVL93Byz/letsdo-lilis_pottery-fabric-1.0.3.jar",
+      "size": 904218,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-meadow-fabric-1.4.13.jar",
+      "slug": "lets-do-meadow",
+      "name": "[Let's Do] Meadow",
+      "project-id": "ra7o6Sl7",
+      "version-id": "gMXSGm0f",
+      "version": "1.4.13",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "002a7d189405c553748850dffd638c5d08e7bb2b",
+        "sha512": "876f790e3925c40325c37b37145b4dbeffa6ec32c8d78c6b0ec35fe464dc86117b26726a3e44d99a2b93da3691d98969933cfd24f01c7f07096de172e9ff1771"
+      },
+      "url": "https://cdn.modrinth.com/data/ra7o6Sl7/versions/gMXSGm0f/letsdo-meadow-fabric-1.4.13.jar",
+      "size": 2269990,
+      "root": true
+    },
+    {
+      "path": "mods/smoker-1.0.3.jar",
+      "slug": "lets-do-smoker",
+      "name": "[Let's Do] Smoker",
+      "project-id": "j6CTL5tN",
+      "version-id": "xhyfmWRn",
+      "version": "1.0.3",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "0b2f6cc6d23258ffb69267f00f5ac681517cf774d95bba6cf3f638268de969d1c0ecb4dee66c23915a7c172b231c352d51539d24b63ee16685c7ce3b0031b3aa",
+        "sha1": "35f3b43e229c67283701bc0fc04f7b81cee20bab"
+      },
+      "url": "https://cdn.modrinth.com/data/j6CTL5tN/versions/xhyfmWRn/smoker-1.0.3.jar",
+      "size": 345631,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-vinery-fabric-1.5.7.jar",
+      "slug": "lets-do-vinery",
+      "name": "[Let's Do] Vinery",
+      "project-id": "1DWmBJVA",
+      "version-id": "wd8YaUB4",
+      "version": "1.5.7",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "d1891b48bb9b4967601e8da5b8ac7aac80b378d759225062076fa045cf41b90f17ea62d36c3cd0f992b8f2b7a14256ef05e9db8aecbb807d97e4c308089c286e",
+        "sha1": "a8661f7d43fbd84b7efe1b03e38d01dee011d89b"
+      },
+      "url": "https://cdn.modrinth.com/data/1DWmBJVA/versions/wd8YaUB4/letsdo-vinery-fabric-1.5.7.jar",
+      "size": 2085143,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-wildernature-fabric-1.1.9.jar",
+      "slug": "lets-do-wildernature",
+      "name": "[Let's Do] WilderNature",
+      "project-id": "AAiRU4aQ",
+      "version-id": "ljrLExc4",
+      "version": "1.1.9",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "97bf3e0dbeade89e8f94e03f2ca06ceba9185ae8",
+        "sha512": "87ed1c2baed427dcfdbe3c22aef7136eba51d720641f362f6acfae03bf0f87c2ee2e0320b20fb4a0f34625a265819f5c92ade31bc99ed0947caf1e14ae8c9ca8"
+      },
+      "url": "https://cdn.modrinth.com/data/AAiRU4aQ/versions/ljrLExc4/letsdo-wildernature-fabric-1.1.9.jar",
+      "size": 3226158,
+      "root": true
+    },
+    {
+      "path": "mods/letsdo-wok_and_bowl-fabric-1.0.1.jar",
+      "slug": "lets-do-wok-bowl",
+      "name": "[Let's Do] Wok & Bowl",
+      "project-id": "FBfpHLRu",
+      "version-id": "uSfi5RSn",
+      "version": "1.0.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "9d67c28ab2520ab52bec6bb6b9230848ddd2258a54223e52423213e3b7187addff10daf796a342d14ba4a4cb4de4b9dd15e8f9708d1f788ae4de5828f55908aa",
+        "sha1": "a6c8561d53a180611f2e46e701b0629516782ec2"
+      },
+      "url": "https://cdn.modrinth.com/data/FBfpHLRu/versions/uSfi5RSn/letsdo-wok_and_bowl-fabric-1.0.1.jar",
+      "size": 596592,
+      "root": true
+    },
+    {
+      "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+      "slug": "lithium",
+      "name": "Lithium",
+      "project-id": "gvQqBUqZ",
+      "version-id": "N08Z8wog",
+      "version": "mc1.21.1-0.15.4-fabric",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha512": "182064b00e6315e2255b857eaab8eb759e6b042ebd4cc8b855ff0d93f875a5a7188fac49f878d7b29d4ef7e6b6341190ad7f6f6f39f4a6d2c62003468b08e4c6",
+        "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63"
+      },
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
+      "size": 797454,
+      "root": true
+    },
+    {
+      "path": "mods/lithostitched-1.8.1-fabric-21.1.jar",
+      "slug": "lithostitched",
+      "name": "Lithostitched",
+      "project-id": "XaDC71GB",
+      "version-id": "GZFp8lnS",
+      "version": "1.8.1-fabric-21.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "4854c2bccc969c0a84d9600825d899b391353917e26eb5ce8dc190d666c10b59bdbe1c8a63e900c7473d7f774e71e63a2c0e6f9efa7f5577ed90710295bd2cd7",
+        "sha1": "f295e89ad7f18a2ba20da2deb33efabfbe63ed43"
+      },
+      "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/GZFp8lnS/lithostitched-1.8.1-fabric-21.1.jar",
+      "size": 1015426,
+      "root": false
+    },
+    {
+      "path": "mods/lne_archers-fabric-1.3.1+1.21.1.jar",
+      "slug": "lne-archers",
+      "name": "LNE Archers Add-On",
+      "project-id": "Zl6rTul9",
+      "version-id": "FPA041Ug",
+      "version": "1.3.1+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "f4a13df0630177520a20a0308555e4d398062aae63ee5664a34994ddb46a4c669e0246009ae4a59f2dda47e5ffa66ec1d41ee71b569318a6bf6a6f56ddf9902c",
+        "sha1": "1a015e43f7b7f2731929a317f27f6532057673d0"
+      },
+      "url": "https://cdn.modrinth.com/data/Zl6rTul9/versions/FPA041Ug/lne_archers-fabric-1.3.1%2B1.21.1.jar",
+      "size": 1040226,
+      "root": true
+    },
+    {
+      "path": "mods/lne_paladins-fabric-1.3.1+1.21.1.jar",
+      "slug": "lne-paladins",
+      "name": "LNE Paladins & Priests Add On",
+      "project-id": "ysICqMga",
+      "version-id": "1uFKhG7x",
+      "version": "1.3.1+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "34bcd2acfd94980f37f963a018b1db6e7d88d07f779420675ca350f9297ade59dfaa0b66c5708e0da877669133aca6f0b3a7b96055c6cf11a71dc34a794f9240",
+        "sha1": "a42f1546038b85974fd5634f2fa90a406cdb00f3"
+      },
+      "url": "https://cdn.modrinth.com/data/ysICqMga/versions/1uFKhG7x/lne_paladins-fabric-1.3.1%2B1.21.1.jar",
+      "size": 496583,
+      "root": true
+    },
+    {
+      "path": "mods/lne_rogues-fabric-1.3.1+1.21.1.jar",
+      "slug": "lne-rogues",
+      "name": "LNE Rogues & Warriors Add-On",
+      "project-id": "JEvQhsp7",
+      "version-id": "QGSMkXu2",
+      "version": "1.3.1+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "1e66ba793f32d3382080728ef77959cef182d06dd58c54aa75db1308d538f41ecc1bd7e350db34f23bd9a9f464560e2ea1fcaf2528d4d81787f22169ea08e3c8",
+        "sha1": "bf1cb87ca1f2f60d7c83b2ca29771f99cb94214e"
+      },
+      "url": "https://cdn.modrinth.com/data/JEvQhsp7/versions/QGSMkXu2/lne_rogues-fabric-1.3.1%2B1.21.1.jar",
+      "size": 366900,
+      "root": true
+    },
+    {
+      "path": "mods/lne_wizards-fabric-1.3.2+1.21.1.jar",
+      "slug": "lne-wizards",
+      "name": "LNE Wizards Add-On",
+      "project-id": "vukREL4F",
+      "version-id": "48G7oF8p",
+      "version": "1.3.2+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "62eac9dfdfcf40c2fd8c7756e38011bd8d5a53dcde0ffe58ebc7dbe6cb24b912ca5c9e8afe0f006a053bb0058eb095772ef8ba1993a2982ee8029072afdb615c",
+        "sha1": "8dfe5bb9e9ddf7d0cdd365dac91a609b39734c6b"
+      },
+      "url": "https://cdn.modrinth.com/data/vukREL4F/versions/48G7oF8p/lne_wizards-fabric-1.3.2%2B1.21.1.jar",
+      "size": 562829,
+      "root": true
+    },
+    {
+      "path": "mods/mcqoy-0.4.1+fabric-1.20.jar",
+      "slug": "mcqoy",
+      "name": "McQoy",
+      "project-id": "tNmWwdI2",
+      "version-id": "HhfnomCg",
+      "version": "0.4.1+fabric-1.20",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "796dfce519cef59d9fc5a4866d6a9253fbe19c2504a77ddf6b73b0e9336d0b89c65bf23ce8cd688281b2e7b47c14eafc457032211e652aa82fe6b0a9f0d06cea",
+        "sha1": "601d20754865303d0bc42f4e7f96264f47917509"
+      },
+      "url": "https://cdn.modrinth.com/data/tNmWwdI2/versions/HhfnomCg/mcqoy-0.4.1%2Bfabric-1.20.jar",
+      "size": 311457,
+      "root": false
+    },
+    {
+      "path": "mods/mebahels-api-1.2.6-fabric-1.21.1.jar",
+      "slug": "mebahels-api",
+      "name": "Mebahel's API",
+      "project-id": "7PmL8Hql",
+      "version-id": "JcuWiqly",
+      "version": "1.2.6-fabric-1.21.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "c89e56851d8056a0408cdf3b0259c0a271d618dcc1ae8844201a484490d8cb5815d8741dffc3d04484b0f2d6ca64fe73cf3bec2501716695de73580fdbd31322",
+        "sha1": "df97dd29a46225d7695b19f9eb03ca6197046fe4"
+      },
+      "url": "https://cdn.modrinth.com/data/7PmL8Hql/versions/JcuWiqly/mebahels-api-1.2.6-fabric-1.21.1.jar",
+      "size": 237893,
+      "root": false
+    },
+    {
+      "path": "mods/mebahel-creatures-draugr-4.0.1-fabric-1.21.1.jar",
+      "slug": "mebahels-creatures-draugr",
+      "name": "Mebahel's Creatures - Draugr Invasion",
+      "project-id": "JGgAstX9",
+      "version-id": "1am31JbC",
+      "version": "4.0.1-fabric-1.21.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "37f421808b3884d9fa54e6e77e32e86c77617eda",
+        "sha512": "86341da54ca014d3169af05150f9afebf8536a82245a67e04f5989073ed64890a78ddf88b321212b8aab245a9d65750273b1e5a670fe3527e7e43ececf4da282"
+      },
+      "url": "https://cdn.modrinth.com/data/JGgAstX9/versions/1am31JbC/mebahel-creatures-draugr-4.0.1-fabric-1.21.1.jar",
+      "size": 10089995,
+      "root": true
+    },
+    {
+      "path": "mods/mebahel-elder-scrolls-core-1.4.7-fabric-1.21.1.jar",
+      "slug": "mebahels-elder-scrolls-core",
+      "name": "Mebahel's Elder Scrolls Core",
+      "project-id": "HZwC68Ys",
+      "version-id": "4F6T7K82",
+      "version": "1.4.7-fabric-1.21.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "cf8863923068b173ed63913dd5dfd1d856fe73cd7828b91b0adb2566c3e5a0fcdf5262be8dbde3cf5cad421ff3d0c87560abb3b3f7b9933c6adf099b65df92ac",
+        "sha1": "dcc6683670d6f93ecde8bf28dbb5af897822e8b9"
+      },
+      "url": "https://cdn.modrinth.com/data/HZwC68Ys/versions/4F6T7K82/mebahel-elder-scrolls-core-1.4.7-fabric-1.21.1.jar",
+      "size": 3077582,
+      "root": true
+    },
+    {
+      "path": "mods/mezz_config-1.21.1-fabric-0.7.6.jar",
+      "slug": "mezzconfig",
+      "name": "MezzConfig",
+      "project-id": "7tEfOcA7",
+      "version-id": "PX8ilsBA",
+      "version": "0.7.6",
+      "channel": "beta",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "3e07ce752e802e66b4caf052cce88e676573851f",
+        "sha512": "282826b74c87e2e6d5d15ae56de8d38f10474f16d42c20e437ccbcc1690fd5394fc655e6fad7c9c813089661a40e3417290bae192e22cfea4d6c0de6326cf7cf"
+      },
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/PX8ilsBA/mezz_config-1.21.1-fabric-0.7.6.jar",
+      "size": 395153,
+      "root": false
+    },
+    {
+      "path": "mods/modmenu-11.0.5.jar",
+      "slug": "modmenu",
+      "name": "Mod Menu",
+      "project-id": "mOgUt4GM",
+      "version-id": "6lgOkclV",
+      "version": "11.0.5",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "2321d890a25b5985eba576d7cd8fe9a9c136e33d",
+        "sha512": "92e8e96267ff18d320903090f2ad9b32408a218919f5a0d578e232ad774c89d49a34a8271806652be7d6283f24e98432bc4af7f95855e78b843f9100d68696c7"
+      },
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar",
+      "size": 975846,
+      "root": true
+    },
+    {
+      "path": "mods/moonlight-1.21.1-3.9.7-fabric.jar",
+      "slug": "moonlight",
+      "name": "Moonlight Lib",
+      "project-id": "twkfQtEc",
+      "version-id": "wummQGeJ",
+      "version": "1.21.1-3.9.7",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "c7b34122749277cfd81426c7981a55b63879c7f4",
+        "sha512": "071969855167d61b98ea06284ecad30fa55ca02c3aefd996d4f54c7f6fea1076d94c305f8ee11af172b91973d52fb2649a171fb0cd5fd9553607804c66db4f17"
+      },
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/wummQGeJ/moonlight-1.21.1-3.9.7-fabric.jar",
+      "size": 2432554,
+      "root": false
+    },
+    {
+      "path": "mods/more_relics-fabric-1.4.0+1.21.1.jar",
+      "slug": "more-relics-rpg",
+      "name": "More Relics (RPG Series Plus)",
+      "project-id": "IZ3b4kEa",
+      "version-id": "tDP7LK0s",
+      "version": "1.4.0+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "29fb98a25e7b21a6c033a75627b44a70ff93241d",
+        "sha512": "e7e518c58e462a75a26c8cfd8214384cd0ea92b29006cc569df2fe879998c15ff93c195cbc6247c074ca0173f101441d45e65bb13fc64cbd41df993083498dc2"
+      },
+      "url": "https://cdn.modrinth.com/data/IZ3b4kEa/versions/tDP7LK0s/more_relics-fabric-1.4.0%2B1.21.1.jar",
+      "size": 559242,
+      "root": true
+    },
+    {
+      "path": "mods/mrpg-lib-fabric-2.8.4+1.21.1.jar",
+      "slug": "more-rpg-library",
+      "name": "More RPG Library",
+      "project-id": "Wkc3lwHo",
+      "version-id": "TdQ9DlJj",
+      "version": "2.8.4+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "7c8df0b8ac18baa1a72aba04d13ab8c586f0fa9ac27efd81b90fca5f76027df78f7ea8d7c44c490bfc2bbea398b59fa527cbd5f61b52f793b4ddd5ff148a5ece",
+        "sha1": "1a683f46a7ad8c971bec5c819b12b0227312a7e3"
+      },
+      "url": "https://cdn.modrinth.com/data/Wkc3lwHo/versions/TdQ9DlJj/mrpg-lib-fabric-2.8.4%2B1.21.1.jar",
+      "size": 2461629,
+      "root": false
+    },
+    {
+      "path": "mods/mouse-wheelie-1.16.7+mc1.21.1.jar",
+      "slug": "mouse-wheelie",
+      "name": "Mouse Wheelie",
+      "project-id": "u5Ic2U1u",
+      "version-id": "aEN4O6Ig",
+      "version": "1.16.7+mc1.21.1",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "dda025b0a184dddb3f3b24aa91fd01542a909657453e22157d2a8870ac9d4edf70518911e8fa2434422690d4cce20cc92b874b8a46336ba84c73b64f7756d33e",
+        "sha1": "bd96fefe0a2d91ec268c5255706e93140d1bdcfc"
+      },
+      "url": "https://cdn.modrinth.com/data/u5Ic2U1u/versions/aEN4O6Ig/mouse-wheelie-1.16.7%2Bmc1.21.1.jar",
+      "size": 1145262,
+      "root": true
+    },
+    {
+      "path": "mods/paladins-fabric-3.1.3+1.21.1.jar",
+      "slug": "paladins-and-priests",
+      "name": "Paladins & Priests (RPG Series)",
+      "project-id": "FxXkHaLe",
+      "version-id": "oxt4RIOL",
+      "version": "3.1.3+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "a7940421a7acf674e1179ff0d298708a369579f46435ee1d2cf032bc11f0f60897a62c0d3c3a602b914123df6fb3f494566aab79252ea9dc6ade99837f604b69",
+        "sha1": "98893b3b9cd69cc933dd372ed88e615af751996e"
+      },
+      "url": "https://cdn.modrinth.com/data/FxXkHaLe/versions/oxt4RIOL/paladins-fabric-3.1.3%2B1.21.1.jar",
+      "size": 3141537,
+      "root": true
+    },
+    {
+      "path": "mods/path_exponential-1.1.0-fabric-1.21.1.jar",
+      "slug": "path-exponential",
+      "name": "Path Exponential",
+      "project-id": "X6cfXT9u",
+      "version-id": "4Pb9Bjyv",
+      "version": "1.1.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "71b0cdebcbcff188faf011785160fd5b026ea934",
+        "sha512": "57d4fa6da109d6789b8988727ee2ea9b8b04f7d96c05184e37b26d8d8134e7dc1aba6a7f7e939da42b09b4c9bbeae245d31763a1296289107a744c517ba0ad34"
+      },
+      "url": "https://cdn.modrinth.com/data/X6cfXT9u/versions/4Pb9Bjyv/path_exponential-1.1.0-fabric-1.21.1.jar",
+      "size": 57405,
+      "root": true
+    },
+    {
+      "path": "mods/placeholder-api-2.4.2+1.21.jar",
+      "slug": "placeholder-api",
+      "name": "Text Placeholder API",
+      "project-id": "eXts2L7r",
+      "version-id": "U5bhVym2",
+      "version": "2.4.2+1.21",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "aa1b9a49f9f190dfe4825c502b150817dd2998c3",
+        "sha512": "fc13d3a5c048dbaab86318edaf8b6c6b46ef9f1d367e8f063d19f5a9b0da66c5ae419d92c8c4608edc89a01eb44d91ffcf017fea73f39b222cbd85e82f70a233"
+      },
+      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar",
+      "size": 232325,
+      "root": false
+    },
+    {
+      "path": "mods/player-animation-lib-fabric-2.0.4+1.21.1.jar",
+      "slug": "playeranimator",
+      "name": "playerAnimator",
+      "project-id": "gedNE4y2",
+      "version-id": "CkedfDp3",
+      "version": "2.0.4+1.21.1-fabric",
+      "channel": "beta",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "14a931f5cf9f1a767c717a2ae65eb1041d3aab1fbb2c90e3f3a18433ed2f7264674fe40b85c136036fa08d2459543394b65e6866e73e8893e823c5ce37dfd086",
+        "sha1": "2985c208766cde078a39c22b5ad989b74b7bc490"
+      },
+      "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/CkedfDp3/player-animation-lib-fabric-2.0.4%2B1.21.1.jar",
+      "size": 204541,
+      "root": false
+    },
+    {
+      "path": "mods/PresenceFootsteps-1.11.2+1.21.jar",
+      "slug": "presence-footsteps",
+      "name": "Presence Footsteps",
+      "project-id": "rcTfTZr3",
+      "version-id": "CrvsDgLW",
+      "version": "1.11.2+1.21",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "2e0228905a1e5a2ddecb00d40d764a64a4600a6e",
+        "sha512": "524e5fd9c063d3ee81baaf4dbe553982a906b9b315dffae4aa64332db22a1f2fa0bb13b339c74ac7c5ddf9a8453b6fdaa9e93abac3c8bc1a9a347405e382f1c5"
+      },
+      "url": "https://cdn.modrinth.com/data/rcTfTZr3/versions/CrvsDgLW/PresenceFootsteps-1.11.2%2B1.21.jar",
+      "size": 5694024,
+      "root": true
+    },
+    {
+      "path": "mods/vanilla_timber-2.3.11-1.21.1-fabric.jar",
+      "slug": "profets-timber",
+      "name": "Profet's Timber",
+      "project-id": "1709833",
+      "version-id": "9946523",
+      "version": "2.3.11",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha1": "7c6c77587611d4687ebc9a4919235d6b6a1d6061",
+        "sha512": "b25cf45bf653d82e437e98b255c5298033ffe30e4068a094821a3fcaa94570c7307f1c982f5bd8df1156a0cee1ccb61df33fb57dbc3f57789fa7a97b0b26a838"
+      },
+      "url": "https://edge.forgecdn.net/files/9946/523/vanilla_timber-2.3.11-1.21.1-fabric.jar",
+      "size": 1248620,
+      "root": true,
+      "source": "curseforge"
+    },
+    {
+      "path": "mods/punchy-3.2c-fabric-1.21.1.jar",
+      "slug": "punchy-fpa",
+      "name": "Punchy!",
+      "project-id": "8aoMKplv",
+      "version-id": "2MW6fQNz",
+      "version": "3.2c",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "9261b43c3e778ad0bc4f4db033ceae8fa6e274e441100da5eef8094c51dd76e5e130a5b4581193586261d7ac720913122e4cbf5b6eb5d7df17dedbb68cfb5654",
+        "sha1": "1d17836e50402c50c3d8c7bceea3bbfa38a88b41"
+      },
+      "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/2MW6fQNz/punchy-3.2c-fabric-1.21.1.jar",
+      "size": 4233478,
+      "root": true
+    },
+    {
+      "path": "mods/ranged_weapon_api-fabric-3.0.0+1.21.1.jar",
+      "slug": "ranged-weapon-api",
+      "name": "Ranged Weapon API",
+      "project-id": "AqaIIO6D",
+      "version-id": "D23XVjUe",
+      "version": "3.0.0+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "c48ad6db449d73e761c2cde06bdec7a7e52c571d51f4da1067b3039530f06b61ae37ca6eabd91eafda97c40b393c40622f92012e95edbbac5a871dcb2966258e",
+        "sha1": "bd1876929fdee030922da31c23134d56f4a679d1"
+      },
+      "url": "https://cdn.modrinth.com/data/AqaIIO6D/versions/D23XVjUe/ranged_weapon_api-fabric-3.0.0%2B1.21.1.jar",
+      "size": 159428,
+      "root": false
+    },
+    {
+      "path": "mods/relics-fabric-1.4.0+1.21.1.jar",
+      "slug": "relics-rpg",
+      "name": "Relics (RPG Series)",
+      "project-id": "BDQucwF0",
+      "version-id": "N9LYLPCa",
+      "version": "1.4.0+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "3a80266a9b9c136c49421ede0b05b7fa4bf43cae1c6b2fdf7744053b326cc3a719e37f6785467060d05584d608962bee517e3f1442024fadaf138a3e98718a66",
+        "sha1": "1a422367d218fe5629c83fe00de1feaad0589aad"
+      },
+      "url": "https://cdn.modrinth.com/data/BDQucwF0/versions/N9LYLPCa/relics-fabric-1.4.0%2B1.21.1.jar",
+      "size": 2190674,
+      "root": true
+    },
+    {
+      "path": "mods/rogues-fabric-3.1.3+1.21.1.jar",
+      "slug": "rogues-and-warriors",
+      "name": "Rogues & Warriors (RPG Series)",
+      "project-id": "3MKqoGuP",
+      "version-id": "u72fV2Ep",
+      "version": "3.1.3+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "ea639cd43d67396cca452ba9b624257febfe7954",
+        "sha512": "1eeaed7dd4131f61d4a80526301618dfcadbb85e3cce6e1182a2523a64b9a5f3169be6874e318ca200fdcb7b59a264c9f08bebd480b2f3f650939d0b0bfd33ce"
+      },
+      "url": "https://cdn.modrinth.com/data/3MKqoGuP/versions/u72fV2Ep/rogues-fabric-3.1.3%2B1.21.1.jar",
+      "size": 1775816,
+      "root": true
+    },
+    {
+      "path": "mods/runes-fabric-1.3.2+1.21.1.jar",
+      "slug": "runes",
+      "name": "Runes",
+      "project-id": "lP9Yrr1E",
+      "version-id": "MUfjgRc2",
+      "version": "1.3.2+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "71435c2d9144ac06fc58133bb6d243316c017b98",
+        "sha512": "44e036f6766463c28ac114e28cf38df1e72b0b2ecbd62db90bd8fa3b493a0ee8272eefef79ad9ffeea69c2d81106d8e77255950ccfb19118d487ca6a49f43e4d"
+      },
+      "url": "https://cdn.modrinth.com/data/lP9Yrr1E/versions/MUfjgRc2/runes-fabric-1.3.2%2B1.21.1.jar",
+      "size": 326613,
+      "root": false
+    },
+    {
+      "path": "mods/Searchables-fabric-1.21.1-1.0.2.jar",
+      "slug": "searchables",
+      "name": "Searchables",
+      "project-id": "fuuu3xnx",
+      "version-id": "tRdr8Bg3",
+      "version": "1.0.2",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "1d57bd196a1122953a4f80d18af660be7ad791b9264e46666b273172c448df4de9acf2630fae7d196a4da8168c829fad18756c86b2cd3dd1068a0b453d8ec222",
+        "sha1": "2777db0b967e80e0659053154f32f14a0e99a7a7"
+      },
+      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/tRdr8Bg3/Searchables-fabric-1.21.1-1.0.2.jar",
+      "size": 79531,
+      "root": false
+    },
+    {
+      "path": "mods/shine-1.0.0+1.21.1.jar",
+      "slug": "shine",
+      "name": "Shine",
+      "project-id": "uQgWIE6A",
+      "version-id": "S3s0aITt",
+      "version": "1.0.0+1.21.1",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "36273e2f20035740a42beb16dd9d57f408ac7631",
+        "sha512": "26bbe28c605f73c384df231e82c818207c5139f5c03c8422850cea29ac8eff1e9b7d775ea3cb7bd55feab02fb2d841d8d960120a4ed21715bf5e50eea84aa7c6"
+      },
+      "url": "https://cdn.modrinth.com/data/uQgWIE6A/versions/S3s0aITt/shine-1.0.0%2B1.21.1.jar",
+      "size": 138107,
+      "root": true
+    },
+    {
+      "path": "mods/shulkerboxtooltip-fabric-5.1.9+1.21.1.jar",
+      "slug": "shulkerboxtooltip",
+      "name": "Shulker Box Tooltip",
+      "project-id": "2M01OLQq",
+      "version-id": "NSrItCES",
+      "version": "5.1.9+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "3f119c2fe561235f5af384fba4dd7a4b6f1617c2",
+        "sha512": "0de3d88416303c58585bac11921ac60956ccd6dce164c70013e1721c8aef85f38d6440732edbfee50c9f7fa81733ee0b08b32d50dcd103132a6109bf516be56d"
+      },
+      "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/NSrItCES/shulkerboxtooltip-fabric-5.1.9%2B1.21.1.jar",
+      "size": 379091,
+      "root": true
+    },
+    {
+      "path": "mods/SimpleCopperPipes-mc1.21.1-2.0.7.jar",
+      "slug": "simple-copper-pipes",
+      "name": "Simple Copper Pipes",
+      "project-id": "9r4ZkgSN",
+      "version-id": "fqnHjgrV",
+      "version": "2.0.7-mc1.21.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "30d37acbf4c958829beca273b04ec23a832f8beb",
+        "sha512": "941268d8b372906a9fbbe67ce2e933532223f8c2288a1aa4275ee1e5dd89982bde5adf06f459eaab93046a52fc5d97effa84237068867d292f8065fb291a66c1"
+      },
+      "url": "https://cdn.modrinth.com/data/9r4ZkgSN/versions/fqnHjgrV/SimpleCopperPipes-mc1.21.1-2.0.7.jar",
+      "size": 1852225,
+      "root": true
+    },
+    {
+      "path": "mods/voicechat-fabric-1.21.1-2.6.22.jar",
+      "slug": "simple-voice-chat",
+      "name": "Simple Voice Chat",
+      "project-id": "9eGKb6K1",
+      "version-id": "VS5X7jZd",
+      "version": "fabric-1.21.1-2.6.22",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "2b3f229ed746955b756807a92e09e9a32d636776",
+        "sha512": "c44e69400ac7349ad6d4699263bde4d87359e03233c31a872eb02542658cfc73a185b46e4361c54cb1ac029a2991bd8eb4d4ea59b1c3e3b43f234087520b325a"
+      },
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/VS5X7jZd/voicechat-fabric-1.21.1-2.6.22.jar",
+      "size": 5369475,
+      "root": true
+    },
+    {
+      "path": "mods/skill_tree-fabric-1.6.1+1.21.1.jar",
+      "slug": "skill-tree",
+      "name": "Skill Tree (RPG Series)",
+      "project-id": "PjDhruSC",
+      "version-id": "DW1WcXvI",
+      "version": "1.6.1+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "17f2e26c8cefad738df176c7df0cda54d6fa21de",
+        "sha512": "f4ecd412d833d1dae89807a22c08be34e719a55a369eb4050a28c13d9d8ae8b8d9251183bf6655f920013f06e8a3f51672363b3c3459a19d9e8b98b3545bfa7a"
+      },
+      "url": "https://cdn.modrinth.com/data/PjDhruSC/versions/DW1WcXvI/skill_tree-fabric-1.6.1%2B1.21.1.jar",
+      "size": 2989796,
+      "root": false
+    },
+    {
+      "path": "mods/puffish_skills-0.19.2-1.21-fabric.jar",
+      "slug": "skills",
+      "name": "Pufferfish's Skills",
+      "project-id": "hqQqvaa4",
+      "version-id": "ppOVyisF",
+      "version": "0.19.2",
+      "channel": "beta",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "074ebb4b6fcbf05b8fbade6ec56d6fafb8bda7ca",
+        "sha512": "002ffac59b74b7d38f22e016b7c467903be46d651c8867271a1cea5ca2a03252be448d88d94333b2a775acea983ca3cf21326b7c880523cc8ae9e16c05b575d2"
+      },
+      "url": "https://cdn.modrinth.com/data/hqQqvaa4/versions/ppOVyisF/puffish_skills-0.19.2-1.21-fabric.jar",
+      "size": 643801,
+      "root": false
+    },
+    {
+      "path": "mods/smoothgui-fabric-2.1.1+mc1.21.jar",
+      "slug": "smooth-gui",
+      "name": "Smooth Gui",
+      "project-id": "j6yrZogB",
+      "version-id": "qa0ECsp5",
+      "version": "2.1.1+fabric-1.21",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "cd5d4a198aad11b618c547406c835023d3baf7401c21c26944566b55ca6ff66fadd1c55420ad69141230184face0b8a6af4ee769a137c62d6e710ce2f5a9155c",
+        "sha1": "bce6c63791321b29cf9c40bd37d13259def8309c"
+      },
+      "url": "https://cdn.modrinth.com/data/j6yrZogB/versions/qa0ECsp5/smoothgui-fabric-2.1.1%2Bmc1.21.jar",
+      "size": 86592,
+      "root": true
+    },
+    {
+      "path": "mods/smooth_hover-fabric-1.0.jar",
+      "slug": "smooth-hover",
+      "name": "Smooth Hover",
+      "project-id": "yQPKBg26",
+      "version-id": "swoyRmMj",
+      "version": "1.0",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "2295c73fdd48b0df0c7e1489ce0697342dcf35fa73a616c5b9ad7ca954894964a7ece9bb6069bbe9939bd76009c89a56b7b2f8bbda084160630dfb383a3e78e9",
+        "sha1": "40a15a5ca7d474f8bb03c5f06b88d2915a1fbd25"
+      },
+      "url": "https://cdn.modrinth.com/data/yQPKBg26/versions/swoyRmMj/smooth_hover-fabric-1.0.jar",
+      "size": 71924,
+      "root": true
+    },
+    {
+      "path": "mods/smoothscroll-2.2.1-1.21.1.jar",
+      "slug": "smooth-scroll",
+      "name": "Smooth Scrolling",
+      "project-id": "CllP7wW0",
+      "version-id": "1HA8AoCS",
+      "version": "2.2.1",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "c9bf028f54047c5ad88b4c0fc583ad8924d6dbb58ff9d6a801c68d31a3b5fec92be3309e5022266e8efa178da2dfd2980a368cc42d947ee441136873bd433371",
+        "sha1": "83ce9cb551cfb03569a39a94cbed8686b2e6abc0"
+      },
+      "url": "https://cdn.modrinth.com/data/CllP7wW0/versions/1HA8AoCS/smoothscroll-2.2.1-1.21.1.jar",
+      "size": 76919,
+      "root": true
+    },
+    {
+      "path": "mods/smoothswapping-0.9.3.2-1.21.1-fabric.jar",
+      "slug": "smooth-swapping",
+      "name": "Smooth Swapping",
+      "project-id": "ydZic5r4",
+      "version-id": "fJBW6Fkc",
+      "version": "0.9.3.2-1.21.1",
+      "channel": "beta",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "3e4085b09e6bb2ceaebcbc8aecb6c83958076e8d541eacd226d5d2e2b1327ffcfbab413a2f7f2278fb7d4bb6abc1de7ad1a36fc2c903a4aefdaffe278f09b068",
+        "sha1": "63fc20fd2e39c83ced54962286f78c09dcc9268b"
+      },
+      "url": "https://cdn.modrinth.com/data/ydZic5r4/versions/fJBW6Fkc/smoothswapping-0.9.3.2-1.21.1-fabric.jar",
+      "size": 62275,
+      "root": true
+    },
+    {
+      "path": "mods/smoothmenu-1.1.0.jar",
+      "slug": "smoothmenu-refabricated",
+      "name": "SmoothMenu Refabricated",
+      "project-id": "ngOW5XvY",
+      "version-id": "637Rl8Ch",
+      "version": "1.1.0",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "55ed06b4fc5f64b2f64f1eccf59579e0cc6d4905c84cd024e9d14e782f6a6641c27e4f749183de252f09d3ffd7323fe582f00ba9c9441883616603d01a54b430",
+        "sha1": "3c12ad87a36955fdbfa8e851da4e7f40ce6652fe"
+      },
+      "url": "https://cdn.modrinth.com/data/ngOW5XvY/versions/637Rl8Ch/smoothmenu-1.1.0.jar",
+      "size": 430417,
+      "root": true
+    },
+    {
+      "path": "mods/sodium-fabric-0.8.15+mc1.21.1.jar",
+      "slug": "sodium",
+      "name": "Sodium",
+      "project-id": "AANobbMI",
+      "version-id": "P6SEPTir",
+      "version": "mc1.21.1-0.8.15-fabric",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455",
+        "sha512": "76c151defafcee9aedcdfaee142bc9ca426bd2b2cccd15994e10c5a4ed8d7e0c3e2b38466cd3b4810d125908a091576f6e5e9908be016dc62fb6c23843e4f8a0"
+      },
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar",
+      "size": 1578370,
+      "root": true
+    },
+    {
+      "path": "mods/soulwarden-1.0.4+1.21.1.jar",
+      "slug": "soulwarden-rpg-series-plus",
+      "name": "Soulwarden (RPG Series Plus)",
+      "project-id": "ty5TXYzD",
+      "version-id": "mSL3kxzM",
+      "version": "1.0.4+1.21.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "c60e463531796051fe6f819d9edab02fb1b2c46dc283fa8190e5f397d2e53f1065151940641cb4e203a6b55c1a1dc20bfd9bfd7f75f404a84254e2f00dda2328",
+        "sha1": "aeac9014ec10eec8858ec5f7b00b4f3a782ef002"
+      },
+      "url": "https://cdn.modrinth.com/data/ty5TXYzD/versions/mSL3kxzM/soulwarden-1.0.4%2B1.21.1.jar",
+      "size": 422249,
+      "root": true
+    },
+    {
+      "path": "mods/sound-physics-remastered-fabric-1.21.1-1.5.5.jar",
+      "slug": "sound-physics-remastered",
+      "name": "Sound Physics Remastered",
+      "project-id": "qyVF9oeo",
+      "version-id": "6O6AtcYQ",
+      "version": "fabric-1.21.1-1.5.5",
+      "channel": "beta",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "1143871af876c06fa578a458b6789c773351ef76ee98aa029e67c5c8fb3a4ca51362d5451612e77467337522c423a118c549c27a4934054b712885462a41ad5b",
+        "sha1": "af3e76f92b6de5aa5c8df8a5d41a6dec7fae4d90"
+      },
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/6O6AtcYQ/sound-physics-remastered-fabric-1.21.1-1.5.5.jar",
+      "size": 208729,
+      "root": true
+    },
+    {
+      "path": "mods/spark-1.10.109-fabric.jar",
+      "slug": "spark",
+      "name": "spark",
+      "project-id": "l6YH9Als",
+      "version-id": "cALUj9l1",
+      "version": "1.10.109-fabric",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha1": "eff42cbeee6fe9a7f3c57031c23200256366dcd1",
+        "sha512": "367f574f6d28432067f09737577d799ced9c309c1725da1d09ffdfe10eacf461a66967205cc938131afbcc8b8255c8c25f8aa516e15f061c6481b6e7b8c94250"
+      },
+      "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/cALUj9l1/spark-1.10.109-fabric.jar",
+      "size": 3609981,
+      "root": true
+    },
+    {
+      "path": "mods/spell_engine-fabric-1.10.9+1.21.1.jar",
+      "slug": "spell-engine",
+      "name": "Spell Engine",
+      "project-id": "XvoWJaA2",
+      "version-id": "PITgFMUu",
+      "version": "1.10.9+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "b785721e86f49ed1baa6e029deedf26ca09adb8e",
+        "sha512": "f1b48dd3cb2b68fcb528a4d77e68bc9606574ee7257032b74de05597603d6132620914b4c521fdeec5a46a84246933b3f3b92b44d4a711dffd59a27410ea2b00"
+      },
+      "url": "https://cdn.modrinth.com/data/XvoWJaA2/versions/PITgFMUu/spell_engine-fabric-1.10.9%2B1.21.1.jar",
+      "size": 4707862,
+      "root": true
+    },
+    {
+      "path": "mods/spell_power-fabric-1.6.0+1.21.1.jar",
+      "slug": "spell-power",
+      "name": "Spell Power Attributes",
+      "project-id": "8ooWzSQP",
+      "version-id": "IyVyrKj8",
+      "version": "1.6.0+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "ec8578cd965bd9027d81b16944936307c4751e620747e1724f1e9745882196a9641e181d928dd9ae904b89326317581e7286d282ad0614ae3459f2c7e772850c",
+        "sha1": "8d8b356d56aa63b29701ab256e113bb720f9cea1"
+      },
+      "url": "https://cdn.modrinth.com/data/8ooWzSQP/versions/IyVyrKj8/spell_power-fabric-1.6.0%2B1.21.1.jar",
+      "size": 226992,
+      "root": false
+    },
+    {
+      "path": "mods/structure_pool_api-fabric-1.2.1+1.21.1.jar",
+      "slug": "structure-pool-api",
+      "name": "Structure Pool API",
+      "project-id": "LrYZi08Q",
+      "version-id": "Y6aBoKEl",
+      "version": "1.2.1+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "5db479ad64411a36ab8a4be746625cbd67189a9fb56a5853a9715159afe6cd1f8db5216018330f395211b491ae3cba1da80aa1a66f5904aa17bf18518f71fd3e",
+        "sha1": "ca2fb52f5fd2c9b688860366eabdb8ec14297ad5"
+      },
+      "url": "https://cdn.modrinth.com/data/LrYZi08Q/versions/Y6aBoKEl/structure_pool_api-fabric-1.2.1%2B1.21.1.jar",
+      "size": 140933,
+      "root": false
+    },
+    {
+      "path": "mods/supplementaries-1.21.1-4.1.8-fabric.jar",
+      "slug": "supplementaries",
+      "name": "Supplementaries",
+      "project-id": "fFEIiSDQ",
+      "version-id": "hkiZ4529",
+      "version": "1.21.1-4.1.8",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "cab116f25f7b7b98cf0fd97a9525cc2d62092aaa",
+        "sha512": "5f64d4eb7e3f624898ad6010adfd393339ee205f716abe97ceeafecc40e3a0729b3015c0d7a9b714d35832e7fc570ce102a650e9ead5afc5d15692adc72ff424"
+      },
+      "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/hkiZ4529/supplementaries-1.21.1-4.1.8-fabric.jar",
+      "size": 13780384,
+      "root": true
+    },
+    {
+      "path": "mods/surveyor-1.1.2+1.21.jar",
+      "slug": "surveyor",
+      "name": "Surveyor Map Framework",
+      "project-id": "4KjqhPc9",
+      "version-id": "iLOZqG06",
+      "version": "1.1.2+1.21",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "d452d5929103f7ef3fdab76f31076f048aca61d8911e6fea0c60f64e3528f669411f03cfa8b71578b208c569973d766f13c719d4ab80663b55e7e9214c47a4a2",
+        "sha1": "979447efc95f7a4caf6da244a6cb50b1d24c1109"
+      },
+      "url": "https://cdn.modrinth.com/data/4KjqhPc9/versions/iLOZqG06/surveyor-1.1.2%2B1.21.jar",
+      "size": 585958,
+      "root": false
+    },
+    {
+      "path": "mods/tab-list-fabric-2.3.0+mc1.21.1.jar",
+      "slug": "tab",
+      "name": "Tab List",
+      "project-id": "9J38edBm",
+      "version-id": "FHJ02vVA",
+      "version": "2.3.0+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha512": "562bf3413ca23e194b99a434c1174055a21288c6a2a4f642d8f8ebdd636a8b2739846adb6d433e2b932629a37110a41cb12f21daad66f387567805f6f664e19a",
+        "sha1": "77624aa7e680d03848dcef392a2a2ce0acf19a6e"
+      },
+      "url": "https://cdn.modrinth.com/data/9J38edBm/versions/FHJ02vVA/tab-list-fabric-2.3.0%2Bmc1.21.1.jar",
+      "size": 52656,
+      "root": true
+    },
+    {
+      "path": "mods/tavern_brawl-fabric-0.1.3+1.21.1.jar",
+      "slug": "tavern-brawl-rpg-series-plus",
+      "name": "Tavern Brawl (RPG Series Plus)",
+      "project-id": "PHJJhJPd",
+      "version-id": "MMEuYc00",
+      "version": "0.1.3+1.21.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "f1823bd4eb43a54a5bf3da66b8892dac868f9efc",
+        "sha512": "3684ce9d4a78c257c9935b0d3416e003c587b2fac2de2d7a54bfb055a9b710a016aa25588d66538a7b70618175de63e632f3fc8551a1fd6e265a1c2941f49728"
+      },
+      "url": "https://cdn.modrinth.com/data/PHJJhJPd/versions/MMEuYc00/tavern_brawl-fabric-0.1.3%2B1.21.1.jar",
+      "size": 174479,
+      "root": true
+    },
+    {
+      "path": "mods/tectonic-3.0.28-fabric-21.1.jar",
+      "slug": "tectonic",
+      "name": "Tectonic",
+      "project-id": "lWDHr9jE",
+      "version-id": "WdDiEKMn",
+      "version": "3.0.28-fabric-21.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "41e58bae9c22e5999bfa56ae92f45ecdee07f1cf",
+        "sha512": "a15a85fb5c6d134d0967fa3ccd6797fa28348b69937b65b2a3bcd6173609e84ae97bd8400eb01013167ceca3434bf97216e879d4b0277c007f6deda7aa076afd"
+      },
+      "url": "https://cdn.modrinth.com/data/lWDHr9jE/versions/WdDiEKMn/tectonic-3.0.28-fabric-21.1.jar",
+      "size": 458013,
+      "root": true
+    },
+    {
+      "path": "mods/trinkets-3.10.0.jar",
+      "slug": "trinkets",
+      "name": "Trinkets",
+      "project-id": "5aaWibi9",
+      "version-id": "JagCscwi",
+      "version": "3.10.0",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "3ea846c945a0559696501ff65b373c8ee8fd9b394604e9910b4ed710c3e07cadc674a615a2c3b385951a42253a418201975df951b3100053ed39afadc70221c9",
+        "sha1": "f54756f938c7c273713b9f97d4a987eec551e892"
+      },
+      "url": "https://cdn.modrinth.com/data/5aaWibi9/versions/JagCscwi/trinkets-3.10.0.jar",
+      "size": 272944,
+      "root": false
+    },
+    {
+      "path": "mods/witcher-class-mod-fabric-3.2.2+1.21.1.jar",
+      "slug": "witcher-rpg-class",
+      "name": "Witcher (RPG Series Plus)",
+      "project-id": "4eW1c7Gj",
+      "version-id": "qLOzS2MF",
+      "version": "3.2.2+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "cde5cca7c151de65036920be55cb69d0338fad5f113ee88e14252a929729e6e33baba810984bbc95f5fd45ec534ddb0c69defee32c946417942f4144733c04c5",
+        "sha1": "5a6a3f38e4dbc493ccb8fabc8c1e1054a20fb54f"
+      },
+      "url": "https://cdn.modrinth.com/data/4eW1c7Gj/versions/qLOzS2MF/witcher-class-mod-fabric-3.2.2%2B1.21.1.jar",
+      "size": 1688604,
+      "root": true
+    },
+    {
+      "path": "mods/wizards-fabric-3.1.3+1.21.1.jar",
+      "slug": "wizards",
+      "name": "Wizards (RPG Series)",
+      "project-id": "NkGaQMDA",
+      "version-id": "YXyLQF2i",
+      "version": "3.1.3+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "6336f1cd6af77440b1686aa3e569975d2a692977",
+        "sha512": "ce62927683444e85303298177be0e2d50cb8a73805658fa668de13bac858af77d4ed4171ea8f458c1b5e9605f6818e2099a846aaa63dcee7516d12a48f8cc7d1"
+      },
+      "url": "https://cdn.modrinth.com/data/NkGaQMDA/versions/YXyLQF2i/wizards-fabric-3.1.3%2B1.21.1.jar",
+      "size": 4542815,
+      "root": true
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+      "slug": "yacl",
+      "name": "YetAnotherConfigLib (YACL)",
+      "project-id": "1eAoo2KR",
+      "version-id": "o3cDn8Vp",
+      "version": "3.8.2+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "353169f85fa63e73ce9bdd0d4ddce54e3cbc4d71153a93c982f74c68fd93325986663f94fc2f2b10f4427e8b15a0485c608c5587b3840d933204b50ea4cb6d4c",
+        "sha1": "e075503382f70715ab9fc6f66d603397a86eb3e0"
+      },
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/o3cDn8Vp/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
+      "size": 1131265,
+      "root": false
+    }
+  ]
+}

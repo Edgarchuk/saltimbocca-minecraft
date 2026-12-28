@@ -1,0 +1,13 @@
+name = "[Let's Do] Foundation"
+filename = "letsdo-foundation-fabric-1.1.3.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/fUmGbGfK/versions/VeHYvair/letsdo-foundation-fabric-1.1.3.jar"
+hash-format = "sha512"
+hash = "3ba1096b7429f0bb4c925cfdae80338fbb41d22c8ddee61c22241516291cff222327dbfce6c9feb252a140adff36cacb76b8ccc5fa395b8970b08431dfa80881"
+
+[update.modrinth]
+mod-id = "fUmGbGfK"
+version = "VeHYvair"

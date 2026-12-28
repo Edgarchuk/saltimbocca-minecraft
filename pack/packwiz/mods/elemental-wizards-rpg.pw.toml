@@ -1,0 +1,13 @@
+name = "Elemental Wizards (RPG Series Plus)"
+filename = "elemental_wizards_rpg-fabric-3.2.3+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/PeZ4h4i0/versions/9s4F2FkO/elemental_wizards_rpg-fabric-3.2.3%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "f6cacd7d4eb2f39bc4abfc7413a9d03d84b1e08acc2b2c3c56a3bc6d4413c7787f7f932361e0e2275fa916f27b97264791bfef8c06e0e32de4ad080fb904e8bb"
+
+[update.modrinth]
+mod-id = "PeZ4h4i0"
+version = "9s4F2FkO"

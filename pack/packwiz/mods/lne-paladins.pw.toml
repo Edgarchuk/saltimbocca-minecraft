@@ -1,0 +1,13 @@
+name = "LNE Paladins & Priests Add On"
+filename = "lne_paladins-fabric-1.3.1+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/ysICqMga/versions/1uFKhG7x/lne_paladins-fabric-1.3.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "34bcd2acfd94980f37f963a018b1db6e7d88d07f779420675ca350f9297ade59dfaa0b66c5708e0da877669133aca6f0b3a7b96055c6cf11a71dc34a794f9240"
+
+[update.modrinth]
+mod-id = "ysICqMga"
+version = "1uFKhG7x"

@@ -1,0 +1,13 @@
+name = "Soulwarden (RPG Series Plus)"
+filename = "soulwarden-1.0.4+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/ty5TXYzD/versions/mSL3kxzM/soulwarden-1.0.4%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "c60e463531796051fe6f819d9edab02fb1b2c46dc283fa8190e5f397d2e53f1065151940641cb4e203a6b55c1a1dc20bfd9bfd7f75f404a84254e2f00dda2328"
+
+[update.modrinth]
+mod-id = "ty5TXYzD"
+version = "mSL3kxzM"

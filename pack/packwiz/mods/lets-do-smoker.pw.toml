@@ -1,0 +1,13 @@
+name = "[Let's Do] Smoker"
+filename = "smoker-1.0.3.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/j6CTL5tN/versions/xhyfmWRn/smoker-1.0.3.jar"
+hash-format = "sha512"
+hash = "0b2f6cc6d23258ffb69267f00f5ac681517cf774d95bba6cf3f638268de969d1c0ecb4dee66c23915a7c172b231c352d51539d24b63ee16685c7ce3b0031b3aa"
+
+[update.modrinth]
+mod-id = "j6CTL5tN"
+version = "xhyfmWRn"

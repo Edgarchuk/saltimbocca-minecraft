@@ -1,0 +1,13 @@
+name = "Druids (RPG Series Plus)"
+filename = "druids-fabric-1.4+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/flHIknzE/versions/3cyHZsow/druids-fabric-1.4%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "19a8aa84d3db795043c24e4bf0c2915ea10aca0591e2cac338b2e341d35d1c7a921d36660c1e579b7fdf7c036da2e8c60eda882af351f3f32bffdc6c4c8409ef"
+
+[update.modrinth]
+mod-id = "flHIknzE"
+version = "3cyHZsow"

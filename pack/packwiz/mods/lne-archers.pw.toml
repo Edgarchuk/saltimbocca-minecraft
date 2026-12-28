@@ -1,0 +1,13 @@
+name = "LNE Archers Add-On"
+filename = "lne_archers-fabric-1.3.1+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/Zl6rTul9/versions/FPA041Ug/lne_archers-fabric-1.3.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "f4a13df0630177520a20a0308555e4d398062aae63ee5664a34994ddb46a4c669e0246009ae4a59f2dda47e5ffa66ec1d41ee71b569318a6bf6a6f56ddf9902c"
+
+[update.modrinth]
+mod-id = "Zl6rTul9"
+version = "FPA041Ug"

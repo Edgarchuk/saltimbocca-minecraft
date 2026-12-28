@@ -1,0 +1,13 @@
+name = "[Let's Do] Vinery"
+filename = "letsdo-vinery-fabric-1.5.7.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/1DWmBJVA/versions/wd8YaUB4/letsdo-vinery-fabric-1.5.7.jar"
+hash-format = "sha512"
+hash = "d1891b48bb9b4967601e8da5b8ac7aac80b378d759225062076fa045cf41b90f17ea62d36c3cd0f992b8f2b7a14256ef05e9db8aecbb807d97e4c308089c286e"
+
+[update.modrinth]
+mod-id = "1DWmBJVA"
+version = "wd8YaUB4"

@@ -1,0 +1,11 @@
+[Unit]
+Description=Recover a Saltimbocca deployment interrupted by a reboot
+Before=saltimbocca.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/lib/saltimbocca/update.py --recover-at-boot
+RemainAfterExit=yes
+
+[Install]
+RequiredBy=saltimbocca.service

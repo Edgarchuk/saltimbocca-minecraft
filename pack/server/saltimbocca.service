@@ -1,0 +1,27 @@
+[Unit]
+Description=Saltimbocca Vanilla+ Minecraft pilot
+Wants=network-online.target
+After=network-online.target
+ConditionPathExists=/srv/minecraft/saltimbocca/run/fabric-server.jar
+ConditionPathExists=/srv/minecraft/saltimbocca/run/eula.txt
+
+[Service]
+Type=simple
+User=saltimbocca
+Group=saltimbocca
+WorkingDirectory=/srv/minecraft/saltimbocca/run
+Environment=MIN_RAM=2G MAX_RAM=8G
+ExecStart=/bin/bash /srv/minecraft/saltimbocca/run/start.sh
+Restart=on-failure
+RestartSec=10
+SuccessExitStatus=143
+TimeoutStopSec=120
+UMask=0027
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/minecraft/saltimbocca/run
+
+[Install]
+WantedBy=multi-user.target

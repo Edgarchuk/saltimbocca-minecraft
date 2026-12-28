@@ -1,0 +1,12 @@
+# Template installed only if server.properties does not yet exist.
+# Default listener is local-only until the host is ready.
+server-ip=127.0.0.1
+server-port=25565
+online-mode=true
+white-list=true
+enable-rcon=false
+enable-query=false
+max-players=10
+view-distance=8
+simulation-distance=6
+motd=Saltimbocca Vanilla+ | pilot

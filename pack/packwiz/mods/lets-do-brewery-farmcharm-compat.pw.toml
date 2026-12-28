@@ -1,0 +1,13 @@
+name = "[Let's Do] Brewery - Farm&Charm Compat"
+filename = "letsdo-brewery-fabric-2.1.15.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/b7NV2plI/versions/5vnMzRy1/letsdo-brewery-fabric-2.1.15.jar"
+hash-format = "sha512"
+hash = "0cb435c5b17565f034fca77332cb24ec8efbcd2e70e8bb331d4eead83a93145e5f07772591d9f449abf13a771701c7b522c5ba03585255bf45c268b0391cc356"
+
+[update.modrinth]
+mod-id = "b7NV2plI"
+version = "5vnMzRy1"

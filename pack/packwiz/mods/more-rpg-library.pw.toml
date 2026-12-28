@@ -1,0 +1,13 @@
+name = "More RPG Library"
+filename = "mrpg-lib-fabric-2.8.4+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/Wkc3lwHo/versions/TdQ9DlJj/mrpg-lib-fabric-2.8.4%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "7c8df0b8ac18baa1a72aba04d13ab8c586f0fa9ac27efd81b90fca5f76027df78f7ea8d7c44c490bfc2bbea398b59fa527cbd5f61b52f793b4ddd5ff148a5ece"
+
+[update.modrinth]
+mod-id = "Wkc3lwHo"
+version = "TdQ9DlJj"

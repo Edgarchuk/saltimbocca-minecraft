@@ -1,0 +1,13 @@
+name = "[Let's Do] Hearth & Timber"
+filename = "letsdo-hearth_and_timber-fabric-1.0.7.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/paO4gjmE/versions/x49Odwme/letsdo-hearth_and_timber-fabric-1.0.7.jar"
+hash-format = "sha512"
+hash = "779c05ad4f3e9cb2202227a23e65b63f0d4111509ffb09c33a930319298832e15f4955a6e501a72fb3977d8d58d2a086d40520ebf9626ff30843fa8be09a255c"
+
+[update.modrinth]
+mod-id = "paO4gjmE"
+version = "x49Odwme"

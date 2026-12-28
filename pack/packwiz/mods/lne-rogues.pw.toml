@@ -1,0 +1,13 @@
+name = "LNE Rogues & Warriors Add-On"
+filename = "lne_rogues-fabric-1.3.1+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/JEvQhsp7/versions/QGSMkXu2/lne_rogues-fabric-1.3.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "1e66ba793f32d3382080728ef77959cef182d06dd58c54aa75db1308d538f41ecc1bd7e350db34f23bd9a9f464560e2ea1fcaf2528d4d81787f22169ea08e3c8"
+
+[update.modrinth]
+mod-id = "JEvQhsp7"
+version = "QGSMkXu2"

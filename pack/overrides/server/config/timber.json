@@ -1,0 +1,22 @@
+{
+  "max_logs": 64,
+  "max_blocks": 1200,
+  "radius": 12,
+  "require_axe": 1,
+  "sneak": 1,
+  "durability": 1,
+  "chops": 0,
+  "chop_curve": 10,
+  "animation": 1,
+  "style": 0,
+  "land_blocks": 0,
+  "drops": 0,
+  "protect": 1,
+  "feedback": 1,
+  "replant": 0,
+  "knockback": 0,
+  "trunk_damage": 0,
+  "display_cap": 600,
+  "slice_ms": 2,
+  "tools": ["#minecraft:axes", "#c:tools/axe"]
+}

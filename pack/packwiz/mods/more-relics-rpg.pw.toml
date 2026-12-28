@@ -1,0 +1,13 @@
+name = "More Relics (RPG Series Plus)"
+filename = "more_relics-fabric-1.4.0+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/IZ3b4kEa/versions/tDP7LK0s/more_relics-fabric-1.4.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "e7e518c58e462a75a26c8cfd8214384cd0ea92b29006cc569df2fe879998c15ff93c195cbc6247c074ca0173f101441d45e65bb13fc64cbd41df993083498dc2"
+
+[update.modrinth]
+mod-id = "IZ3b4kEa"
+version = "tDP7LK0s"

@@ -1,0 +1,13 @@
+name = "[Let's Do] Candlelight - Farm&Charm compat"
+filename = "letsdo-candlelight-fabric-2.1.17.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/qwbArkQk/versions/1Jci8MUt/letsdo-candlelight-fabric-2.1.17.jar"
+hash-format = "sha512"
+hash = "bb3ac4ce50449514bad8330a422934d9fb3653e1fed7199ba4f19bdde1c5e56bea31d77ef05c21732633c8466ff5ca293565d67c300a5753eecfee1e7624ee67"
+
+[update.modrinth]
+mod-id = "qwbArkQk"
+version = "1Jci8MUt"

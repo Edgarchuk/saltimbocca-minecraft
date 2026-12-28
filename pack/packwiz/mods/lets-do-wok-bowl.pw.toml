@@ -1,0 +1,13 @@
+name = "[Let's Do] Wok & Bowl"
+filename = "letsdo-wok_and_bowl-fabric-1.0.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/FBfpHLRu/versions/uSfi5RSn/letsdo-wok_and_bowl-fabric-1.0.1.jar"
+hash-format = "sha512"
+hash = "9d67c28ab2520ab52bec6bb6b9230848ddd2258a54223e52423213e3b7187addff10daf796a342d14ba4a4cb4de4b9dd15e8f9708d1f788ae4de5828f55908aa"
+
+[update.modrinth]
+mod-id = "FBfpHLRu"
+version = "uSfi5RSn"

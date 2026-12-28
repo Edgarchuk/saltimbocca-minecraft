@@ -1,0 +1,13 @@
+name = "Witcher (RPG Series Plus)"
+filename = "witcher-class-mod-fabric-3.2.2+1.21.1.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/4eW1c7Gj/versions/qLOzS2MF/witcher-class-mod-fabric-3.2.2%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "cde5cca7c151de65036920be55cb69d0338fad5f113ee88e14252a929729e6e33baba810984bbc95f5fd45ec534ddb0c69defee32c946417942f4144733c04c5"
+
+[update.modrinth]
+mod-id = "4eW1c7Gj"
+version = "qLOzS2MF"
