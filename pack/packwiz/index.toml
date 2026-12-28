@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/roadarchitect.json"
+hash = "5329e488b87d279316d0e18a1f8c0b27cc307ac5a9c520229b5647f9aa65396e"
+
+[[files]]
 file = "mods/aa4-atlas.pw.toml"
 hash = "cc70fb82697e6b5f4871c866abc7ef37c582f0faa041881888fd57de9f1a013c"
 metafile = true
@@ -416,6 +420,11 @@ hash = "47cae19d8b880293660f9e0bb7c30b34f65a0bcebec728857c5ac765b4000d96"
 metafile = true
 
 [[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "ece8ad46338b655c9485df8acb8833729ebf09aeeca990c82d6c190e890cd008"
+metafile = true
+
+[[files]]
 file = "mods/modmenu.pw.toml"
 hash = "904fac6fd50044100f4824319f888c7add7f5ec580c9e4c9d262fef2768e4dc3"
 metafile = true
@@ -483,6 +492,11 @@ metafile = true
 [[files]]
 file = "mods/relics-rpg.pw.toml"
 hash = "d905011d6946665cb45a53997139b7578abf65c94d4fdc157db853964f560d29"
+metafile = true
+
+[[files]]
+file = "mods/roadarchitect.pw.toml"
+hash = "1058435a08df07aba4b1705a68847e32576b5b3f4a059ef7e088bbc14f0c0558"
 metafile = true
 
 [[files]]
@@ -627,6 +641,11 @@ metafile = true
 [[files]]
 file = "mods/trinkets.pw.toml"
 hash = "3729b9111017ea9c01c10f8ca3c6cb474e912fbea9de07b866c4b01530a9302e"
+metafile = true
+
+[[files]]
+file = "mods/via-romana.pw.toml"
+hash = "cbe0ec65b3f7c1f589db98c492aab09c9b02c0a3affffcde2fbcf704c3105ca1"
 metafile = true
 
 [[files]]

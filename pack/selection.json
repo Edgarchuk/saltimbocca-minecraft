@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.15-pilot",
+  "version": "0.1.16-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "side-overrides": {
@@ -112,10 +112,14 @@
       "Supplementaries": "hkiZ4529",
       "Carry On": "ortckY6P",
       "Dusty Decorations": "NAjB56fr",
+      "Chipped": "6h2mVZcb",
       "Envelope": "d5eMJMiw",
       "Simple Copper Pipes": "fqnHjgrV",
       "AA4 Atlas": "6qNlFux1",
       "Path Exponential": "4Pb9Bjyv",
+      "RoadArchitect": "SRa3N6UF",
+      "Via Romana": "fmaeNE42",
+      "MidnightLib (required by Via Romana)": "as2ZKoB1",
       "Simple Voice Chat": "VS5X7jZd",
       "FerriteCore": "sOzRw3CG"
     },

@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.15-pilot",
+  "version": "0.1.16-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "files": [
@@ -1716,6 +1716,26 @@
       "root": false
     },
     {
+      "path": "mods/midnightlib-fabric-1.9.3+1.21.1.jar",
+      "slug": "midnightlib",
+      "name": "MidnightLib",
+      "project-id": "codAaoxh",
+      "version-id": "as2ZKoB1",
+      "version": "1.9.3+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "bfab6bec9dfe4800237861df4d1749cc42770a81599d7a4f2c3dd83efca91347faa113240c63e20c1135593cce6dbcde517512083c4dfd5efab12df0f4f95e69",
+        "sha1": "6595a90351e827b99b36fa2c6ef1dde1a4c8fdf1"
+      },
+      "url": "https://cdn.modrinth.com/data/codAaoxh/versions/as2ZKoB1/midnightlib-fabric-1.9.3%2B1.21.1.jar",
+      "size": 58781,
+      "root": true
+    },
+    {
       "path": "mods/modmenu-11.0.5.jar",
       "slug": "modmenu",
       "name": "Mod Menu",
@@ -1988,6 +2008,26 @@
       },
       "url": "https://cdn.modrinth.com/data/BDQucwF0/versions/N9LYLPCa/relics-fabric-1.4.0%2B1.21.1.jar",
       "size": 2190674,
+      "root": true
+    },
+    {
+      "path": "mods/roadarchitect-1.6.6-fabric+1.21.1.jar",
+      "slug": "roadarchitect",
+      "name": "RoadArchitect",
+      "project-id": "dLRvLyY3",
+      "version-id": "SRa3N6UF",
+      "version": "1.6.6-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "bf72bac35915a364e8ec04967a4bf3eba1831014",
+        "sha512": "b48dbb012bdc380120075425791d187b5713e3b0e014279136fee50363ce7e8ed083ef490fdec333dc4bbc34734329b45615bad5e2fd94a980fcab7668810c0e"
+      },
+      "url": "https://cdn.modrinth.com/data/dLRvLyY3/versions/SRa3N6UF/roadarchitect-1.6.6-fabric%2B1.21.1.jar",
+      "size": 1255462,
       "root": true
     },
     {
@@ -2538,6 +2578,26 @@
       "url": "https://cdn.modrinth.com/data/5aaWibi9/versions/JagCscwi/trinkets-3.10.0.jar",
       "size": 272944,
       "root": false
+    },
+    {
+      "path": "mods/via_romana-3.0.3+1.21.1-fabric.jar",
+      "slug": "via-romana",
+      "name": "Via Romana",
+      "project-id": "FVToiKwr",
+      "version-id": "fmaeNE42",
+      "version": "3.0.3+1.21.1-fabric",
+      "channel": "beta",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "bc08aa8e8992a4f31677d98c3b5b986ae145f75e",
+        "sha512": "3f5cff5196164251cb35b3108c13d9b497b758153cd97914ff11b6493bad43bd56fb9d468b24bd406fbe08ac2b7c5987e04daa39e2603cff90737bdf9034497b"
+      },
+      "url": "https://cdn.modrinth.com/data/FVToiKwr/versions/fmaeNE42/via_romana-3.0.3%2B1.21.1-fabric.jar",
+      "size": 2814530,
+      "root": true
     },
     {
       "path": "mods/witcher-class-mod-fabric-3.2.2+1.21.1.jar",

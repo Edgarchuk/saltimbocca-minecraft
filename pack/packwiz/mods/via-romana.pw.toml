@@ -1,0 +1,13 @@
+name = "Via Romana"
+filename = "via_romana-3.0.3+1.21.1-fabric.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/FVToiKwr/versions/fmaeNE42/via_romana-3.0.3%2B1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "3f5cff5196164251cb35b3108c13d9b497b758153cd97914ff11b6493bad43bd56fb9d468b24bd406fbe08ac2b7c5987e04daa39e2603cff90737bdf9034497b"
+
+[update.modrinth]
+mod-id = "FVToiKwr"
+version = "fmaeNE42"

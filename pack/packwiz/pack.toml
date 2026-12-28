@@ -1,11 +1,11 @@
 name = "Saltimbocca Vanilla+"
-version = "0.1.15-pilot"
+version = "0.1.16-pilot"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "8e22cb991bf2c7cc3d29566cdb248599585aa2323f05f762d4ffb6418fb5f350"
+hash = "e45db0148d53dee90b9698b49f2808c2c90e16d62dbb23c7960d2052597b7b7a"
 
 [versions]
 minecraft = "1.21.1"
