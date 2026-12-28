@@ -1,0 +1,9 @@
+name = "[Let's Do Addon] Structures (Unofficial 1.21.1 Port)"
+filename = "letsdoaddon-structures-1.7.2-mc1.21.1-fabric.jar"
+side = "server"
+pin = true
+
+[download]
+url = "https://edge.forgecdn.net/files/9329/900/letsdoaddon-structures-1.7.2-mc1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "9cec145e362d47a3f353fa3b597ba8bbc0d3a1a09426711d8ad41a1315bf5fdcec5ff0fd194100d684afec77dc7ab423bfc18c20cd4e732c8158404db5311997"

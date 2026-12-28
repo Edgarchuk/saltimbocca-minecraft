@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.13-pilot",
+  "version": "0.1.14-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "side-overrides": {
@@ -32,12 +32,36 @@
       "size": 1248620,
       "root": true,
       "source": "curseforge"
+    },
+    {
+      "path": "mods/letsdoaddon-structures-1.7.2-mc1.21.1-fabric.jar",
+      "slug": "lets-do-addon-structures-unofficial",
+      "name": "[Let's Do Addon] Structures (Unofficial 1.21.1 Port)",
+      "project-id": "1766658",
+      "version-id": "9329900",
+      "version": "1.7.2+1.21.1",
+      "channel": "beta",
+      "sides": ["server"],
+      "hashes": {
+        "sha1": "516571924d00ccb528d1dc8a55318eea138ea8e8",
+        "sha512": "9cec145e362d47a3f353fa3b597ba8bbc0d3a1a09426711d8ad41a1315bf5fdcec5ff0fd194100d684afec77dc7ab423bfc18c20cd4e732c8158404db5311997"
+      },
+      "url": "https://edge.forgecdn.net/files/9329/900/letsdoaddon-structures-1.7.2-mc1.21.1-fabric.jar",
+      "size": 269358,
+      "root": true,
+      "source": "curseforge"
     }
   ],
   "roots": {
     "both": {
       "Distant Horizons": "tEprc6zx",
       "Tectonic": "WdDiEKMn",
+      "YUNG's API": "9rzwORd6",
+      "YUNG's Cave Biomes": "geZa9lJS",
+      "AzureLib": "3Jw8UYb7",
+      "Let's Do Foundation": "VeHYvair",
+      "Moonlight Lib": "wummQGeJ",
+      "Skill Tree": "DW1WcXvI",
       "Draugr Invasion": "1am31JbC",
       "Elder Scrolls Core": "4F6T7K82",
       "Artifacts": "cTss6Iq4",
@@ -106,7 +130,19 @@
       "Epic Structures: Witch Huts": "WAWShTQy",
       "Epic Structures: Dungeons": "rOO1d5v3",
       "Epic Structures: Igloo": "nXW1eymX",
-      "Epic Structures: Jungle Temples": "aN4PmOt6"
+      "Epic Structures: Jungle Temples": "aN4PmOt6",
+      "YUNG's Better Caves": "E2kXKiNY",
+      "YUNG's Better Desert Temples": "M6eeDRkC",
+      "YUNG's Better Dungeons": "fQ7EjDPE",
+      "YUNG's Better End Island": "zpUYcjIg",
+      "YUNG's Better Jungle Temples": "uiGCmR8O",
+      "YUNG's Better Mineshafts": "4ybDuGhA",
+      "YUNG's Better Nether Fortresses": "gxBGYcIL",
+      "YUNG's Better Ocean Monuments": "TGK6gpeO",
+      "YUNG's Better Strongholds": "uYZShp1p",
+      "YUNG's Better Witch Huts": "bdpPtvTn",
+      "YUNG's Bridges": "8h9N9fvs",
+      "YUNG's Extras": "aVsikHca"
     },
     "client": {
       "Sodium": "P6SEPTir",
@@ -132,6 +168,7 @@
       "ShulkerBoxTooltip": "NSrItCES",
       "Controlling": "MlF11VHz",
       "Mod Menu": "6lgOkclV",
+      "YUNG's Menu Tweaks": "ROfVrQnL",
       "Smooth Gui": "qa0ECsp5",
       "Smooth Hover": "swoyRmMj",
       "Smooth Scrolling": "1HA8AoCS",

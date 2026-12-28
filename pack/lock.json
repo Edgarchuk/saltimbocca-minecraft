@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.13-pilot",
+  "version": "0.1.14-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "files": [
@@ -200,7 +200,7 @@
       },
       "url": "https://cdn.modrinth.com/data/7zlUOZvb/versions/3Jw8UYb7/azurelib-fabric-1.21.1-3.2.14.jar",
       "size": 1460030,
-      "root": false
+      "root": true
     },
     {
       "path": "mods/bards_rpg-fabric-1.2.3-1.21.1.jar",
@@ -1100,6 +1100,26 @@
       "root": true
     },
     {
+      "path": "mods/letsdoaddon-structures-1.7.2-mc1.21.1-fabric.jar",
+      "slug": "lets-do-addon-structures-unofficial",
+      "name": "[Let's Do Addon] Structures (Unofficial 1.21.1 Port)",
+      "project-id": "1766658",
+      "version-id": "9329900",
+      "version": "1.7.2+1.21.1",
+      "channel": "beta",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha1": "516571924d00ccb528d1dc8a55318eea138ea8e8",
+        "sha512": "9cec145e362d47a3f353fa3b597ba8bbc0d3a1a09426711d8ad41a1315bf5fdcec5ff0fd194100d684afec77dc7ab423bfc18c20cd4e732c8158404db5311997"
+      },
+      "url": "https://edge.forgecdn.net/files/9329/900/letsdoaddon-structures-1.7.2-mc1.21.1-fabric.jar",
+      "size": 269358,
+      "root": true,
+      "source": "curseforge"
+    },
+    {
       "path": "mods/letsdo-alpinewhispers-fabric-1.0.6.jar",
       "slug": "lets-do-alpine-whispers",
       "name": "[Let's Do] Alpine Whispers",
@@ -1296,7 +1316,7 @@
       },
       "url": "https://cdn.modrinth.com/data/fUmGbGfK/versions/VeHYvair/letsdo-foundation-fabric-1.1.3.jar",
       "size": 1222220,
-      "root": false
+      "root": true
     },
     {
       "path": "mods/letsdo-furniture-fabric-1.1.11.jar",
@@ -1772,7 +1792,7 @@
       },
       "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/wummQGeJ/moonlight-1.21.1-3.9.7-fabric.jar",
       "size": 2432554,
-      "root": false
+      "root": true
     },
     {
       "path": "mods/more_relics-fabric-1.4.0+1.21.1.jar",
@@ -2146,7 +2166,7 @@
       },
       "url": "https://cdn.modrinth.com/data/PjDhruSC/versions/DW1WcXvI/skill_tree-fabric-1.6.1%2B1.21.1.jar",
       "size": 2989796,
-      "root": false
+      "root": true
     },
     {
       "path": "mods/puffish_skills-0.19.2-1.21-fabric.jar",
@@ -2520,6 +2540,26 @@
       "root": true
     },
     {
+      "path": "mods/TerraBlender-fabric-1.21.1-4.1.0.8.jar",
+      "slug": "terrablender",
+      "name": "TerraBlender",
+      "project-id": "kkmrDlKT",
+      "version-id": "XNtIBXyQ",
+      "version": "4.1.0.8",
+      "channel": "beta",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "f933f0c70babe3cf1efe3b8121486f26db9d48799b6d50557ec4f7bc47e553fe00c837f4940d70aa2eab7f13f91065a9e56c0cc53f8aa2393edaf423f80997b8",
+        "sha1": "4a969dae334681103d3a0977b9448be0c7f4fe07"
+      },
+      "url": "https://cdn.modrinth.com/data/kkmrDlKT/versions/XNtIBXyQ/TerraBlender-fabric-1.21.1-4.1.0.8.jar",
+      "size": 337990,
+      "root": false
+    },
+    {
       "path": "mods/trinkets-3.10.0.jar",
       "slug": "trinkets",
       "name": "Trinkets",
@@ -2597,6 +2637,293 @@
       "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/o3cDn8Vp/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
       "size": 1131265,
       "root": false
+    },
+    {
+      "path": "mods/YungsApi-1.21.1-Fabric-5.1.9.jar",
+      "slug": "yungs-api",
+      "name": "YUNG's API",
+      "project-id": "Ua7DFN59",
+      "version-id": "9rzwORd6",
+      "version": "1.21.1-Fabric-5.1.9",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "5043333d42236c477f7269d4735ec1e0b782ccabf8152adfd2ed2767ebec9d22c5d05b7cb90464934241fc223b3d12ed4d786ac68b4b0dd46dfe5aa69149b4c3",
+        "sha1": "28f46d1f21cf5b1ccb2efbccda6ba66ab2168407"
+      },
+      "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/9rzwORd6/YungsApi-1.21.1-Fabric-5.1.9.jar",
+      "size": 1284146,
+      "root": true
+    },
+    {
+      "path": "mods/YungsBetterCaves-1.21.1-Fabric-3.1.6.jar",
+      "slug": "yungs-better-caves",
+      "name": "YUNG's Better Caves",
+      "project-id": "Dfu00ggU",
+      "version-id": "E2kXKiNY",
+      "version": "1.21.1-Fabric-3.1.6",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha1": "5bd87a90447101b6bf71afccc0d73dd95a7b66a4",
+        "sha512": "49afd9d100c4c3278b41f4392e7476b9612757d7ec255e2adfd7a61d00f8c2db17adc9a3d3d20262f391285eec91db358e7507a02fc0e1c6337f5d6445339710"
+      },
+      "url": "https://cdn.modrinth.com/data/Dfu00ggU/versions/E2kXKiNY/YungsBetterCaves-1.21.1-Fabric-3.1.6.jar",
+      "size": 527316,
+      "root": true
+    },
+    {
+      "path": "mods/YungsBetterDesertTemples-1.21.1-Fabric-4.1.5.jar",
+      "slug": "yungs-better-desert-temples",
+      "name": "YUNG's Better Desert Temples",
+      "project-id": "XNlO7sBv",
+      "version-id": "M6eeDRkC",
+      "version": "1.21.1-Fabric-4.1.5",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha1": "cdefe7b69ea8f3d14dffbad19024a85cccc9478a",
+        "sha512": "2bed532391cd1f2e5ed7986220f3b4c23d0c1302366b61baf1ca62a9620000bd58964cfd9a62fc52abbc95e76c1b3a4f85fbe88ca0a4006612f0493585c99084"
+      },
+      "url": "https://cdn.modrinth.com/data/XNlO7sBv/versions/M6eeDRkC/YungsBetterDesertTemples-1.21.1-Fabric-4.1.5.jar",
+      "size": 1033207,
+      "root": true
+    },
+    {
+      "path": "mods/YungsBetterDungeons-1.21.1-Fabric-5.1.4.jar",
+      "slug": "yungs-better-dungeons",
+      "name": "YUNG's Better Dungeons",
+      "project-id": "o1C1Dkj5",
+      "version-id": "fQ7EjDPE",
+      "version": "1.21.1-Fabric-5.1.4",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha1": "1596a14713ed6c1d9deb5a3a328774e9bfa39de6",
+        "sha512": "4a11b1b1f845ddd1709e6a6cad6c6d5043704afbd4b97cb2afcd316f8fdcf6e398f8dd55480d02e32326ac5b49b6b273ec99cd2b1e311bed24f786e6d176612c"
+      },
+      "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/fQ7EjDPE/YungsBetterDungeons-1.21.1-Fabric-5.1.4.jar",
+      "size": 909660,
+      "root": true
+    },
+    {
+      "path": "mods/YungsBetterEndIsland-1.21.1-Fabric-3.1.2.jar",
+      "slug": "yungs-better-end-island",
+      "name": "YUNG's Better End Island",
+      "project-id": "2BwBOmBQ",
+      "version-id": "zpUYcjIg",
+      "version": "1.21.1-Fabric-3.1.2",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha512": "b26e84469e6d66bbc2deefec0b6ed7d93db2b374d7c4bb495e7178e668efb320a5793b42c1b0dd08f71513a4c25faee881e8d81b64eadacb1c34af1619a0f6cf",
+        "sha1": "22baef6e01ec03f9c340ce79750954557ef0a758"
+      },
+      "url": "https://cdn.modrinth.com/data/2BwBOmBQ/versions/zpUYcjIg/YungsBetterEndIsland-1.21.1-Fabric-3.1.2.jar",
+      "size": 522278,
+      "root": true
+    },
+    {
+      "path": "mods/YungsBetterJungleTemples-1.21.1-Fabric-3.1.2.jar",
+      "slug": "yungs-better-jungle-temples",
+      "name": "YUNG's Better Jungle Temples",
+      "project-id": "z9Ve58Ih",
+      "version-id": "uiGCmR8O",
+      "version": "1.21.1-Fabric-3.1.2",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha512": "0b2912606607e4e85cd9b713c3d08986c4e7662da8964cad86d230ef13f57fd53adc7b7447145db95c6c3e9c85edb6c3a115a9f3126965855577792e29876e97",
+        "sha1": "e07884b736c40c6bc7632eb6ae57b7642f96128f"
+      },
+      "url": "https://cdn.modrinth.com/data/z9Ve58Ih/versions/uiGCmR8O/YungsBetterJungleTemples-1.21.1-Fabric-3.1.2.jar",
+      "size": 923910,
+      "root": true
+    },
+    {
+      "path": "mods/YungsBetterMineshafts-1.21.1-Fabric-5.1.1.jar",
+      "slug": "yungs-better-mineshafts",
+      "name": "YUNG's Better Mineshafts",
+      "project-id": "HjmxVlSr",
+      "version-id": "4ybDuGhA",
+      "version": "1.21.1-Fabric-5.1.1",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha1": "109ff2fb19cd42d1731ea4ed17efbd9b5c1187dc",
+        "sha512": "f19c53ecac52866f65e1791f7b46ecc68fff6b1912ac47b42bf64097012262691c7184ea4a95db5e7bfcfda6c9532138dfe29e29af4ab108a407807a8db28074"
+      },
+      "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/4ybDuGhA/YungsBetterMineshafts-1.21.1-Fabric-5.1.1.jar",
+      "size": 615927,
+      "root": true
+    },
+    {
+      "path": "mods/YungsBetterNetherFortresses-1.21.1-Fabric-3.1.5.jar",
+      "slug": "yungs-better-nether-fortresses",
+      "name": "YUNG's Better Nether Fortresses",
+      "project-id": "Z2mXHnxP",
+      "version-id": "gxBGYcIL",
+      "version": "1.21.1-Fabric-3.1.5",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha1": "99096e90aba45f3fb4eec5b9daa8acdb6497fa72",
+        "sha512": "74f9327ce3d17e78bef1945d6b241498f517e6e5ffae37c5c7a8acdc15b53bebf7447644517f76c4cecbf8a8530a888b6ee5035cf4f3b8e9441a2f665f7385d3"
+      },
+      "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/gxBGYcIL/YungsBetterNetherFortresses-1.21.1-Fabric-3.1.5.jar",
+      "size": 736418,
+      "root": true
+    },
+    {
+      "path": "mods/YungsBetterOceanMonuments-1.21.1-Fabric-4.1.2.jar",
+      "slug": "yungs-better-ocean-monuments",
+      "name": "YUNG's Better Ocean Monuments",
+      "project-id": "3dT9sgt4",
+      "version-id": "TGK6gpeO",
+      "version": "1.21.1-Fabric-4.1.2",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha512": "2ad568affe005aa49be225ca1ce43272d773140dee7053ee4a5981288b5ef7ee92536a1d041ae3f00b6399de2f499abd1bf905cfbb764d569a99dd9b2cf8841f",
+        "sha1": "e8b566f5c941018cbd0bf8a32aa4c4ea3a410bfd"
+      },
+      "url": "https://cdn.modrinth.com/data/3dT9sgt4/versions/TGK6gpeO/YungsBetterOceanMonuments-1.21.1-Fabric-4.1.2.jar",
+      "size": 1150417,
+      "root": true
+    },
+    {
+      "path": "mods/YungsBetterStrongholds-1.21.1-Fabric-5.1.3.jar",
+      "slug": "yungs-better-strongholds",
+      "name": "YUNG's Better Strongholds",
+      "project-id": "kidLKymU",
+      "version-id": "uYZShp1p",
+      "version": "1.21.1-Fabric-5.1.3",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha512": "01e467a5237a338d8347b79d2e99659a362b777c4ac10bf6e75382be072b645277b58c655b9b4ad69956f9836601c3a52c733ad437d1f6bd53ea13976545edaa",
+        "sha1": "1ef8824995ea5e4e556b354d3195a3187aa1602f"
+      },
+      "url": "https://cdn.modrinth.com/data/kidLKymU/versions/uYZShp1p/YungsBetterStrongholds-1.21.1-Fabric-5.1.3.jar",
+      "size": 587855,
+      "root": true
+    },
+    {
+      "path": "mods/YungsBetterWitchHuts-1.21.1-Fabric-4.1.1.jar",
+      "slug": "yungs-better-witch-huts",
+      "name": "YUNG's Better Witch Huts",
+      "project-id": "t5FRdP87",
+      "version-id": "bdpPtvTn",
+      "version": "1.21.1-Fabric-4.1.1",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha512": "ca6749bd01cd5b623d6f58561a57c2e2a8f769c31e3947fceac22e495f5da5b803d05777c6e3e122da40c4dd49444d58aaface0220b0a3106a5b5e27658b2d9f",
+        "sha1": "52389a853f0b0d7d134147a1be842675e5c67e40"
+      },
+      "url": "https://cdn.modrinth.com/data/t5FRdP87/versions/bdpPtvTn/YungsBetterWitchHuts-1.21.1-Fabric-4.1.1.jar",
+      "size": 298721,
+      "root": true
+    },
+    {
+      "path": "mods/YungsBridges-1.21.1-Fabric-5.1.1.jar",
+      "slug": "yungs-bridges",
+      "name": "YUNG's Bridges",
+      "project-id": "Ht4BfYp6",
+      "version-id": "8h9N9fvs",
+      "version": "1.21.1-Fabric-5.1.1",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha1": "58dc490d1ba8e1cfa08ef42f805eb03df2314fb0",
+        "sha512": "435c18442ca94c3b44a6972dddca7ca0f2437427627340b1c5aab7ac41001c9d9e5225de34b493acb0fec57f0fc1fe93818e0dc05d76bb059c6608e0155efb2f"
+      },
+      "url": "https://cdn.modrinth.com/data/Ht4BfYp6/versions/8h9N9fvs/YungsBridges-1.21.1-Fabric-5.1.1.jar",
+      "size": 261209,
+      "root": true
+    },
+    {
+      "path": "mods/YungsCaveBiomes-1.21.1-Fabric-3.1.1.jar",
+      "slug": "yungs-cave-biomes",
+      "name": "YUNG's Cave Biomes",
+      "project-id": "cs7iGVq1",
+      "version-id": "geZa9lJS",
+      "version": "1.21.1-Fabric-3.1.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "b7fd6386b6652366a950375d352f011310fb40c14aef668d9cf1a4f63080ae3d6b46db302117a32359fbff3327b23b7275f0e39b487e9261f2e5b66a3dbe0409",
+        "sha1": "cffaf7a9f2184d6a19255802eac7f9a0b9acaf52"
+      },
+      "url": "https://cdn.modrinth.com/data/cs7iGVq1/versions/geZa9lJS/YungsCaveBiomes-1.21.1-Fabric-3.1.1.jar",
+      "size": 13130733,
+      "root": true
+    },
+    {
+      "path": "mods/YungsExtras-1.21.1-Fabric-5.1.1.jar",
+      "slug": "yungs-extras",
+      "name": "YUNG's Extras",
+      "project-id": "ZYgyPyfq",
+      "version-id": "aVsikHca",
+      "version": "1.21.1-Fabric-5.1.1",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha512": "a5b3281fc482167864745df34d80c834c42aa434f372ebb6ccb0cd84a8882ce344c247db5a8dea0300fe30ef39e2a85fa650216ff12adeb6c435e182e0ae2e55",
+        "sha1": "9f27e1c879b6569f4a1a4b4ef082698081082a32"
+      },
+      "url": "https://cdn.modrinth.com/data/ZYgyPyfq/versions/aVsikHca/YungsExtras-1.21.1-Fabric-5.1.1.jar",
+      "size": 325985,
+      "root": true
+    },
+    {
+      "path": "mods/YungsMenuTweaks-1.21.1-Fabric-2.1.2.jar",
+      "slug": "yungs-menu-tweaks",
+      "name": "YUNG's Menu Tweaks",
+      "project-id": "Hcy2DFKF",
+      "version-id": "ROfVrQnL",
+      "version": "1.21.1-Fabric-2.1.2",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "0e5cd18ee58f199bfe4476d34c20cf5c908e3a69",
+        "sha512": "c05bfbd328d4f152b87be212fc7f0c9c6aba92de93eb6c410424875d31764e15bc803d6b6b7ff13b45235a3162574d6f6aa95c451aab1038d706964fc70e18e2"
+      },
+      "url": "https://cdn.modrinth.com/data/Hcy2DFKF/versions/ROfVrQnL/YungsMenuTweaks-1.21.1-Fabric-2.1.2.jar",
+      "size": 281977,
+      "root": true
     }
   ]
 }
