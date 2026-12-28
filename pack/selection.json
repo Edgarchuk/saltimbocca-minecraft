@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.10-pilot",
+  "version": "0.1.11-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "side-overrides": {
@@ -41,6 +41,7 @@
       "Draugr Invasion": "1am31JbC",
       "Elder Scrolls Core": "4F6T7K82",
       "Artifacts": "cTss6Iq4",
+      "Lootr": "YEKG3CzF",
       "Final Breath": "8p9g1jWl",
       "Relics RPG": "N9LYLPCa",
       "More Relics": "tDP7LK0s",

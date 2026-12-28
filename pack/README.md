@@ -1,9 +1,9 @@
-# Saltimbocca Vanilla+ 0.1.10-pilot
+# Saltimbocca Vanilla+ 0.1.11-pilot
 
 Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. Это пилот, не постоянный мир.
 
-- [Клиент для Modrinth App / Prism Launcher](https://github.com/Edgarchuk/saltimbocca-minecraft/releases/download/v0.1.10-pilot/saltimbocca-0.1.10-pilot.mrpack): импортировать в новый профиль. В архиве манифест и пресеты; лаунчер сам скачивает JAR и ресурспаки.
-- [Серверный архив с Idle Pregen](https://github.com/Edgarchuk/saltimbocca-minecraft/releases/download/v0.1.10-pilot/saltimbocca-0.1.10-pilot-server.zip) и [инструкция запуска и прегена](server/OPERATIONS.md).
+- [Клиент для Modrinth App / Prism Launcher](https://github.com/Edgarchuk/saltimbocca-minecraft/releases/download/v0.1.11-pilot/saltimbocca-0.1.11-pilot.mrpack): импортировать в новый профиль. В архиве манифест и пресеты; лаунчер сам скачивает JAR и ресурспаки.
+- [Серверный архив с Idle Pregen](https://github.com/Edgarchuk/saltimbocca-minecraft/releases/download/v0.1.11-pilot/saltimbocca-0.1.11-pilot-server.zip) и [инструкция запуска и прегена](server/OPERATIONS.md).
 - `selection.json` — корневой набор; `lock.json` — зафиксированный полный набор с хешами; `packwiz/pack.toml` — сгенерированный Packwiz-профиль. Сторонние JAR не хранятся в проекте.
 - `python3 pack/build.py` пересобирает локальные архивы (без Idle Pregen) и Packwiz-метаданные из lock без сети. `python3 pack/build.py --resolve` заново разрешает зависимости через Modrinth; после этого проверьте diff. Полные релизные архивы собирает GitHub Actions по тегу; см. [порядок выпуска](deploy/README.md).
 
@@ -12,6 +12,8 @@ Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. Это пилот, не посто
 Draugr, Elder Scrolls Core, Artifacts, Relics RPG + More Relics, все 13 отобранных классовых модов и четыре LNE-аддона, Let’s Do, Tectonic, дороги Path Exponential, книжный атлас с выключенным HUD, звук и анимации. DH включён с обеих сторон; Chunky — серверный запасной прегенератор. Нет Lootr, Waystones, приватов и Voxy. Let’s Do Legacy 1.0.3 исключён: падение на регистрации сети через Architectury 13.0.11 и 13.0.12. Остальные 18 модулей Let’s Do из списка оставлены.
 
 ## Статус проверки
+
+В `0.1.11-pilot` добавлен [Lootr](https://modrinth.com/mod/lootr/version/YEKG3CzF) на клиент и сервер. Поддерживаемые контейнеры с таблицей добычи дают личный лут; командная добыча и автоматическое пополнение отключены. Нативный режим личной добычи Draugr на основном сервере оставлен включённым (`sharedDraugrChest: true`). Уже открытые сундуки не восстанавливаются.
 
 В `0.1.10-pilot` клиентский [Shine 1.0.0](https://modrinth.com/mod/shine/version/S3s0aITt) удалён: он загружается до меню, но при рендере мира падает с Sodium 0.8.15, поскольку ожидает точки патча шейдера Sodium 0.6.13. Не использовать экспорт `0.1.9-pilot`. Серверный набор модов не изменился.
 

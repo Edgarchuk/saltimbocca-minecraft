@@ -351,6 +351,11 @@ hash = "f3a41417b3fe1a8c5eaedf333e84d7ec21f0e48ef809004aa4de2a6e829f9ca8"
 metafile = true
 
 [[files]]
+file = "mods/lootr.pw.toml"
+hash = "c993ba1034b6606ed4e95cf259161f1c2b688e416f44f0034d529c0f3d017280"
+metafile = true
+
+[[files]]
 file = "mods/mcqoy.pw.toml"
 hash = "fb52ddbf930d7e2ee424db838a7e305215da12025128a5387823b266d2c898e4"
 metafile = true
