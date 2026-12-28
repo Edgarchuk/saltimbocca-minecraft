@@ -1,0 +1,21 @@
+{
+  "biolith.command.describe.biome.moderner_beta": "Современный бета-биом: ",
+  "biolith.command.describe.biome.nearest": "ближайший: ",
+  "biolith.command.describe.biome.none": "(нет)",
+  "biolith.command.describe.biome.replacement": "Запасной биом: ",
+  "biolith.command.describe.biome.scale": "масштаб",
+  "biolith.command.describe.biome.sub": "Выбран суббиом: ",
+  "biolith.command.describe.biome.terrablender": "Биом ТерраБлендера: ",
+  "biolith.command.describe.biome.vanilla": "Ванильный биом/данные: ",
+  "biolith.command.describe.header": "значения биома",
+  "biolith.command.describe.nonPlayer": "Звонящий не является игроком; пожалуйста, укажите организацию или должность.",
+  "biolith.command.describe.notOurs": "Целевой размер не изменяется Биолитом.",
+  "biolith.command.help": "Варианты команды:\n  §9/biolith help§r — информация о команде Biolith.\n  §9/biolith описать§r — информация о биоме и шуме.",
+  "biolith.command.help.describe": "§9/biolith описать [at (<entity>|<position>)]§r - Информация о шуме и выборе биома",
+  "biolith.command.help.missing": "§eПо указанной команде нет справки.",
+  "biolith.command.hint": "§6(Попробуйте «§9/biolith help§6» для получения информации о команде...)",
+  "biolith.world.minecraft.overworld": "Внешний мир",
+  "biolith.world.minecraft.the_end": "Конец",
+  "biolith.world.minecraft.the_nether": "Пустота",
+  "modmenu.descriptionTranslation.biolith": "Утилиты генерации мира терраформерами"
+}

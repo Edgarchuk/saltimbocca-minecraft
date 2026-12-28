@@ -1,0 +1,5 @@
+{
+  "shulkerboxtooltip.colors.shulkerboxtooltip.default.generic_container": "Общий контейнер",
+  "shulkerboxtooltip.config.option.preview.generic_container_preview": "Предварительный просмотр общего контейнера",
+  "shulkerboxtooltip.config.option.preview.generic_container_preview.tooltip": "Если включено, элементы с компонентом данных контейнера\nкоторые явно не поддерживаются, все равно будут отображаться в предварительном просмотре,\nкак будто это шалкеровый ящик."
+}

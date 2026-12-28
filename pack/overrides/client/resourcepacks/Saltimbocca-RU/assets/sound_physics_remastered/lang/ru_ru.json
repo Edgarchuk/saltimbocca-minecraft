@@ -1,0 +1,8 @@
+{
+  "cloth_config.sound_physics_remastered.evaluate_ambient_sounds": "Оцените окружающие звуки",
+  "cloth_config.sound_physics_remastered.evaluate_ambient_sounds.description": "Звуки пещеры, преисподней или подводных звуков должны иметь звуковую физику.",
+  "cloth_config.sound_physics_remastered.reverb_attenuation_distance": "Расстояние затухания реверберации",
+  "cloth_config.sound_physics_remastered.reverb_attenuation_distance.description": "Расстояние луча, на котором начинается реверберация.\n0.0 отключает затухание реверберации.",
+  "cloth_config.sound_physics_remastered.reverb_distance": "Расстояние реверберации",
+  "cloth_config.sound_physics_remastered.reverb_distance.description": "Расстояние реверберации относительно расстояния звука."
+}

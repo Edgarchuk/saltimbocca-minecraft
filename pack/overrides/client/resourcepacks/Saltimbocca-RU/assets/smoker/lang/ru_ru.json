@@ -1,0 +1,21 @@
+{
+  "block.smoker.smoking_station": "Коптильня",
+  "smoker.advancement.gather_wood": "Игра с огнём",
+  "smoker.advancement.gather_wood.desc": "Соберите несколько досок для копчения.",
+  "smoker.advancement.perfectly_smoked": "Терпение окупается",
+  "smoker.advancement.perfectly_smoked.desc": "Оставьте копчёный продукт в работающей коптильне, пока он не прокоптится как следует.",
+  "smoker.advancement.place_smoking_station": "Открываем коптильню",
+  "smoker.advancement.place_smoking_station.desc": "Установите коптильню.",
+  "smoker.advancement.root": "Добро пожаловать в Smoker",
+  "smoker.advancement.root.desc": "Спасибо, что играете с модом Smoker!",
+  "smoker.advancement.smoke_first_food": "На медленном огне",
+  "smoker.advancement.smoke_first_food.desc": "Приготовьте первый копчёный продукт в коптильне.",
+  "smoker.advancement.taste_of_something_special": "Вкус чего-то особенного",
+  "smoker.advancement.taste_of_something_special.desc": "Коптите продукты на досках, чтобы придать им эффект зелья.",
+  "tooltip.smoker.item.effect": "Эффект",
+  "tooltip.smoker.item.heal": "Исцеление",
+  "tooltip.smoker.item.nutrition": "Питательность",
+  "tooltip.smoker.item.perfect": "Отлично прокопчённый",
+  "tooltip.smoker.item.processed": "Копчёный",
+  "tooltip.smoker.item.saturation": "Насыщенность"
+}

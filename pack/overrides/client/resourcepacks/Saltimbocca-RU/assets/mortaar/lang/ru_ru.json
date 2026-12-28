@@ -1,0 +1,13 @@
+{
+  "gui.mortaar.game_time.days": "%sд",
+  "gui.mortaar.game_time.hours": "%sч",
+  "gui.mortaar.game_time.less_than_one_hour": "<1 час",
+  "gui.mortaar.game_time.less_than_one_minute": "<1 минута",
+  "gui.mortaar.game_time.less_than_one_second": "<1 с",
+  "gui.mortaar.game_time.minutes": "%sм",
+  "gui.mortaar.game_time.months": "%sмес",
+  "gui.mortaar.game_time.seconds": "%sс",
+  "gui.mortaar.game_time.weeks": "%sш",
+  "gui.mortaar.game_time.years": "%sг",
+  "mortaar.configuration.debug_mode": "Режим отладки"
+}

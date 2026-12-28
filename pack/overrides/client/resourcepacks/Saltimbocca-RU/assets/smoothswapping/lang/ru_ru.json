@@ -1,0 +1,6 @@
+{
+  "smoothswapping.config.option.animationspeed.tooltip": "- Щелкните правой кнопкой мыши на пустом месте, чтобы создать новую точку кривой.\n- Щелкните левой кнопкой мыши и перетащите точку, чтобы переместить ее.\n- Щелкните правой кнопкой мыши, чтобы удалить его.",
+  "smoothswapping.config.toggle": "Переключить мод",
+  "smoothswapping.config.toggle.off": "Отключено",
+  "smoothswapping.config.toggle.on": "Включено"
+}

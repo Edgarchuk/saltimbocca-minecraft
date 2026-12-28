@@ -1,0 +1,11 @@
+{
+  "distanthorizons.config.client.advanced.debugging.f3Screen.showRendererInfo": "Показать информацию о рендерере",
+  "distanthorizons.config.client.advanced.graphics.model": "ЛОД-модели",
+  "distanthorizons.config.client.advanced.graphics.model.blocksDontRenderModelCsv": "Блоки не отображают модели",
+  "distanthorizons.config.client.advanced.graphics.model.blocksDontRenderModelCsv.@tooltip": "Список расположений ресурсов блоков, разделенный запятыми. \nчто DH не будет отображать свою модель. \nЧастичные совпадения/неполные местоположения ресурсов также будут совпадать. \n\nПример: «minecraft:oak_fence,лестница» \n\nИзменения требуют перезагрузки.",
+  "distanthorizons.config.client.advanced.graphics.model.enableBlockModels": "Включить модели LOD",
+  "distanthorizons.config.client.advanced.graphics.model.enableBlockModels.@tooltip": "Если это правда, близлежащие уровни детализации будут отображать блоки с их реальной формой. \nвместо полных кубиков. \nЕсли установлено значение false, все уровни детализации отображаются как полные кубы. \n\nПрименяется только к уровням детализации с самой высокой детализацией.",
+  "distanthorizons.config.client.advanced.graphics.model.enableNonCollidingBlockModels": "Рендеринг моделей без столкновений",
+  "distanthorizons.config.client.advanced.graphics.model.enableNonCollidingBlockModels.@tooltip": "Если true, блоки без столкновений (растения, цветы) \nтакже рендерить с помощью своей блочной модели. \n\nВыключено, когда выключены блочные модели LOD.",
+  "distanthorizons.config.enum.EDhApiGrassSideRendering.GRASS_TOP_BLOCK": "Травяной верхний блок"
+}

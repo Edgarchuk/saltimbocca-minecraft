@@ -1,0 +1,13 @@
+{
+  "text.autoconfig.smooth_hover.option.buttonTransitionSpeed": "Скорость перехода кнопок",
+  "text.autoconfig.smooth_hover.option.buttonTransitionSpeed.@Tooltip": "Скорость перехода между состояниями. Больше = быстрее.",
+  "text.autoconfig.smooth_hover.option.imageButtonTransitionSpeed": "Скорость перехода кнопки изображения",
+  "text.autoconfig.smooth_hover.option.imageButtonTransitionSpeed.@Tooltip": "Скорость перехода между состояниями. Больше = быстрее.",
+  "text.autoconfig.smooth_hover.option.slotHighlightBehindItem": "Подсветка слота позади предмета",
+  "text.autoconfig.smooth_hover.option.slotHighlightBehindItem.@Tooltip": "Подсветка слота рендеринга позади предметов, а не спереди.",
+  "text.autoconfig.smooth_hover.option.slotTransitionSpeed": "Скорость перехода слота",
+  "text.autoconfig.smooth_hover.option.slotTransitionSpeed.@Tooltip": "Скорость перехода между состояниями. Больше = быстрее.",
+  "text.autoconfig.smooth_hover.option.worldSelectionButtonTransitionSpeed": "Скорость перехода к выбору мира",
+  "text.autoconfig.smooth_hover.option.worldSelectionButtonTransitionSpeed.@Tooltip": "Скорость перехода между состояниями. Больше = быстрее.",
+  "text.autoconfig.smooth_hover.title": "Плавное наведение"
+}
