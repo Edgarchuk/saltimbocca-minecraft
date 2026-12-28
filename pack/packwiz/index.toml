@@ -16,6 +16,11 @@ hash = "8be3feda756293044448190851ce3a0659d487c10b111e2c779525207805f915"
 metafile = true
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "6f222ffecf79deadc4a4b6334867047a1eefebfce25f9367ea63e687d809ce57"
+metafile = true
+
+[[files]]
 file = "mods/archers-expansion.pw.toml"
 hash = "5421fa1b864cf648d9d18b7dadeeea9d8d4ccd4fdde2aa659acc1d44fcc92fcf"
 metafile = true
@@ -136,6 +141,11 @@ hash = "8b84b8cf8ee855de44333e43abf705bf7ffc5fb3ccdcddb14c37fa827db6d2c5"
 metafile = true
 
 [[files]]
+file = "mods/entityculling.pw.toml"
+hash = "dc7fd03f1796d587114e351c37e1b7f34beb3ec5db9231d2fd760fc2c32288d9"
+metafile = true
+
+[[files]]
 file = "mods/entitytexturefeatures.pw.toml"
 hash = "15e106028eb852b5a92e2c544cdd745db718201dd5f54e3645b7fc79c4f3fbe9"
 metafile = true
@@ -168,6 +178,11 @@ metafile = true
 [[files]]
 file = "mods/epic-structures-witch-huts.pw.toml"
 hash = "a860eb0d6061336725862b127f682e6d48f736793e74403dda0cb4ff5d4db14a"
+metafile = true
+
+[[files]]
+file = "mods/exposure.pw.toml"
+hash = "b4c162fef359ecfe4ca54eafe8097e3974e50bede2006ca4026fef35718ef80d"
 metafile = true
 
 [[files]]
@@ -208,6 +223,11 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "81159c44cd5641a852d9877888c9433a1dfa180f6dd80f7d5b832466bd82c2e0"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "31f2ad0aa0908a4ea5379b48ac659c1fe0f11435ee7d07418be6db317d6f6193"
 metafile = true
 
 [[files]]
@@ -258,6 +278,11 @@ metafile = true
 [[files]]
 file = "mods/lets-do-candlelight-farmcharm-compat.pw.toml"
 hash = "fba972ea366c3cf062aa1ef606bd24324e73601e8a0d092c00e9c5566eaa4777"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-emi-compat.pw.toml"
+hash = "90f97eba83045d066350d9fb1e397f25604322e5ce164d6b600fd66c9c7dc710"
 metafile = true
 
 [[files]]
@@ -373,6 +398,11 @@ metafile = true
 [[files]]
 file = "mods/mebahels-elder-scrolls-core.pw.toml"
 hash = "99ebcc0e53d52ebd9a6229ca947855cfadddb17020fa6af57fa9095e3490fd18"
+metafile = true
+
+[[files]]
+file = "mods/mebahels-rpg-villager-quests-and-companions.pw.toml"
+hash = "9edc31f42c4de02a70dc9f81427989dc873adaa186c8802b994e0d0a03701b1b"
 metafile = true
 
 [[files]]

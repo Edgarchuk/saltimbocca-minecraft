@@ -1,17 +1,27 @@
-# Saltimbocca Vanilla+ 0.1.11-pilot
+# Saltimbocca Vanilla+ 0.1.12-pilot
 
 Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. Это пилот, не постоянный мир.
 
-- [Клиент для Modrinth App / Prism Launcher](https://github.com/Edgarchuk/saltimbocca-minecraft/releases/download/v0.1.11-pilot/saltimbocca-0.1.11-pilot.mrpack): импортировать в новый профиль. В архиве манифест и пресеты; лаунчер сам скачивает JAR и ресурспаки.
-- [Серверный архив с Idle Pregen](https://github.com/Edgarchuk/saltimbocca-minecraft/releases/download/v0.1.11-pilot/saltimbocca-0.1.11-pilot-server.zip) и [инструкция запуска и прегена](server/OPERATIONS.md).
+- [Клиент для Modrinth App / Prism Launcher](https://github.com/Edgarchuk/saltimbocca-minecraft/releases/download/v0.1.12-pilot/saltimbocca-0.1.12-pilot.mrpack): импортировать в новый профиль. В архиве манифест и пресеты; лаунчер сам скачивает JAR и ресурспаки.
+- [Серверный архив с Idle Pregen](https://github.com/Edgarchuk/saltimbocca-minecraft/releases/download/v0.1.12-pilot/saltimbocca-0.1.12-pilot-server.zip) и [инструкция запуска и прегена](server/OPERATIONS.md).
 - `selection.json` — корневой набор; `lock.json` — зафиксированный полный набор с хешами; `packwiz/pack.toml` — сгенерированный Packwiz-профиль. Сторонние JAR не хранятся в проекте.
 - `python3 pack/build.py` пересобирает локальные архивы (без Idle Pregen) и Packwiz-метаданные из lock без сети. `python3 pack/build.py --resolve` заново разрешает зависимости через Modrinth; после этого проверьте diff. Полные релизные архивы собирает GitHub Actions по тегу; см. [порядок выпуска](deploy/README.md).
 
 ## Что в пилоте
 
-Draugr, Elder Scrolls Core, Artifacts, Relics RPG + More Relics, все 13 отобранных классовых модов и четыре LNE-аддона, Let’s Do, Tectonic, дороги Path Exponential, книжный атлас с выключенным HUD, звук и анимации. DH включён с обеих сторон; Chunky — серверный запасной прегенератор. Нет Lootr, Waystones, приватов и Voxy. Let’s Do Legacy 1.0.3 исключён: падение на регистрации сети через Architectury 13.0.11 и 13.0.12. Остальные 18 модулей Let’s Do из списка оставлены.
+Draugr, Elder Scrolls Core, Artifacts, Lootr, Relics RPG + More Relics, все 13 отобранных классовых модов и четыре LNE-аддона, Let’s Do, Tectonic, дороги Path Exponential, книжный атлас с выключенным HUD, звук и анимации. DH включён с обеих сторон; Chunky — серверный запасной прегенератор. Нет Waystones, приватов и Voxy. Let’s Do Legacy 1.0.3 исключён: падение на регистрации сети через Architectury 13.0.11 и 13.0.12. Остальные 18 модулей Let’s Do из списка оставлены.
+
+## Русский язык
+
+В новом профиле из `.mrpack` по умолчанию выбран русский язык и включён клиентский ресурспак [`Saltimbocca-RU`](overrides/client/resourcepacks/Saltimbocca-RU). Он дополняет встроенные переводы модов: сейчас переведены игровые подсказки, сообщения и субтитры Final Breath, а также название книги AA4 Atlas. Меню настроек Final Breath пока на английском. Язык можно сменить в настройках игры.
+
+Чтобы дополнить перевод, добавьте нужные ключи в `assets/<namespace>/lang/ru_ru.json` внутри ресурспака и пересоберите `.mrpack`. JAR модов и серверные настройки менять не нужно. Для уже установленного профиля можно скопировать папку `Saltimbocca-RU` в `resourcepacks` и включить её в игре, не заменяя весь `options.txt`.
 
 ## Статус проверки
+
+В `0.1.12-pilot` на клиент и сервер добавлены [Villager Quests & Companions 5.1.2](https://modrinth.com/mod/mebahels-rpg-villager-quests-and-companions/version/daoqhyDk), [Exposure 1.9.21](https://modrinth.com/mod/exposure/version/V8jUhCBa) и [AppleSkin 3.0.6](https://modrinth.com/mod/appleskin/version/b5ZiCjAr). Только на клиент — [Let’s Do EMI Compat 2.0.3](https://modrinth.com/mod/lets-do-emi-compat/version/8MgqMXii), [EntityCulling 1.12.3](https://modrinth.com/mod/entityculling/version/THpz6wLh) и [ImmediatelyFast 1.6.16](https://modrinth.com/mod/immediatelyfast/version/ttpvWBTI). Базовый [Skill Tree 1.6.1](https://modrinth.com/mod/skill-tree/version/DW1WcXvI) и остальные прежние пины сохранены. More RPG Classes Skill Tree не добавлен.
+
+Локальный выделенный сервер с Idle Pregen 0.3.0 на паузе и Java 21 дошёл до `Done` на новом плоском мире и сохранил мир по команде `stop`. Загрузились 103 задания; проверка структур не выявила недоступных заданий. Для части элитных наград без соответствующих модов используются общие таблицы. Exposure предупредил об отсутствии Easy Anvils. Клиент не запускали; прохождение квестов, спутников, фотографии, подсказки еды, рецепты EMI и рендеринг в мире не проверяли.
 
 В `0.1.11-pilot` добавлен [Lootr](https://modrinth.com/mod/lootr/version/YEKG3CzF) на клиент и сервер. Поддерживаемые контейнеры с таблицей добычи дают личный лут; командная добыча и автоматическое пополнение отключены. Нативный режим личной добычи Draugr на основном сервере оставлен включённым (`sharedDraugrChest: true`). Уже открытые сундуки не восстанавливаются.
 

@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.11-pilot",
+  "version": "0.1.12-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "side-overrides": {
@@ -42,6 +42,9 @@
       "Elder Scrolls Core": "4F6T7K82",
       "Artifacts": "cTss6Iq4",
       "Lootr": "YEKG3CzF",
+      "Villager Quests & Companions": "daoqhyDk",
+      "Exposure": "V8jUhCBa",
+      "AppleSkin": "b5ZiCjAr",
       "Final Breath": "8p9g1jWl",
       "Relics RPG": "N9LYLPCa",
       "More Relics": "tDP7LK0s",
@@ -104,6 +107,8 @@
     },
     "client": {
       "Sodium": "P6SEPTir",
+      "EntityCulling": "THpz6wLh",
+      "ImmediatelyFast": "ttpvWBTI",
       "Punchy": "2MW6fQNz",
       "Entity Model Features": "entity-model-features",
       "Entity Texture Features": "entitytexturefeatures",
@@ -118,6 +123,7 @@
       "Antique Atlas 4": "2sDsTAId",
       "JEI": "VCxABAyw",
       "EMI": "on5GT1qh",
+      "Let's Do EMI Compat": "8MgqMXii",
       "Jade": "adpNvTZS",
       "Mouse Wheelie": "aEN4O6Ig",
       "ShulkerBoxTooltip": "NSrItCES",

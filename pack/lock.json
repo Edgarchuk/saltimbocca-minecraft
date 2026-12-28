@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.11-pilot",
+  "version": "0.1.12-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "files": [
@@ -60,6 +60,26 @@
       },
       "url": "https://cdn.modrinth.com/data/Y5Ve4Ui4/versions/2sDsTAId/antique-atlas-3.1.2%2B1.21.jar",
       "size": 891461,
+      "root": true
+    },
+    {
+      "path": "mods/appleskin-fabric-mc1.21-3.0.6.jar",
+      "slug": "appleskin",
+      "name": "AppleSkin",
+      "project-id": "EsAfCjCV",
+      "version-id": "b5ZiCjAr",
+      "version": "3.0.6+mc1.21",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "97452cfadfde1f8f8c67838643019eabafa58fbb",
+        "sha512": "accbb36b863bdeaaeb001f7552534f3bdf0f27556795cf8e813f9b32e7732450ec5133da5e0ec9b92dc22588c48ffb61577c375f596dc351f15c15ce6a6f4228"
+      },
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/b5ZiCjAr/appleskin-fabric-mc1.21-3.0.6.jar",
+      "size": 1082585,
       "root": true
     },
     {
@@ -574,6 +594,25 @@
       "root": true
     },
     {
+      "path": "mods/entityculling-fabric-1.12.3-mc1.21.1.jar",
+      "slug": "entityculling",
+      "name": "Entity Culling",
+      "project-id": "NNAgCjsB",
+      "version-id": "THpz6wLh",
+      "version": "1.12.3",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "f4e1efe2c9423c83b9caa61b19f82634a8d18528",
+        "sha512": "f08e7df50ca264a45a125df707fa529af95f8bf31f4323a8c7c2c8a739cea93ceabcbcb6c3dc9ffe968a20141a3ca2f6d0cfadc18314cdc165480f231c40b5f0"
+      },
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/THpz6wLh/entityculling-fabric-1.12.3-mc1.21.1.jar",
+      "size": 1536680,
+      "root": true
+    },
+    {
       "path": "mods/entity_texture_features-7.2.11-1.21-fabric.jar",
       "slug": "entitytexturefeatures",
       "name": "[ETF] Entity Texture Features",
@@ -705,6 +744,26 @@
       },
       "url": "https://cdn.modrinth.com/data/7KOwcKlK/versions/WAWShTQy/Epic%20Witch%20Huts%20v1.3.1.jar",
       "size": 2200720,
+      "root": true
+    },
+    {
+      "path": "mods/exposure-fabric-1.21.1-1.9.21.jar",
+      "slug": "exposure",
+      "name": "Exposure",
+      "project-id": "hB899VmG",
+      "version-id": "V8jUhCBa",
+      "version": "1.9.21",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha512": "251eb457409bdec260bb1a7c48a5656815acdfaae17e5aad55fc6de3a9c2a67f88816c02b83bec46d44efadb336c8a2831b5117315f3071b6e843af00ecc0cd2",
+        "sha1": "0e3223d7ef9a913685ac7ebc82fa8f4ef61565be"
+      },
+      "url": "https://cdn.modrinth.com/data/hB899VmG/versions/V8jUhCBa/exposure-fabric-1.21.1-1.9.21.jar",
+      "size": 1995103,
       "root": true
     },
     {
@@ -905,6 +964,25 @@
       "root": false
     },
     {
+      "path": "mods/ImmediatelyFast-Fabric-1.6.16+1.21.1.jar",
+      "slug": "immediatelyfast",
+      "name": "ImmediatelyFast",
+      "project-id": "5ZwdcRci",
+      "version-id": "ttpvWBTI",
+      "version": "1.6.16+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha512": "e7e0e3c350bdd918c5bed02aee8888446a4f4f236d642460d9bdb427240a43a019fef14379176e92ca8c03eed842a7e358eb454abb40d7b3ba30f5d2db9a7aeb",
+        "sha1": "f2000731fb13e2b33093989edea7eb73f559db75"
+      },
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/ttpvWBTI/ImmediatelyFast-Fabric-1.6.16%2B1.21.1.jar",
+      "size": 341187,
+      "root": true
+    },
+    {
       "path": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
       "slug": "jade",
       "name": "Jade 🔍",
@@ -1099,6 +1177,25 @@
       },
       "url": "https://cdn.modrinth.com/data/qwbArkQk/versions/1Jci8MUt/letsdo-candlelight-fabric-2.1.17.jar",
       "size": 2489727,
+      "root": true
+    },
+    {
+      "path": "mods/emi-letsdo-compat-2.0.3.jar",
+      "slug": "lets-do-emi-compat",
+      "name": "[Let's Do Addon] EMI Compat",
+      "project-id": "k6hi4lMv",
+      "version-id": "8MgqMXii",
+      "version": "2.0.3",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "8905d92df2ff77793b7b486eff1c54e25c34939a",
+        "sha512": "e162cbab59afba90b909bd26913f7c7e10c86f2af6f6fdb66af96ed22eaad0992b3d1e64cbd13bb78198a8dfdd7c2b58e007401e6d3283555791570f6dcaaa0d"
+      },
+      "url": "https://cdn.modrinth.com/data/k6hi4lMv/versions/8MgqMXii/emi-letsdo-compat-2.0.3.jar",
+      "size": 120953,
       "root": true
     },
     {
@@ -1557,6 +1654,26 @@
       },
       "url": "https://cdn.modrinth.com/data/HZwC68Ys/versions/4F6T7K82/mebahel-elder-scrolls-core-1.4.7-fabric-1.21.1.jar",
       "size": 3077582,
+      "root": true
+    },
+    {
+      "path": "mods/mebahel-rpg-quest-5.1.2-fabric-1.21.1.jar",
+      "slug": "mebahels-rpg-villager-quests-and-companions",
+      "name": "Mebahel's RPG - Villager Quests and Companions",
+      "project-id": "jNqtpcJu",
+      "version-id": "daoqhyDk",
+      "version": "5.1.2-fabric-1.21.1",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "289fdddc23f1ceceb8903986b190d89f0c324b16",
+        "sha512": "283833ee0d842febe3a30ed7519589b6224adde9d4f9c145295e2a3a70608eccf2801288054c3f5cb6e161238468459b7fbddf7f2178ac005d94f243a8f0d66a"
+      },
+      "url": "https://cdn.modrinth.com/data/jNqtpcJu/versions/daoqhyDk/mebahel-rpg-quest-5.1.2-fabric-1.21.1.jar",
+      "size": 4244589,
       "root": true
     },
     {
