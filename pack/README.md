@@ -1,11 +1,11 @@
-# Saltimbocca Vanilla+ 0.1.9-pilot
+# Saltimbocca Vanilla+ 0.1.10-pilot
 
 Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. Это пилот, не постоянный мир.
 
-- [Клиент для Modrinth App / Prism Launcher](../dist/saltimbocca-0.1.9-pilot.mrpack): импортировать в новый профиль. В архиве манифест и пресеты; лаунчер сам скачивает JAR и ресурспаки.
-- [Серверный архив](../dist/saltimbocca-0.1.9-pilot-server.zip) и [инструкция запуска и прегена](server/OPERATIONS.md).
+- [Клиент для Modrinth App / Prism Launcher](https://github.com/Edgarchuk/saltimbocca-minecraft/releases/download/v0.1.10-pilot/saltimbocca-0.1.10-pilot.mrpack): импортировать в новый профиль. В архиве манифест и пресеты; лаунчер сам скачивает JAR и ресурспаки.
+- [Серверный архив с Idle Pregen](https://github.com/Edgarchuk/saltimbocca-minecraft/releases/download/v0.1.10-pilot/saltimbocca-0.1.10-pilot-server.zip) и [инструкция запуска и прегена](server/OPERATIONS.md).
 - `selection.json` — корневой набор; `lock.json` — зафиксированный полный набор с хешами; `packwiz/pack.toml` — сгенерированный Packwiz-профиль. Сторонние JAR не хранятся в проекте.
-- `python3 pack/build.py` пересобирает оба архива и Packwiz-метаданные из того же lock без сети. `python3 pack/build.py --resolve` заново разрешает зависимости через Modrinth; после этого проверить diff. Используйте `build.py` для релизных архивов: он раскладывает клиентские и серверные пресеты по разным overrides.
+- `python3 pack/build.py` пересобирает локальные архивы (без Idle Pregen) и Packwiz-метаданные из lock без сети. `python3 pack/build.py --resolve` заново разрешает зависимости через Modrinth; после этого проверьте diff. Полные релизные архивы собирает GitHub Actions по тегу; см. [порядок выпуска](deploy/README.md).
 
 ## Что в пилоте
 
@@ -13,7 +13,7 @@ Draugr, Elder Scrolls Core, Artifacts, Relics RPG + More Relics, все 13 от�
 
 ## Статус проверки
 
-В `0.1.9-pilot` добавлен клиентский [Shine 1.0.0 для Fabric 1.21.1](https://modrinth.com/mod/shine/version/S3s0aITt) от tapeQ: только bloom, без погодных эффектов новых версий. Серверный набор модов не изменился.
+В `0.1.10-pilot` клиентский [Shine 1.0.0](https://modrinth.com/mod/shine/version/S3s0aITt) удалён: он загружается до меню, но при рендере мира падает с Sodium 0.8.15, поскольку ожидает точки патча шейдера Sodium 0.6.13. Не использовать экспорт `0.1.9-pilot`. Серверный набор модов не изменился.
 
 В `0.1.8-pilot` Map Atlases удалён и заменён на Antique Atlas 4 (интерфейс карты на клиенте), AA4 Atlas (физическая книга) и Surveyor (данные карты). Старые атласы и метки не мигрируют. Новый атлас крафтится из книги и компаса.
 

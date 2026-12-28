@@ -461,11 +461,6 @@ hash = "9feda518388d677a7e1c8095ea8d2812eb3764451c01047f864bbfd5eed5db84"
 metafile = true
 
 [[files]]
-file = "mods/shine.pw.toml"
-hash = "48df548c6b42765d060d2c4ad15209892e7f383a0e60026c2ce90558e0c3a24b"
-metafile = true
-
-[[files]]
 file = "mods/shulkerboxtooltip.pw.toml"
 hash = "9d98998d444af6349ee7e3ba654329c1f89e16b9829d196e4ce8bef4b6b6fc32"
 metafile = true

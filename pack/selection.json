@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.9-pilot",
+  "version": "0.1.10-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "side-overrides": {
@@ -117,7 +117,6 @@
       "Antique Atlas 4": "2sDsTAId",
       "JEI": "VCxABAyw",
       "EMI": "on5GT1qh",
-      "Shine": "S3s0aITt",
       "Jade": "adpNvTZS",
       "Mouse Wheelie": "aEN4O6Ig",
       "ShulkerBoxTooltip": "NSrItCES",
