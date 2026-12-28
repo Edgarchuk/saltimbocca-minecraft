@@ -21,6 +21,7 @@ REPO = 'Edgarchuk/saltimbocca-minecraft'
 TAG = re.compile(r'v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(?:-([0-9A-Za-z]+(?:[.-][0-9A-Za-z]+)*))?')
 UNIT = 'saltimbocca.service'
 USER = 'saltimbocca'
+DOWNLOAD_USER = 'nobody'
 TCP, UDP = 25565, 24454
 TABLE = 'saltimbocca_deploy'
 IDLE = 300
@@ -211,7 +212,7 @@ def apply_payload(candidate, payload, package, managed):
         shutil.copyfile(package / name, target)
     mods = safe_target(candidate, ('mods',))
     shutil.rmtree(mods)
-    shutil.copytree(payload / 'mods', mods)
+    shutil.copytree(payload / 'mods', mods, symlinks=True)
     launcher = safe_target(candidate, ('fabric-server.jar',))
     launcher.unlink()
     shutil.copyfile(payload / 'fabric-server.jar', launcher)
@@ -248,6 +249,7 @@ class Updater:
         marker = self.state / 'staged'
         key = f'{release.tag} {release.digest}'
         package, payload = self.stage / 'package', self.stage / 'payload'
+        configs_path = self.state / 'configs'
         if not marker.exists() or marker.read_text().strip() != key:
             marker.unlink(missing_ok=True)
             for path in (package, payload):
@@ -264,11 +266,16 @@ class Updater:
                 configs = unpack(archive, package, release.tag)
             # Never run the Python or shell scripts from the downloaded archive.
             shutil.copyfile(Path(__file__).with_name('install.py'), package / 'install.py')
-            shutil.chown(payload, user=USER, group=USER)
-            run('runuser', '-u', USER, '--', 'python3', str(package / 'install.py'), str(payload), timeout=600)
-            write_state(self.state / 'configs', '\n'.join(configs))
+            shutil.chown(payload, user=DOWNLOAD_USER)
+            run('runuser', '-u', DOWNLOAD_USER, '--', 'python3', str(package / 'install.py'), str(payload), timeout=600)
+            # tempfile-based downloads are private to the staging account. Keep them
+            # isolated here; the stopped candidate copy will belong to Minecraft.
+            launcher = payload / 'fabric-server.jar'
+            if launcher.is_symlink() or not launcher.is_file():
+                raise ValueError('Staged launcher must be a regular file')
+            write_state(configs_path, '\n'.join(configs))
             write_state(marker, key)
-        return package, payload, (self.state / 'configs').read_text().splitlines() if (self.state / 'configs').read_text().strip() else []
+        return package, payload, configs_path.read_text().strip().splitlines()
 
     def ports_match(self):
         properties = dict(line.split('=', 1) for line in (self.live / 'server.properties').read_text().splitlines() if '=' in line and not line.startswith('#'))
