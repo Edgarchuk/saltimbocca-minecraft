@@ -95,6 +95,8 @@ def config_path(name):
 
 def unpack(archive, dest, tag):
     allowed = {'lock.json', 'OPERATIONS.md', 'install.py', 'start.sh', 'server.properties.example', 'saltimbocca.service'}
+    pregen = re.compile(r'local-mods/saltimbocca-player-pregen-[0-9]+\.[0-9]+\.[0-9]+\.jar')
+    recipe_fix = 'local-mods/saltimbocca-corn-recipe-fix.jar'
     with zipfile.ZipFile(archive) as source:
         files = source.infolist()
         if len(files) > 1024 or sum(f.file_size for f in files) > MAX_ARCHIVE:
@@ -108,14 +110,14 @@ def unpack(archive, dest, tag):
             if parts[0] == 'config':
                 config_path(f.filename)
             elif parts[0] == 'local-mods':
-                if len(parts) != 2 or not re.fullmatch(r'saltimbocca-player-pregen-[0-9]+\.[0-9]+\.[0-9]+\.jar', parts[1]):
+                if f.filename != recipe_fix and not pregen.fullmatch(f.filename):
                     raise ValueError(f'Unexpected local mod: {f.filename}')
             elif f.filename not in allowed:
                 raise ValueError(f'Unexpected package entry: {f.filename}')
             target = dest.joinpath(*parts)
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(source.read(f))
-    if len([n for n in names if n.startswith('local-mods/')]) != 1:
+    if sum(bool(pregen.fullmatch(name)) for name in names) != 1:
         raise ValueError('Release must contain exactly one Idle Pregen JAR')
     lock = json.loads((dest / 'lock.json').read_bytes())
     if 'v' + lock['version'] != tag:

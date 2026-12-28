@@ -29,7 +29,8 @@ class UpdateTests(unittest.TestCase):
                 update.version(tag)
 
     def test_untrusted_zip_entries(self):
-        for name in ('../escape', 'config/../bad', 'config/voicechat/secrets', 'server.properties', 'world/level.dat'):
+        for name in ('../escape', 'config/../bad', 'config/voicechat/secrets', 'server.properties', 'world/level.dat',
+                     'local-mods/unapproved.jar'):
             with self.subTest(name=name):
                 archive = self.root / 'server.zip'
                 with zipfile.ZipFile(archive, 'w') as package:
@@ -43,10 +44,16 @@ class UpdateTests(unittest.TestCase):
         with zipfile.ZipFile(archive, 'w') as package:
             package.writestr('lock.json', json.dumps({'version': '0.1.8-pilot'}))
             package.writestr('local-mods/saltimbocca-player-pregen-0.3.0.jar', b'jar')
+            package.writestr('local-mods/saltimbocca-corn-recipe-fix.jar', b'recipe fix')
             package.writestr('config/test.json', '{}')
         self.assertEqual(update.unpack(archive, dest, 'v0.1.8-pilot'), ['config/test.json'])
+        self.assertEqual((dest / 'local-mods/saltimbocca-corn-recipe-fix.jar').read_bytes(), b'recipe fix')
         with self.assertRaises(ValueError):
             update.unpack(archive, dest, 'v0.1.9-pilot')
+        with zipfile.ZipFile(archive, 'a') as package:
+            package.writestr('local-mods/saltimbocca-player-pregen-0.4.0.jar', b'second pregen jar')
+        with self.assertRaisesRegex(ValueError, 'exactly one Idle Pregen JAR'):
+            update.unpack(archive, dest, 'v0.1.8-pilot')
 
     def test_apply_and_recover_with_previous_world(self):
         updater = update.Updater(self.root)
