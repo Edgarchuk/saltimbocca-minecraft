@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/path_exponential.json"
-hash = "4837edfd74b7eb6bc8edc5b6e4bbf53bed136d12989ee13bc2c5d7260ba9fb28"
+hash = "7eb8c2c0cf16623a574740acbbc946379ea9da6e7c2a1e2471ed042d864d9f8d"
 
 [[files]]
 file = "config/via_romana.json"

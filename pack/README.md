@@ -1,8 +1,8 @@
-# Saltimbocca Vanilla+ 0.1.23-pilot
+# Saltimbocca Vanilla+ 0.1.24-pilot
 
-Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. [Примечания к выпуску](../release-notes/v0.1.23-pilot.md) · [Выпуск и автообновление](deploy/README.md).
+Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. [Примечания к выпуску](../release-notes/v0.1.24-pilot.md) · [Выпуск и автообновление](deploy/README.md).
 
-Settlement Roads строит более плотные дороги в новых чанках. Path Exponential ускоряет на их покрытии без предварительной разметки. Для телепортов отдельно запишите путь картой Via Romana и привяжите таблички.
+Settlement Roads строит более плотные дороги в новых чанках. Path Exponential даёт +25% скорости на их покрытии без предварительной разметки. Для телепортов отдельно запишите путь картой Via Romana и привяжите таблички.
 
 ## Предыдущий выпуск 0.1.22-pilot
 
@@ -34,7 +34,7 @@ Loot & Explore и Illager Invasion заменяют Draugr Invasion на кли�
 
 RoadArchitect строит сеть между ближайшими деревнями из земляных тропинок, на которых Path Exponential ускоряет пеших игроков и ездовых животных. Via Romana добавляет быстрое перемещение по табличкам после записи маршрута с картой мода. RoadArchitect и Via Romana устанавливаются на клиент и сервер. Не рассчитывайте на автоматическую прокладку дорог в уже сгенерированных чанках; перед обновлением сохраните резервную копию мира.
 
-Собрать локально: `python3 pack/build.py`. Архивы текущей версии: `dist/saltimbocca-0.1.23-pilot.mrpack` и `dist/saltimbocca-0.1.23-pilot-server.zip`. Для серверного архива с Idle Pregen 0.3.0 передайте `--pregen-jar /путь/к/saltimbocca-player-pregen-0.3.0.jar`. Для основного сервера используйте штатное автообновление из GitHub Releases.
+Собрать локально: `python3 pack/build.py`. Архивы текущей версии: `dist/saltimbocca-0.1.24-pilot.mrpack` и `dist/saltimbocca-0.1.24-pilot-server.zip`. Для серверного архива с Idle Pregen 0.3.0 передайте `--pregen-jar /путь/к/saltimbocca-player-pregen-0.3.0.jar`. Для основного сервера используйте штатное автообновление из GitHub Releases.
 
 ## Предыдущий выпуск 0.1.15-pilot
 
