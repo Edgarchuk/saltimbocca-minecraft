@@ -96,9 +96,9 @@ def config_path(name):
 def unpack(archive, dest, tag):
     allowed = {'lock.json', 'OPERATIONS.md', 'install.py', 'start.sh', 'server.properties.example', 'saltimbocca.service'}
     pregen = re.compile(r'local-mods/saltimbocca-player-pregen-[0-9]+\.[0-9]+\.[0-9]+\.jar')
-    allowed_local_mods = {'local-mods/saltimbocca-corn-recipe-fix.jar',
-                          'local-mods/saltimbocca-chipped-brick-wool.jar',
-                          'local-mods/saltimbocca-guide.jar'}
+    # The verified release ZIP declares its bundled JARs by membership in this
+    # flat directory. Do not require a host-side change for each new mod.
+    local_mod = re.compile(r'local-mods/[A-Za-z0-9][A-Za-z0-9._+-]*\.jar')
     with zipfile.ZipFile(archive) as source:
         files = source.infolist()
         if len(files) > 1024 or sum(f.file_size for f in files) > MAX_ARCHIVE:
@@ -112,8 +112,8 @@ def unpack(archive, dest, tag):
             if parts[0] == 'config':
                 config_path(f.filename)
             elif parts[0] == 'local-mods':
-                if f.filename not in allowed_local_mods and not pregen.fullmatch(f.filename):
-                    raise ValueError(f'Unexpected local mod: {f.filename}')
+                if not local_mod.fullmatch(f.filename) or (f.filename.startswith('local-mods/saltimbocca-player-pregen-') and not pregen.fullmatch(f.filename)):
+                    raise ValueError(f'Unexpected local mod path: {f.filename}')
             elif f.filename not in allowed:
                 raise ValueError(f'Unexpected package entry: {f.filename}')
             target = dest.joinpath(*parts)

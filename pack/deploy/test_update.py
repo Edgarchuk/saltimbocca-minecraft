@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+import runpy
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -30,10 +31,12 @@ class UpdateTests(unittest.TestCase):
 
     def test_untrusted_zip_entries(self):
         for name in ('../escape', 'config/../bad', 'config/voicechat/secrets', 'server.properties', 'world/level.dat',
-                     'local-mods/unapproved.jar'):
+                     'local-mods/nested/mod.jar', 'local-mods/script.py', 'local-mods/saltimbocca-player-pregen-dev.jar'):
             with self.subTest(name=name):
                 archive = self.root / 'server.zip'
                 with zipfile.ZipFile(archive, 'w') as package:
+                    package.writestr('lock.json', json.dumps({'version': '0.1.8-pilot'}))
+                    package.writestr('local-mods/saltimbocca-player-pregen-0.3.0.jar', b'jar')
                     package.writestr(name, 'must not be installed')
                 with self.assertRaises(ValueError):
                     update.unpack(archive, self.root / 'out', 'v0.1.8-pilot')
@@ -58,6 +61,26 @@ class UpdateTests(unittest.TestCase):
             package.writestr('local-mods/saltimbocca-player-pregen-0.4.0.jar', b'second pregen jar')
         with self.assertRaisesRegex(ValueError, 'exactly one Idle Pregen JAR'):
             update.unpack(archive, dest, 'v0.1.8-pilot')
+
+    def test_new_local_jar_installs_without_host_code_changes(self):
+        archive = self.root / 'server.zip'
+        dest = self.root / 'package'
+        payload = self.root / 'payload'
+        with zipfile.ZipFile(archive, 'w') as package:
+            package.writestr('lock.json', json.dumps({'version': '0.1.8-pilot', 'files': [],
+                                                     'minecraft': '1.21.1', 'fabric-loader': '0.16.14'}))
+            package.writestr('local-mods/saltimbocca-player-pregen-0.3.0.jar', b'pregen')
+            package.writestr('local-mods/future-addon-2.0+fabric.jar', b'new mod')
+            package.writestr('server.properties.example', '')
+            package.writestr('start.sh', '')
+            package.writestr('install.py', 'raise AssertionError("archive installer must not run")')
+        update.unpack(archive, dest, 'v0.1.8-pilot')
+        host_installer = Path(__file__).resolve().parents[1] / 'server/install.py'
+        (dest / 'install.py').write_bytes(host_installer.read_bytes())
+        with patch('sys.argv', [str(dest / 'install.py'), str(payload)]), patch('subprocess.run'):
+            runpy.run_path(str(dest / 'install.py'), run_name='__main__')
+        self.assertEqual((payload / 'mods/future-addon-2.0+fabric.jar').read_bytes(), b'new mod')
+        self.assertEqual((payload / 'mods/saltimbocca-player-pregen-0.3.0.jar').read_bytes(), b'pregen')
 
     def test_apply_and_recover_with_previous_world(self):
         updater = update.Updater(self.root)

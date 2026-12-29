@@ -44,21 +44,16 @@ def main():
     mods.mkdir(parents=True, exist_ok=True)
     lock = json.loads((HERE / 'lock.json').read_text(encoding='utf-8'))
     files = [f for f in lock['files'] if 'server' in f['sides']]
-    local_mods = sorted((HERE / 'local-mods').glob('saltimbocca-player-pregen-*.jar'))
-    if len(local_mods) > 1:
+    local_mods = sorted((HERE / 'local-mods').glob('*.jar'))
+    if any(not jar.is_file() or jar.is_symlink() for jar in local_mods):
+        p.error('Bundled mods must be regular JAR files')
+    if sum(jar.name.startswith('saltimbocca-player-pregen-') for jar in local_mods) > 1:
         p.error('Only one Idle Pregen JAR is supported')
-    recipe_fix = HERE / 'local-mods' / 'saltimbocca-corn-recipe-fix.jar'
-    if not recipe_fix.is_file():
-        p.error('Missing Corn Expansion recipe fix; extract the complete pilot test archive')
-    local_mods.extend([recipe_fix, HERE / 'local-mods' / 'saltimbocca-chipped-brick-wool.jar'])
-    if not local_mods[-1].is_file():
-        p.error('Missing Chipped Brick & Wool; extract the complete pilot test archive')
-    if any(f['slug'] == 'lavender' for f in files):
-        guide = HERE / 'local-mods' / 'saltimbocca-guide.jar'
-        if not guide.is_file():
-            p.error('Missing Saltimbocca field guide; extract the complete server archive')
-        local_mods.append(guide)
-    expected_names = {Path(f['path']).name for f in files} | {f.name for f in local_mods}
+    locked_names = {Path(f['path']).name for f in files}
+    local_names = {jar.name for jar in local_mods}
+    if locked_names & local_names:
+        p.error('Bundled JARs conflict with locked mods: ' + ', '.join(sorted(locked_names & local_names)))
+    expected_names = locked_names | local_names
     unexpected = [f.name for f in mods.glob('*.jar') if f.name not in expected_names]
     if unexpected:
         p.error('Unknown JARs in target mods/: ' + ', '.join(sorted(unexpected)))
