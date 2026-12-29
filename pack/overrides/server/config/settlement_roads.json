@@ -1,5 +1,9 @@
 {
   "avoidLoadedChunks": true,
   "pathfindingThreads": 2,
-  "enablePoiSpurTrails": false
+  "enablePoiSpurTrails": false,
+  "roadWidth": 5,
+  "enableRoadVariation": false,
+  "naturalRoadDensityPercent": 100,
+  "naturalRoadEdgeDensityPercent": 100
 }

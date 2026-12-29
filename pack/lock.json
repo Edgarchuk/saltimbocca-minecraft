@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.22-pilot",
+  "version": "0.1.23-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "files": [

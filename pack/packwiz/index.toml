@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/path_exponential.json"
+hash = "4837edfd74b7eb6bc8edc5b6e4bbf53bed136d12989ee13bc2c5d7260ba9fb28"
+
+[[files]]
+file = "config/via_romana.json"
+hash = "7b6184abf610062029728f5bef0fb2fc84242f3108a1a481d36a31fb0833ce7d"
+
+[[files]]
 file = "mods/aa4-atlas.pw.toml"
 hash = "cc70fb82697e6b5f4871c866abc7ef37c582f0faa041881888fd57de9f1a013c"
 metafile = true
