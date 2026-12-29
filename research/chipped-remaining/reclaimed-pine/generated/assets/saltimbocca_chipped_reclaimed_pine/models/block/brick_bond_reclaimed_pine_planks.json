@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "saltimbocca_chipped_reclaimed_pine:block/reclaimed_pine_planks/brick_bond_reclaimed_pine_planks"
+  }
+}

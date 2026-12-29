@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_left",
+  "textures": {
+    "bottom": "saltimbocca_chipped_reclaimed_pine:block/reclaimed_pine_door/sliding_reclaimed_pine_door_bottom",
+    "top": "saltimbocca_chipped_reclaimed_pine:block/reclaimed_pine_door/sliding_reclaimed_pine_door_top"
+  }
+}

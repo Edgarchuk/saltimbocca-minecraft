@@ -1,0 +1,15 @@
+{
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "center": "saltimbocca_chipped_materials:block/plaid_wool/ctm/cornered_white_wool_ctm/3",
+    "empty": "saltimbocca_chipped_materials:block/plaid_wool/ctm/common_textures/0",
+    "horizontal": "saltimbocca_chipped_materials:block/plaid_wool/ctm/cornered_white_wool_ctm/2",
+    "particle": "saltimbocca_chipped_materials:block/plaid_wool/cornered_white_wool",
+    "vertical": "saltimbocca_chipped_materials:block/plaid_wool/ctm/cornered_white_wool_ctm/1"
+  },
+  "variants": {
+    "": {
+      "model": "saltimbocca_chipped_materials:block/cornered_plaid_wool"
+    }
+  }
+}

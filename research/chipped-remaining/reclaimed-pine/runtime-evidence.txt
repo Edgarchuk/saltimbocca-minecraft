@@ -1,0 +1,18 @@
+Fabric 1.21.1 / dedicated stock coverage probe (Java 21, loopback only).
+119 server lock JARs SHA-512 verified; only ReclaimedProbe added.
+Inputs copied from /tmp/salt-everycompat-test-dir, with existing local add-ons removed.
+[23:51:38] [main/INFO]: module[ Chipped @ stonezone ]: registered 448 StoneType blocks
+[23:51:38] [main/INFO]: module[ Chipped's General @ everycomp ]: registered 599 WoodType blocks
+[23:51:38] [main/INFO]: module[ Chipped's Log @ everycomp ]: registered 378 WoodType blocks
+[23:51:38] [main/INFO]: module[ Chipped's Door @ everycomp ]: registered 602 WoodType blocks
+[23:51:38] [main/INFO]: module[ Chipped's Glass' @ everycomp ]: registered 506 WoodType blocks
+[23:51:38] [main/INFO]: module[ Chipped's Leaves @ everycomp ]: registered 220 LeavesType blocks
+[23:51:53] [Server thread/INFO]: Done (1.383s)! For help, type "help"
+RECLAIMED sources=[meadow:reclaimed_pine_door, meadow:reclaimed_pine_planks, meadow:reclaimed_pine_slab, meadow:reclaimed_pine_stairs, meadow:reclaimed_pine_trapdoor]
+RECLAIMED workbench=meadow:reclaimed_pine_door outputs=[]
+RECLAIMED workbench=meadow:reclaimed_pine_planks outputs=[]
+RECLAIMED workbench=meadow:reclaimed_pine_slab outputs=[]
+RECLAIMED workbench=meadow:reclaimed_pine_stairs outputs=[]
+RECLAIMED workbench=meadow:reclaimed_pine_trapdoor outputs=[]
+RECLAIMED existing=[]
+RECLAIMED DONE

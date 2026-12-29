@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "saltimbocca_chipped_materials:block/hearth_stone/pointed_rubblestone/polished_cobblestone",
+    "particle": "saltimbocca_chipped_materials:block/hearth_stone/pointed_rubblestone/ctm/curly_cobblestone_pillar/0",
+    "side": "saltimbocca_chipped_materials:block/hearth_stone/pointed_rubblestone/ctm/curly_cobblestone_pillar/0"
+  }
+}

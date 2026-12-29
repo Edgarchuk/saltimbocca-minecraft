@@ -1,0 +1,15 @@
+{
+  "athena:loader": "athena:pillar",
+  "ctm_textures": {
+    "bottom": "saltimbocca_chipped_materials:block/hearth_stone/covered_rubblestone/ctm/curly_smooth_stone_pillar/3",
+    "center": "saltimbocca_chipped_materials:block/hearth_stone/covered_rubblestone/ctm/curly_smooth_stone_pillar/2",
+    "particle": "saltimbocca_chipped_materials:block/hearth_stone/covered_rubblestone/ctm/curly_smooth_stone_pillar/0",
+    "self": "saltimbocca_chipped_materials:block/hearth_stone/covered_rubblestone/ctm/curly_smooth_stone_pillar/0",
+    "top": "saltimbocca_chipped_materials:block/hearth_stone/covered_rubblestone/ctm/curly_smooth_stone_pillar/1"
+  },
+  "variants": {
+    "": {
+      "model": "saltimbocca_chipped_materials:block/curly_covered_rubblestone_pillar"
+    }
+  }
+}

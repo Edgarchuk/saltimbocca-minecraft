@@ -1,0 +1,15 @@
+{
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "center": "saltimbocca_chipped_materials:block/hearth_stone/groutless_rubblestone/ctm/edged_cobblestone_bricks_ctm/3",
+    "empty": "saltimbocca_chipped_materials:block/hearth_stone/groutless_rubblestone/ctm/edged_cobblestone_bricks_ctm/0",
+    "horizontal": "saltimbocca_chipped_materials:block/hearth_stone/groutless_rubblestone/ctm/edged_cobblestone_bricks_ctm/2",
+    "particle": "saltimbocca_chipped_materials:block/hearth_stone/groutless_rubblestone/edged_cobblestone_bricks",
+    "vertical": "saltimbocca_chipped_materials:block/hearth_stone/groutless_rubblestone/ctm/edged_cobblestone_bricks_ctm/1"
+  },
+  "variants": {
+    "": {
+      "model": "saltimbocca_chipped_materials:block/edged_groutless_rubblestone_bricks"
+    }
+  }
+}

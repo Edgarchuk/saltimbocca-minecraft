@@ -1,0 +1,19 @@
+# Filtered stdout from local isolated Fabric 1.21.1 runtime probe.
+# Fabric Loader 0.20.1; exact lock-matched server-side mods + observation-only probe.
+# Called RecipeManager.getAllMatches across all Chipped workbench recipes; counted distinct non-base item IDs.
+# Relevant registry test: cactus-bearing IDs in Chipped, Wood Good and Stone Zone; all IDs in proposed namespace.
+[23:46:46] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:0
+[23:46:48] [Server thread/INFO]: Done (1.261s)! For help, type "help"
+CACTUS-AUDIT base=bloomingnature:cactus_planks registered=true recipes=[] alternatives=0 []
+CACTUS-AUDIT base=bloomingnature:cactus_door registered=true recipes=[] alternatives=0 []
+CACTUS-AUDIT base=bloomingnature:cactus_trapdoor registered=true recipes=[] alternatives=0 []
+CACTUS-AUDIT base=bloomingnature:cactus_window registered=true recipes=[] alternatives=0 []
+CACTUS-AUDIT base=bloomingnature:aspen_planks registered=true recipes=[everycomp:ch/carpenters_table_planks] alternatives=38 (control)
+CACTUS-AUDIT base=bloomingnature:aspen_door registered=true recipes=[everycomp:ch/carpenters_table_door] alternatives=20 (control)
+CACTUS-AUDIT base=bloomingnature:aspen_trapdoor registered=true recipes=[everycomp:ch/carpenters_table_trapdoor] alternatives=23 (control)
+CACTUS-AUDIT base=bloomingnature:slate registered=true recipes=[stonezone:ch/mason_table] alternatives=63 (control)
+CACTUS-AUDIT namespace=chipped relevant_ids=[]
+CACTUS-AUDIT namespace=everycomp relevant_ids=[]
+CACTUS-AUDIT namespace=stonezone relevant_ids=[]
+CACTUS-AUDIT namespace=saltimbocca_chipped_cactus relevant_ids=[]
+[23:46:48] [Server thread/INFO]: [STDOUT]: CACTUS-AUDIT DONE

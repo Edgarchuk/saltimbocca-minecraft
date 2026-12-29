@@ -1,0 +1,15 @@
+{
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "center": "saltimbocca_chipped_materials:block/hearth_stone/splitstone/ctm/common_textures/2",
+    "empty": "saltimbocca_chipped_materials:block/hearth_stone/splitstone/ctm/common_textures/1",
+    "horizontal": "saltimbocca_chipped_materials:block/hearth_stone/splitstone/ctm/thick_inlayed_stone_ctm/2",
+    "particle": "saltimbocca_chipped_materials:block/hearth_stone/splitstone/thick_inlayed_stone",
+    "vertical": "saltimbocca_chipped_materials:block/hearth_stone/splitstone/ctm/thick_inlayed_stone_ctm/1"
+  },
+  "variants": {
+    "": {
+      "model": "saltimbocca_chipped_materials:block/thick_inlayed_splitstone"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "saltimbocca_chipped_materials:block/linen/windmill_white_wool"
+  }
+}

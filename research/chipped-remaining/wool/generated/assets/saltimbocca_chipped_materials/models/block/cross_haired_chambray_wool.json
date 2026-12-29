@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "saltimbocca_chipped_materials:block/chambray_wool/cross_haired_white_wool"
+  }
+}

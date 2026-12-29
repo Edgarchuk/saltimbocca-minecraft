@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "saltimbocca_chipped_reclaimed_pine:item/reclaimed_pine_door/boarded_reclaimed_pine_door"
+  }
+}

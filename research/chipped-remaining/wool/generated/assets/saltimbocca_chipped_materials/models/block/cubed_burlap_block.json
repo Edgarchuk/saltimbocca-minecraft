@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "saltimbocca_chipped_materials:block/burlap_block/cubed_white_wool"
+  }
+}

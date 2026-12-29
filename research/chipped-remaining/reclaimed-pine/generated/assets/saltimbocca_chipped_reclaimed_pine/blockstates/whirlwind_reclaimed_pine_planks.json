@@ -1,0 +1,15 @@
+{
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "center": "saltimbocca_chipped_reclaimed_pine:block/reclaimed_pine_planks/ctm/whirlwind_reclaimed_pine_planks_ctm/3",
+    "empty": "saltimbocca_chipped_reclaimed_pine:block/reclaimed_pine_planks/ctm/whirlwind_reclaimed_pine_planks_ctm/0",
+    "horizontal": "saltimbocca_chipped_reclaimed_pine:block/reclaimed_pine_planks/ctm/whirlwind_reclaimed_pine_planks_ctm/2",
+    "particle": "saltimbocca_chipped_reclaimed_pine:block/reclaimed_pine_planks/whirlwind_reclaimed_pine_planks",
+    "vertical": "saltimbocca_chipped_reclaimed_pine:block/reclaimed_pine_planks/ctm/whirlwind_reclaimed_pine_planks_ctm/1"
+  },
+  "variants": {
+    "": {
+      "model": "saltimbocca_chipped_reclaimed_pine:block/whirlwind_reclaimed_pine_planks"
+    }
+  }
+}

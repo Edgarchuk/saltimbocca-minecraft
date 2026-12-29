@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/cube_column", "textures": {"end": "saltimbocca_chipped_materials:block/polished_red_bricks", "particle": "saltimbocca_chipped_materials:block/simple_red_bricks_pillar", "side": "saltimbocca_chipped_materials:block/simple_red_bricks_pillar"}}

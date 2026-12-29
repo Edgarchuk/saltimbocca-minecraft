@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "saltimbocca_chipped_materials:block/hearth_stone/pointed_rubblestone/smooth_ringed_cobblestone"
+  }
+}

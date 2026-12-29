@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "": {
+      "model": "saltimbocca_chipped_windows:block/small_artisan_glass_window"
+    }
+  },
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "default": {
+      "center": "saltimbocca_chipped_windows:block/ctm/small_artisan_glass_window/center",
+      "empty": "saltimbocca_chipped_windows:block/ctm/small_artisan_glass_window/empty",
+      "horizontal": "saltimbocca_chipped_windows:block/ctm/small_artisan_glass_window/horizontal",
+      "vertical": "saltimbocca_chipped_windows:block/ctm/small_artisan_glass_window/vertical",
+      "particle": "saltimbocca_chipped_windows:block/small_artisan_glass_window"
+    },
+    "up": "meadow:block/ornate_glass_window_top",
+    "down": "meadow:block/ornate_glass_window_top"
+  }
+}

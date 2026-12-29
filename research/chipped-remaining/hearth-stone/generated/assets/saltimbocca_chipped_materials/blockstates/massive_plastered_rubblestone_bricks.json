@@ -1,0 +1,17 @@
+{
+  "athena:loader": "athena:giant",
+  "ctm_textures": {
+    "1": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/ctm/massive_cobblestone_bricks/0",
+    "2": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/ctm/massive_cobblestone_bricks/1",
+    "3": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/ctm/massive_cobblestone_bricks/2",
+    "4": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/ctm/massive_cobblestone_bricks/3",
+    "particle": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/massive_cobblestone_bricks"
+  },
+  "height": 2,
+  "variants": {
+    "": {
+      "model": "saltimbocca_chipped_materials:block/massive_plastered_rubblestone_bricks"
+    }
+  },
+  "width": 2
+}

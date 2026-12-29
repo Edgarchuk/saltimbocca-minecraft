@@ -1,0 +1,15 @@
+{
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "center": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/ctm/overlapping_cobblestone_tiles_ctm/3",
+    "empty": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/ctm/common_textures/0",
+    "horizontal": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/ctm/overlapping_cobblestone_tiles_ctm/2",
+    "particle": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/overlapping_cobblestone_tiles",
+    "vertical": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/ctm/overlapping_cobblestone_tiles_ctm/1"
+  },
+  "variants": {
+    "": {
+      "model": "saltimbocca_chipped_materials:block/overlapping_plastered_rubblestone_tiles"
+    }
+  }
+}

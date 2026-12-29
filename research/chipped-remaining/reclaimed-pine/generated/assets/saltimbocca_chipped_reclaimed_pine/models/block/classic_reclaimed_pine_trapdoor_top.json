@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_trapdoor_top",
+  "textures": {
+    "texture": "saltimbocca_chipped_reclaimed_pine:block/reclaimed_pine_trapdoor/classic_reclaimed_pine_trapdoor"
+  }
+}

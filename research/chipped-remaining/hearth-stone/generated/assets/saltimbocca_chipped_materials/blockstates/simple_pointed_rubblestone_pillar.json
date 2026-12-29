@@ -1,0 +1,15 @@
+{
+  "athena:loader": "athena:pillar",
+  "ctm_textures": {
+    "bottom": "saltimbocca_chipped_materials:block/hearth_stone/pointed_rubblestone/ctm/simple_cobblestone_pillar/3",
+    "center": "saltimbocca_chipped_materials:block/hearth_stone/pointed_rubblestone/ctm/common_textures/3",
+    "particle": "saltimbocca_chipped_materials:block/hearth_stone/pointed_rubblestone/ctm/simple_cobblestone_pillar/0",
+    "self": "saltimbocca_chipped_materials:block/hearth_stone/pointed_rubblestone/ctm/simple_cobblestone_pillar/0",
+    "top": "saltimbocca_chipped_materials:block/hearth_stone/pointed_rubblestone/ctm/simple_cobblestone_pillar/1"
+  },
+  "variants": {
+    "": {
+      "model": "saltimbocca_chipped_materials:block/simple_pointed_rubblestone_pillar"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "center": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/ctm/tiled_bordered_cobblestone_ctm/3",
+    "empty": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/ctm/common_textures/0",
+    "horizontal": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/ctm/tiled_bordered_cobblestone_ctm/2",
+    "particle": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/tiled_bordered_cobblestone",
+    "vertical": "saltimbocca_chipped_materials:block/hearth_stone/plastered_rubblestone/ctm/tiled_bordered_cobblestone_ctm/1"
+  },
+  "variants": {
+    "": {
+      "model": "saltimbocca_chipped_materials:block/tiled_bordered_plastered_rubblestone"
+    }
+  }
+}

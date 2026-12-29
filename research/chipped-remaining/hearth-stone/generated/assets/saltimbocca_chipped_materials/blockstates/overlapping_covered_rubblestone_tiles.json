@@ -1,0 +1,15 @@
+{
+  "athena:loader": "athena:ctm",
+  "ctm_textures": {
+    "center": "saltimbocca_chipped_materials:block/hearth_stone/covered_rubblestone/ctm/overlapping_smooth_stone_tiles_ctm/3",
+    "empty": "saltimbocca_chipped_materials:block/hearth_stone/covered_rubblestone/ctm/overlapping_smooth_stone_tiles_ctm/0",
+    "horizontal": "saltimbocca_chipped_materials:block/hearth_stone/covered_rubblestone/ctm/overlapping_smooth_stone_tiles_ctm/2",
+    "particle": "saltimbocca_chipped_materials:block/hearth_stone/covered_rubblestone/overlapping_smooth_stone_tiles",
+    "vertical": "saltimbocca_chipped_materials:block/hearth_stone/covered_rubblestone/ctm/overlapping_smooth_stone_tiles_ctm/1"
+  },
+  "variants": {
+    "": {
+      "model": "saltimbocca_chipped_materials:block/overlapping_covered_rubblestone_tiles"
+    }
+  }
+}
