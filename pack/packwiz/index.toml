@@ -225,6 +225,11 @@ hash = "e42c44cde8fc5262303d3ba15d488deecb305fcb05f967a0f50f3a6d615cb796"
 metafile = true
 
 [[files]]
+file = "mods/fabrictailor.pw.toml"
+hash = "db2824803551993052a3058b24be692e3fe70ae7cba3a4531f26c7cc3a83114b"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "87cab647e4b86674b2c8e6e0025a45455cdeca89f170327076b2f8e89e2a0770"
 metafile = true

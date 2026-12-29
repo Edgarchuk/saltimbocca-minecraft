@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.19-pilot",
+  "version": "0.1.20-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "files": [
@@ -922,6 +922,26 @@
       "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
       "size": 2453994,
       "root": false
+    },
+    {
+      "path": "mods/fabrictailor-2.5.0.jar",
+      "slug": "fabrictailor",
+      "name": "Fabric Tailor",
+      "project-id": "g8w1NapE",
+      "version-id": "UDZdkBPN",
+      "version": "2.5.0",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "cd38b5b7b60a2ea68580d11d2e8cc0b008b0532a",
+        "sha512": "df73fb7a9c8c54c12dda30cb1a7479e324a3ed8e0d4d5553f746e73760433bee4f56048d56236b372675364f1e5e4569fd9ff34a9ba7940f634387ad2d2bf0f8"
+      },
+      "url": "https://cdn.modrinth.com/data/g8w1NapE/versions/UDZdkBPN/fabrictailor-2.5.0.jar",
+      "size": 123261,
+      "root": true
     },
     {
       "path": "mods/ferritecore-7.0.3-fabric.jar",
