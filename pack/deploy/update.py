@@ -97,7 +97,8 @@ def unpack(archive, dest, tag):
     allowed = {'lock.json', 'OPERATIONS.md', 'install.py', 'start.sh', 'server.properties.example', 'saltimbocca.service'}
     pregen = re.compile(r'local-mods/saltimbocca-player-pregen-[0-9]+\.[0-9]+\.[0-9]+\.jar')
     allowed_local_mods = {'local-mods/saltimbocca-corn-recipe-fix.jar',
-                          'local-mods/saltimbocca-chipped-brick-wool.jar'}
+                          'local-mods/saltimbocca-chipped-brick-wool.jar',
+                          'local-mods/saltimbocca-guide.jar'}
     with zipfile.ZipFile(archive) as source:
         files = source.infolist()
         if len(files) > 1024 or sum(f.file_size for f in files) > MAX_ARCHIVE:

@@ -14,7 +14,10 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
-      - run: python3 -m unittest discover -s pack/deploy -p 'test_*.py'
+      - run: |
+          python3 -m unittest discover -s pack/deploy
+          python3 -m unittest discover -s pack/chipped-brick-wool
+          python3 -m unittest discover -s pack/saltimbocca-guide
       - run: |
           python3 pack/build.py
           git diff --exit-code -- pack/packwiz

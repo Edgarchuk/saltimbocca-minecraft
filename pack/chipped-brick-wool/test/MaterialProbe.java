@@ -1,5 +1,12 @@
 package saltimbocca.chipped_materials;
 
+import com.google.gson.JsonParser;
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.io.UncheckedIOException;
+import java.nio.charset.StandardCharsets;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 import java.util.stream.Collectors;
@@ -15,8 +22,16 @@ import net.minecraft.server.MinecraftServer;
 public final class MaterialProbe implements DedicatedServerModInitializer {
     @Override public void onInitializeServer() {
         ServerLifecycleEvents.SERVER_STARTED.register(server -> {
-            checkPair(server, "lilis_pottery:blue_bricks", "saltimbocca_chipped_materials:offset_blue_bricks");
-            checkPair(server, "meadow:tweed_wool", "saltimbocca_chipped_materials:knitted_tweed_wool");
+            int checked = 0;
+            var index = MaterialAddon.class.getResourceAsStream("/saltimbocca-workbenches.txt");
+            if (index == null) throw new AssertionError("Missing workbench index");
+            try (var lines = new BufferedReader(new InputStreamReader(index, StandardCharsets.UTF_8))) {
+                for (String group; (group = lines.readLine()) != null;) {
+                    checked += checkGroup(server, group);
+                }
+            } catch (IOException e) {
+                throw new UncheckedIOException(e);
+            }
             verifyVanilla(server, "minecraft:bricks", "chipped:offset_bricks_bricks");
             verifyVanilla(server, "minecraft:white_wool", "chipped:knitted_white_wool");
             var aspen = results(server, "bloomingnature:aspen_planks");
@@ -27,16 +42,29 @@ public final class MaterialProbe implements DedicatedServerModInitializer {
             if (!slate.contains("stonezone:ch/bloomingnature/small_slate_bricks")) {
                 throw new AssertionError("Stone Zone slate recipe unavailable: " + slate);
             }
-            System.out.println("MATERIAL PROBE PASS: both directions, vanilla palettes and Every Compat still work");
+            System.out.println("MATERIAL PROBE PASS: " + checked + " reversible inputs, vanilla palettes and Every Compat still work");
         });
     }
 
-    private static void checkPair(MinecraftServer server, String base, String variant) {
-        var group = Set.of(base, variant);
-        for (var input : group) {
-            var actual = results(server, input);
-            if (!actual.equals(group)) throw new AssertionError(input + " produced " + actual);
+    private static int checkGroup(MinecraftServer server, String name) {
+        var parts = name.split(":", 2);
+        var path = "/data/" + parts[0] + "/tags/item/" + parts[1] + ".json";
+        var input = MaterialAddon.class.getResourceAsStream(path);
+        if (input == null) throw new AssertionError("Missing item tag: " + path);
+        var group = new HashSet<String>();
+        try (var reader = new InputStreamReader(input, StandardCharsets.UTF_8)) {
+            for (var item : JsonParser.parseReader(reader).getAsJsonObject().getAsJsonArray("values")) {
+                group.add(item.getAsString());
+            }
+        } catch (IOException e) {
+            throw new UncheckedIOException(e);
         }
+        if (group.size() < 2) throw new AssertionError("Empty or incomplete group: " + name);
+        for (var item : group) {
+            var actual = results(server, item);
+            if (!actual.equals(group)) throw new AssertionError(item + " produced " + actual);
+        }
+        return group.size();
     }
 
     private static void verifyVanilla(MinecraftServer server, String input, String expected) {

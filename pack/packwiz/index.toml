@@ -245,6 +245,11 @@ hash = "81159c44cd5641a852d9877888c9433a1dfa180f6dd80f7d5b832466bd82c2e0"
 metafile = true
 
 [[files]]
+file = "mods/hexalia.pw.toml"
+hash = "86bc402d4f2a54347aa343074d7145c14fd2cc7ce99b48d6ec7215a539b00dcc"
+metafile = true
+
+[[files]]
 file = "mods/illager-invasion.pw.toml"
 hash = "7b60761f2dfb3c59cc23fce8ddc8f9c20d638a1dea877cf7bb41522fbcaaa142"
 metafile = true
@@ -267,6 +272,11 @@ metafile = true
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "2a4c05e8ee7ddcf138e36b85c9c9b6ad1146228bf761a30f645a1f975d3da68f"
+metafile = true
+
+[[files]]
+file = "mods/lavender.pw.toml"
+hash = "791c0f023815bc69920a1db7f98b5084ee54ffac56319ca256c924be776ea455"
 metafile = true
 
 [[files]]
@@ -470,6 +480,11 @@ hash = "e5899541eb2aa01bf35ba603192f3282d4ea28e66841d7f88dd647335570e0c2"
 metafile = true
 
 [[files]]
+file = "mods/owo-lib.pw.toml"
+hash = "81b9ba3fdfe4e0adca67a2720a36aeb314f3d9cb59209053b55fa7181f91181c"
+metafile = true
+
+[[files]]
 file = "mods/paladins-and-priests.pw.toml"
 hash = "7603007428eb9af3026689dda2f51dab7c949d92d1abdd2b1a59439f1e05ab5d"
 metafile = true
@@ -541,11 +556,15 @@ metafile = true
 
 [[files]]
 file = "mods/saltimbocca-chipped-brick-wool.jar"
-hash = "1b99ce94ad0b78a00037d739b02aa084d48d5e7b0cf863969e306deecffa4811"
+hash = "28c291bbe7eba1b929224c974186e089f9a3df23b293f1aa2f0776482a65e107"
 
 [[files]]
 file = "mods/saltimbocca-corn-recipe-fix.jar"
 hash = "bbcd7dd29c3f9f4deecc85596136808d5886b0d306660299b1de3d3b817e9ad0"
+
+[[files]]
+file = "mods/saltimbocca-guide.jar"
+hash = "eedbceb11737add821c02c9db39193723d11c68d011a2c3b6494974c2764bb3f"
 
 [[files]]
 file = "mods/searchables.pw.toml"

@@ -53,6 +53,11 @@ def main():
     local_mods.extend([recipe_fix, HERE / 'local-mods' / 'saltimbocca-chipped-brick-wool.jar'])
     if not local_mods[-1].is_file():
         p.error('Missing Chipped Brick & Wool; extract the complete pilot test archive')
+    if any(f['slug'] == 'lavender' for f in files):
+        guide = HERE / 'local-mods' / 'saltimbocca-guide.jar'
+        if not guide.is_file():
+            p.error('Missing Saltimbocca field guide; extract the complete server archive')
+        local_mods.append(guide)
     expected_names = {Path(f['path']).name for f in files} | {f.name for f in local_mods}
     unexpected = [f.name for f in mods.glob('*.jar') if f.name not in expected_names]
     if unexpected:

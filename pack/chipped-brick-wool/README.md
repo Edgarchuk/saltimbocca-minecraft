@@ -1,17 +1,22 @@
-# Saltimbocca: Chipped Brick & Wool
+# Saltimbocca: Chipped Materials
 
-Тестовый Fabric-аддон для Minecraft 1.21.1, Java 21 и Chipped 4.0.2. Проверен с Lili’s Pottery 1.0.3 и Meadow 1.4.13. Установите одинаковый JAR в `mods` на клиенте и сервере; в одиночной игре — только на клиенте. В Saltimbocca аддон автоматически поставляется и на клиент, и на сервер.
+Fabric-аддон 0.2.0 для Minecraft 1.21.1, Java 21 и Chipped 4.0.2. Поставляется в клиентском и серверном архивах Saltimbocca. Имя JAR, mod ID и два существующих registry ID сохранены.
 
-| Исходный материал | Вариант | Оригинальный рисунок Chipped | Верстак |
-|---|---|---|---|
-| `lilis_pottery:blue_bricks` | `saltimbocca_chipped_materials:offset_blue_bricks` | `chipped:offset_bricks_bricks` | Каменщика |
-| `meadow:tweed_wool` | `saltimbocca_chipped_materials:knitted_tweed_wool` | `chipped:knitted_white_wool` | Ткацкий |
+Генератор `expand.py` переносит 4 219 вариантов из `research/chipped-remaining`: кирпич и ткани, восстановленную сосну, древесину кактуса, камень, окна, кровлю и материалы из общего аудита. Для кактуса используются перенесённые модели из закреплённого JAR Chipped, а для кровли — геометрия источников Hearth & Timber. Дубли и записи с блокирующим статусом не регистрируются.
 
-Текстуры получены перекраской оригиналов Chipped по яркости в палитры исходных материалов, без изменения координат пикселей и альфа-канала. Рецепты добавляют две собственные группы `chipped:workbench`, а не заменяют штатные рецепты.
+У каждого исходного материала своя обратимая группа `chipped:workbench`. У дверей правильные две половины и один дроп; у двойных плит — два предмета. У соломы сохраняются стадии, пропитка и форма, а модификации поведения не затрагивают штатные блоки Hearth & Timber.
 
 ```sh
-bash pack/chipped-brick-wool/build.sh /path/to/bootstrapped-server "$PWD/pack/packwiz/mods/saltimbocca-chipped-brick-wool.jar"
+# JAVA_HOME должен указывать на Java 21. Оба экземпляра должны быть ранее запущены.
+bash pack/chipped-brick-wool/build.sh /path/to/fabric-server "$PWD/pack/packwiz/mods/saltimbocca-chipped-brick-wool.jar" /path/to/fabric-client/minecraft
+python3 -m unittest discover -s pack/chipped-brick-wool
 python3 pack/build.py
 ```
 
-`test/MaterialProbe.java` проверяет поиск рецепта тем же способом, что интерфейс Chipped. На отдельном сервере с полной сборкой, Wood Good и Stone Zone оба новых блока преобразовались в обе стороны без смешивания со штатными группами кирпича и шерсти. Проверенные рецепты осины и сланца продолжили работать. Сравнение показывает файлы текстур, а не рендер в клиенте.
+Чтобы обновить снимок моделей кактуса после проверки новой версии Chipped:
+
+```sh
+python3 pack/chipped-brick-wool/expand.py pack/chipped-brick-wool/cactus-models.zip /path/to/pinned-chipped.jar
+```
+
+`test/MaterialProbe.java` проверяет рецепты через тот же поиск, что меню Chipped. На отдельном сервере с полной сборкой проверены 4 412 входов: все узоры и исходные материалы, а также контрольные рецепты стандартного Chipped и Every Compat.

@@ -6,5 +6,6 @@ __pycache__/
 # First-party, reproducible mods included in the Packwiz index.
 !/pack/packwiz/mods/saltimbocca-corn-recipe-fix.jar
 !/pack/packwiz/mods/saltimbocca-chipped-brick-wool.jar
+!/pack/packwiz/mods/saltimbocca-guide.jar
 .env*
 .DS_Store

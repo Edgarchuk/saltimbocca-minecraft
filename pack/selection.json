@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.17-pilot",
+  "version": "0.1.18-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "side-overrides": {
@@ -69,6 +69,9 @@
       "Artifacts": "cTss6Iq4",
       "Lootr": "YEKG3CzF",
       "Exposure": "V8jUhCBa",
+      "Hexalia": "7YCANuYC",
+      "Lavender": "gdB0WW0x",
+      "oωo-lib": "JB1fLQnc",
       "AppleSkin": "b5ZiCjAr",
       "Final Breath": "8p9g1jWl",
       "Relics RPG": "N9LYLPCa",

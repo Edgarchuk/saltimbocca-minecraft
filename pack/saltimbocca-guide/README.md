@@ -2,10 +2,12 @@
 
 Русскоязычный полевой справочник для Minecraft **1.21.1 / Fabric**, без Java-кода. Версия аддона: **0.4.0**. Patchouli не нужен.
 
-## Установка в тестовый профиль
+В выпуске Saltimbocca `0.1.18-pilot` книга и её зависимости сразу входят в клиентский и серверный архивы. В игре сложите обычную книгу и семена пшеницы.
+
+## Отдельная установка в тестовый профиль 0.1.17-pilot
 
 1. Возьмите копию профиля Saltimbocca на Java 21 с Fabric Loader **0.20.1** (пин сборки). Не обновляйте моды Let’s Do: раздел рассчитан на версии из [`pack/packwiz/mods`](../packwiz/mods). Для отдельного сервера используйте тот же набор обязательных модов и там, и на клиенте.
-2. Добавьте [Hexalia 1.3.9 (7YCANuYC)](https://modrinth.com/mod/hexalia/version/7YCANuYC) и [Lavender 0.1.15+1.21 (gdB0WW0x)](https://modrinth.com/mod/lavender/version/gdB0WW0x): эти две версии не входят в текущий Packwiz. Установите их зависимости, в том числе [oωo-lib](https://modrinth.com/mod/owo-lib) для Lavender (в пробном профиле `0.12.15.4+1.21`), а для Hexalia — Fabric API, Architectury API и GeckoLib (берите версии из Packwiz). Сохраните Let’s Do Foundation и остальные зависимости модов сборки.
+2. Добавьте [Hexalia 1.3.9 (7YCANuYC)](https://modrinth.com/mod/hexalia/version/7YCANuYC) и [Lavender 0.1.15+1.21 (gdB0WW0x)](https://modrinth.com/mod/lavender/version/gdB0WW0x): эти две версии не входят в Packwiz 0.1.17-pilot. Установите их зависимости, в том числе [oωo-lib](https://modrinth.com/mod/owo-lib) для Lavender (в пробном профиле `0.12.15.4+1.21`), а для Hexalia — Fabric API, Architectury API и GeckoLib (берите версии из Packwiz). Сохраните Let’s Do Foundation и остальные зависимости модов сборки.
 3. Соберите JAR командой `bash pack/saltimbocca-guide/build.sh --jar-only` из корня репозитория. Положите [`dist/saltimbocca-guide.jar`](../../dist/saltimbocca-guide.jar) в `mods` тестового клиента и, если он есть, выделенного сервера. Замените старый JAR справочника, а не оставляйте оба.
 4. Сложите **обычную книгу + семена пшеницы** в любом порядке или получите книгу командой оператора:
 

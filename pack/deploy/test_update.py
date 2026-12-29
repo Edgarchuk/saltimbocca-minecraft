@@ -46,10 +46,12 @@ class UpdateTests(unittest.TestCase):
             package.writestr('local-mods/saltimbocca-player-pregen-0.3.0.jar', b'jar')
             package.writestr('local-mods/saltimbocca-corn-recipe-fix.jar', b'recipe fix')
             package.writestr('local-mods/saltimbocca-chipped-brick-wool.jar', b'chipped materials')
+            package.writestr('local-mods/saltimbocca-guide.jar', b'field guide')
             package.writestr('config/test.json', '{}')
         self.assertEqual(update.unpack(archive, dest, 'v0.1.8-pilot'), ['config/test.json'])
         self.assertEqual((dest / 'local-mods/saltimbocca-corn-recipe-fix.jar').read_bytes(), b'recipe fix')
         self.assertEqual((dest / 'local-mods/saltimbocca-chipped-brick-wool.jar').read_bytes(), b'chipped materials')
+        self.assertEqual((dest / 'local-mods/saltimbocca-guide.jar').read_bytes(), b'field guide')
         with self.assertRaises(ValueError):
             update.unpack(archive, dest, 'v0.1.9-pilot')
         with zipfile.ZipFile(archive, 'a') as package:

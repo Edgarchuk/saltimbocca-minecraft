@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "saltimbocca.chipped_materials.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ThatchMixin"],
+  "injectors": {"defaultRequire": 1}
+}

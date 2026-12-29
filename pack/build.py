@@ -6,6 +6,7 @@ import concurrent.futures
 import hashlib
 import json
 from pathlib import Path
+import runpy
 import subprocess
 import urllib.parse
 import zipfile
@@ -202,18 +203,38 @@ version = {q(f['version-id'])}
                                      for p in fix.rglob('*.json')], compression=zipfile.ZIP_STORED)
     fix_data = (editable / fix_path).read_bytes()
     tracked.append((fix_path, sha256(fix_data), False))
-    required_materials = {'6h2mVZcb', 'gMXSGm0f', 'rVL93Byz'}
+    # The imported models, recipe bases and thatch adapter are tied to these donor releases.
+    required_materials = {'6h2mVZcb', 'gMXSGm0f', 'rVL93Byz', '9GXlwg7m', 'JfyYsWKP', 'NAjB56fr',
+                          'U9SUH5a3', 'IZKgbWxy', 'Si1XB1sv', 'x49Odwme', 'hkiZ4529', 'qLOzS2MF', 'geZa9lJS'}
     if not required_materials.issubset(f['version-id'] for f in mods if set(f['sides']) == SIDES['both']):
-        raise ValueError('Recheck Chipped Brick & Wool before changing Chipped, Meadow or Lili’s Pottery')
+        raise ValueError('Recheck the Chipped material families before changing pinned donor mods')
     materials_path = 'mods/saltimbocca-chipped-brick-wool.jar'
     materials_data = (editable / materials_path).read_bytes()
-    materials_source = ROOT / 'chipped-brick-wool' / 'resources'
+    materials_dir = ROOT / 'chipped-brick-wool'
+    materials_source = materials_dir / 'resources'
+    expected_materials = {p.relative_to(materials_source).as_posix(): p.read_bytes()
+                          for p in materials_source.rglob('*') if p.is_file()}
+    expected_materials.update(runpy.run_path(str(materials_dir / 'expand.py'))['resources']())
     with zipfile.ZipFile(editable / materials_path) as jar:
-        if any(jar.read(p.relative_to(materials_source).as_posix()) != p.read_bytes()
-               for p in materials_source.rglob('*') if p.is_file()):
+        resources = {entry.filename for entry in jar.infolist() if not entry.is_dir()
+                     and not entry.filename.endswith('.class') and not entry.filename.startswith('META-INF/')}
+        if resources != expected_materials.keys() or any(jar.read(path) != data for path, data in expected_materials.items()):
             raise ValueError('Chipped Brick & Wool JAR does not match its source resources; rebuild it')
     tracked.append((materials_path, sha256(materials_data), False))
-    both_local_mods = [(fix_path, fix_data), (materials_path, materials_data)]
+    guide = ROOT / 'saltimbocca-guide'
+    guide_path = 'mods/saltimbocca-guide.jar'
+    guide_pins = {'7YCANuYC', 'gdB0WW0x', 'JB1fLQnc'}
+    if not guide_pins.issubset(f['version-id'] for f in mods if set(f['sides']) == SIDES['both']):
+        raise ValueError('Recheck the field guide before changing Hexalia, Lavender or oωo-lib')
+    guide_files = [guide / 'fabric.mod.json'] + [
+        p for folder in ('assets', 'data') for p in (guide / folder).rglob('*')
+        if p.is_file() and not p.name.startswith('.')
+    ]
+    zip_create(editable / guide_path, [(p.relative_to(guide).as_posix(), p.read_bytes(), 0o644)
+                                       for p in guide_files], compression=zipfile.ZIP_STORED)
+    guide_data = (editable / guide_path).read_bytes()
+    tracked.append((guide_path, sha256(guide_data), False))
+    both_local_mods = [(fix_path, fix_data), (materials_path, materials_data), (guide_path, guide_data)]
     cfgs, client_cfgs, server_cfgs = [], [], []
     for f in sorted(OVERRIDES.rglob('*')):
         if f.is_file():
