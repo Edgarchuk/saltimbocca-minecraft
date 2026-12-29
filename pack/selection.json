@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.21-pilot",
+  "version": "0.1.22-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "side-overrides": {
@@ -132,6 +132,8 @@
       "FerriteCore": "sOzRw3CG"
     },
     "server": {
+      "Village Spawn Point": "VXApkWmo",
+      "Starter Kit": "p8DPvKj0",
       "Countered's Settlement Roads": "u7OLSWhn",
       "Lithium": "N08Z8wog",
       "spark": "cALUj9l1",

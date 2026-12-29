@@ -106,6 +106,11 @@ hash = "080dff1104f5accc1ed28d83bffb78c264d3f4dab68e0a41a6d5bedd917ffa59"
 metafile = true
 
 [[files]]
+file = "mods/collective.pw.toml"
+hash = "1e1d4ffee6e213b255a09f7a37a2d49a655066a1adc7102ce926cc59b48c1a03"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "c6e6ea94479497815822d00190e6279bb0ecd17a60d757f93ab49d1807ee360b"
 metafile = true
@@ -658,6 +663,11 @@ hash = "f58be9fc28c0b854afec0a5d83aa5e126016b6dd9d741f9055b1540df8b1276d"
 metafile = true
 
 [[files]]
+file = "mods/starter-kit.pw.toml"
+hash = "e4ab9c81e91d23b162b2fe7ebfd926cc4b16573e399bc853b118bd266a0825c8"
+metafile = true
+
+[[files]]
 file = "mods/stone-zone.pw.toml"
 hash = "4eec9e5f0ee9bccb1d77e756bd0735c6c564e5b0776e5ad4c04dac2d9ff2bf22"
 metafile = true
@@ -705,6 +715,11 @@ metafile = true
 [[files]]
 file = "mods/via-romana.pw.toml"
 hash = "cbe0ec65b3f7c1f589db98c492aab09c9b02c0a3affffcde2fbcf704c3105ca1"
+metafile = true
+
+[[files]]
+file = "mods/village-spawn-point.pw.toml"
+hash = "594e33456aadf7c959bcec8a0d80d825547d8e0b9bf478cac7adba89e231c790"
 metafile = true
 
 [[files]]

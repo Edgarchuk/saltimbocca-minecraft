@@ -1,6 +1,12 @@
-# Saltimbocca Vanilla+ 0.1.21-pilot
+# Saltimbocca Vanilla+ 0.1.22-pilot
 
-Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. [Примечания к выпуску](../release-notes/v0.1.21-pilot.md) · [Выпуск и автообновление](deploy/README.md).
+Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. [Примечания к выпуску](../release-notes/v0.1.22-pilot.md) · [Выпуск и автообновление](deploy/README.md).
+
+[Village Spawn Point 6.1](https://modrinth.com/mod/village-spawn-point/version/VXApkWmo) и его библиотека Collective добавлены только на сервер. Мод выбирает деревню для общего спавна при создании нового мира; спавн существующего мира не переносится.
+
+Серверный [Starter Kit 9.3](https://modrinth.com/mod/starter-kit/version/p8DPvKj0) выдаёт при первом входе 6 хлеба, Antique Atlas и «Книгу Сальтимбокки». Набор не выдаётся повторно после смерти. Состав можно менять в [пресете](overrides/server/config/serilum/starterkit/kits/Saltimbocca.txt).
+
+## Предыдущий выпуск 0.1.21-pilot
 
 Серверный [Countered’s Settlement Roads](https://modrinth.com/mod/countereds-settlement-roads/version/u7OLSWhn) заменяет RoadArchitect и строит дороги между деревнями при генерации новых чанков. Старые чанки не пересоздаются. Перед запуском поставьте прегенерацию на паузу.
 
@@ -24,7 +30,7 @@ Loot & Explore и Illager Invasion заменяют Draugr Invasion на кли�
 
 RoadArchitect строит сеть между ближайшими деревнями из земляных тропинок, на которых Path Exponential ускоряет пеших игроков и ездовых животных. Via Romana добавляет быстрое перемещение по табличкам после записи маршрута с картой мода. RoadArchitect и Via Romana устанавливаются на клиент и сервер. Не рассчитывайте на автоматическую прокладку дорог в уже сгенерированных чанках; перед обновлением сохраните резервную копию мира.
 
-Собрать локально: `python3 pack/build.py`. Архивы текущей версии: `dist/saltimbocca-0.1.21-pilot.mrpack` и `dist/saltimbocca-0.1.21-pilot-server.zip`. Для серверного архива с Idle Pregen 0.3.0 передайте `--pregen-jar /путь/к/saltimbocca-player-pregen-0.3.0.jar`. Для основного сервера используйте штатное автообновление из GitHub Releases.
+Собрать локально: `python3 pack/build.py`. Архивы текущей версии: `dist/saltimbocca-0.1.22-pilot.mrpack` и `dist/saltimbocca-0.1.22-pilot-server.zip`. Для серверного архива с Idle Pregen 0.3.0 передайте `--pregen-jar /путь/к/saltimbocca-player-pregen-0.3.0.jar`. Для основного сервера используйте штатное автообновление из GitHub Releases.
 
 ## Предыдущий выпуск 0.1.15-pilot
 

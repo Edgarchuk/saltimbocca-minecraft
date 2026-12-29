@@ -1,0 +1,5 @@
+{
+  "giveStarterKitOnFirstJoin": true,
+  "giveStarterKitOnRespawn": false,
+  "addExistingItemsAfterKitSet": true
+}

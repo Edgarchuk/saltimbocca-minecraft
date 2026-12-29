@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.21-pilot",
+  "version": "0.1.22-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "files": [
@@ -437,6 +437,25 @@
       },
       "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar",
       "size": 1157952,
+      "root": false
+    },
+    {
+      "path": "mods/collective-1.21.1-9.9.jar",
+      "slug": "collective",
+      "name": "Collective",
+      "project-id": "e0M1UDsY",
+      "version-id": "c2IhornM",
+      "version": "1.21.1-9.9-fabric+forge+neo",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha1": "5a287e03247d587dd79fdf86cb95541ab90bcb8a",
+        "sha512": "d1133550089b11e1822512f4030a9b2d5a9ef8b48c9019de1a4b95fa9013f4be04af83b166e63af7620d14f003c93eebeb38ffe4e595cd53e89d0aaed823d808"
+      },
+      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/c2IhornM/collective-1.21.1-9.9.jar",
+      "size": 1808486,
       "root": false
     },
     {
@@ -2621,6 +2640,25 @@
       "root": true
     },
     {
+      "path": "mods/starterkit-1.21.1-9.3.jar",
+      "slug": "starter-kit",
+      "name": "Starter Kit",
+      "project-id": "6L3ydNi8",
+      "version-id": "p8DPvKj0",
+      "version": "1.21.1-9.3-fabric+forge+neo",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha512": "edfe0f3cbf3149267e421dc1bdc3abcfed2d1328a367ef7b35d4acf5e86c4663d1ad151a572770a7f005c7d8735ccce867c71f62203eda0e8cf789adb316a909",
+        "sha1": "383b56ecf48c5b2503e699874e62924162e5ad50"
+      },
+      "url": "https://cdn.modrinth.com/data/6L3ydNi8/versions/p8DPvKj0/starterkit-1.21.1-9.3.jar",
+      "size": 296511,
+      "root": true
+    },
+    {
       "path": "mods/stonezone-1.21-2.11.23-fabric.jar",
       "slug": "stone-zone",
       "name": "Every Compat (Stone Zone)",
@@ -2817,6 +2855,25 @@
       },
       "url": "https://cdn.modrinth.com/data/FVToiKwr/versions/fmaeNE42/via_romana-3.0.3%2B1.21.1-fabric.jar",
       "size": 2814530,
+      "root": true
+    },
+    {
+      "path": "mods/villagespawnpoint-1.21.1-6.1.jar",
+      "slug": "village-spawn-point",
+      "name": "Village Spawn Point",
+      "project-id": "KplTt9Ku",
+      "version-id": "VXApkWmo",
+      "version": "1.21.1-6.1-fabric+forge+neo",
+      "channel": "release",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha512": "e24ce528d8238d33b6f100e935f6ba0d88cf27eab554b57c8c778b00a49a0340d228872a7a1dc4245dc7dcece5dd5b978268a6392100f758f0eb5d21412cd89a",
+        "sha1": "529f400f31d7027b6fc2f7e7f9f2d01eae1a1be0"
+      },
+      "url": "https://cdn.modrinth.com/data/KplTt9Ku/versions/VXApkWmo/villagespawnpoint-1.21.1-6.1.jar",
+      "size": 59510,
       "root": true
     },
     {
