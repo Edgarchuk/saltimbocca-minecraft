@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="$lang$">
+<head>
+<meta charset="utf-8">
+<title>$pagetitle$</title>
+<style>
+@page { size: 165mm 240mm; margin: 16mm; }
+@page archive { size: 240mm 165mm; margin: 10mm; }
+:root { color-scheme: light; }
+body { margin: 0; color: #242d26; font: 10pt/1.39 Georgia, serif; }
+h1, h2 { color: #244e3e; line-height: 1.15; text-wrap: balance; }
+h1 { margin: 0 0 4mm; font-size: 23pt; break-after: avoid; }
+h2 { margin: 3.6mm 0 1.25mm; font-size: 12.5pt; break-after: avoid; }
+p { margin: 0 0 1.9mm; orphans: 2; widows: 2; text-wrap: pretty; }
+a { color: #244e3e; text-decoration-thickness: 0.75px; }
+.cover { padding: 46mm 8mm 8mm; border-top: 2mm solid #244e3e; break-after: page; }
+.cover h1 { margin-top: 10mm; font-size: 38pt; }
+.cover p:first-child { color: #775424; font: bold 8pt/1.5 system-ui, sans-serif; letter-spacing: 0.12em; }
+.cover p:last-child { margin-top: 18mm; }
+.new-page { break-before: page; }
+nav ul { margin: 0; padding-inline-start: 4mm; list-style: none; }
+nav > ul { padding-inline-start: 0; }
+nav > ul > li { margin-block: 0 1.5mm; }
+nav > ul > li > a { font-weight: bold; }
+nav li { line-height: 1.23; }
+.intro { margin-block-start: 4mm; }
+code { font-size: 0.9em; overflow-wrap: anywhere; }
+.capture { page: archive; break-inside: avoid; }
+.capture + .capture { break-before: page; }
+.capture p { color: #48554a; }
+.capture img { display: block; width: auto; height: auto; max-width: 100%; max-height: 120mm; margin: 3mm auto 0; }
+</style>
+</head>
+<body>
+<main>
+$if(toc)$
+<header class="cover">
+<p>SALTIMBOCCA / ПОЛЕВОЙ СПРАВОЧНИК</p>
+<h1>Книга Сальтимбокки</h1>
+<p>Травяная магия, фермерская кухня и дорога.</p>
+<p><strong>Издание для чтения</strong> · Minecraft 1.21.1 / Fabric</p>
+</header>
+<nav aria-labelledby="contents-title">
+<h1 id="contents-title">Оглавление</h1>
+$table-of-contents$
+</nav>
+$endif$
+$body$
+</main>
+</body>
+</html>
