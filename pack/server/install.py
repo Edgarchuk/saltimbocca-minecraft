@@ -50,7 +50,9 @@ def main():
     recipe_fix = HERE / 'local-mods' / 'saltimbocca-corn-recipe-fix.jar'
     if not recipe_fix.is_file():
         p.error('Missing Corn Expansion recipe fix; extract the complete pilot test archive')
-    local_mods.append(recipe_fix)
+    local_mods.extend([recipe_fix, HERE / 'local-mods' / 'saltimbocca-chipped-brick-wool.jar'])
+    if not local_mods[-1].is_file():
+        p.error('Missing Chipped Brick & Wool; extract the complete pilot test archive')
     expected_names = {Path(f['path']).name for f in files} | {f.name for f in local_mods}
     unexpected = [f.name for f in mods.glob('*.jar') if f.name not in expected_names]
     if unexpected:

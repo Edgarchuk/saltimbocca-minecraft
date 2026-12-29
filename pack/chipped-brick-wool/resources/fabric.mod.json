@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "saltimbocca_chipped_materials",
+  "version": "0.1.0",
+  "name": "Saltimbocca: Chipped Brick & Wool",
+  "environment": "*",
+  "entrypoints": {"main": ["saltimbocca.chipped_materials.MaterialAddon"]},
+  "depends": {
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "chipped": "4.0.2",
+    "meadow": "*",
+    "lilis_pottery": "*"
+  }
+}

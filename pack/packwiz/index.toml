@@ -540,6 +540,10 @@ hash = "f71faf69b34a6493534415a4a16e08c54a210affef631542d3d41add4e6b8e79"
 metafile = true
 
 [[files]]
+file = "mods/saltimbocca-chipped-brick-wool.jar"
+hash = "1b99ce94ad0b78a00037d739b02aa084d48d5e7b0cf863969e306deecffa4811"
+
+[[files]]
 file = "mods/saltimbocca-corn-recipe-fix.jar"
 hash = "bbcd7dd29c3f9f4deecc85596136808d5886b0d306660299b1de3d3b817e9ad0"
 

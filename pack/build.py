@@ -202,6 +202,18 @@ version = {q(f['version-id'])}
                                      for p in fix.rglob('*.json')], compression=zipfile.ZIP_STORED)
     fix_data = (editable / fix_path).read_bytes()
     tracked.append((fix_path, sha256(fix_data), False))
+    required_materials = {'6h2mVZcb', 'gMXSGm0f', 'rVL93Byz'}
+    if not required_materials.issubset(f['version-id'] for f in mods if set(f['sides']) == SIDES['both']):
+        raise ValueError('Recheck Chipped Brick & Wool before changing Chipped, Meadow or Lili’s Pottery')
+    materials_path = 'mods/saltimbocca-chipped-brick-wool.jar'
+    materials_data = (editable / materials_path).read_bytes()
+    materials_source = ROOT / 'chipped-brick-wool' / 'resources'
+    with zipfile.ZipFile(editable / materials_path) as jar:
+        if any(jar.read(p.relative_to(materials_source).as_posix()) != p.read_bytes()
+               for p in materials_source.rglob('*') if p.is_file()):
+            raise ValueError('Chipped Brick & Wool JAR does not match its source resources; rebuild it')
+    tracked.append((materials_path, sha256(materials_data), False))
+    both_local_mods = [(fix_path, fix_data), (materials_path, materials_data)]
     cfgs, client_cfgs, server_cfgs = [], [], []
     for f in sorted(OVERRIDES.rglob('*')):
         if f.is_file():
@@ -243,12 +255,12 @@ fabric = {q(lock['fabric-loader'])}
                      for f in mods if f.get('source') != 'curseforge']}
     prefix = 'saltimbocca-' + lock['version']
     zip_create(dist / (prefix + '.mrpack'), [('modrinth.index.json', json.dumps(idx, ensure_ascii=False, indent=2).encode(), 0o644)] +
-               [('overrides/' + fix_path, fix_data, 0o644)] +
+               [('overrides/' + path, data, 0o644) for path, data in both_local_mods] +
                [('overrides/' + p, data, mode) for p, data, mode in cfgs] +
                [('client-overrides/' + p, data, mode) for p, data, mode in client_cfgs] +
                [('server-overrides/' + p, data, mode) for p, data, mode in server_cfgs])
     server = ROOT / 'server'
-    local_mods = [('local-mods/' + Path(fix_path).name, fix_data, 0o644)]
+    local_mods = [('local-mods/' + Path(path).name, data, 0o644) for path, data in both_local_mods]
     if pregen_jar is not None:
         metadata = read_json(ROOT / 'player-pregen' / 'fabric.mod.json')
         with zipfile.ZipFile(pregen_jar) as jar:
