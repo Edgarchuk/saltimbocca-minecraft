@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.20-pilot",
+  "version": "0.1.21-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "files": [
@@ -475,6 +475,25 @@
       },
       "url": "https://cdn.modrinth.com/data/iDyqnQLT/versions/i2dHlstR/coolrain-1.4.0-1.21.1.jar",
       "size": 4134713,
+      "root": true
+    },
+    {
+      "path": "mods/Settlement Roads v3.1.0-beta.1-1.21.1-fabric.jar",
+      "slug": "countereds-settlement-roads",
+      "name": "Countered's Settlement Roads",
+      "project-id": "rrAGfOzL",
+      "version-id": "u7OLSWhn",
+      "version": "3.1.0-beta.1",
+      "channel": "beta",
+      "sides": [
+        "server"
+      ],
+      "hashes": {
+        "sha1": "4d37c4481394559ea3b601b3286d1e3ed37f26da",
+        "sha512": "0f5f442059afb3331fcd85600cd05634a0671717012b544b7700d8bf66acfe2a074f3bd03a2c60093569fd14d8f038d85ac51496733476787214077d83632997"
+      },
+      "url": "https://cdn.modrinth.com/data/rrAGfOzL/versions/u7OLSWhn/Settlement%20Roads%20v3.1.0-beta.1-1.21.1-fabric.jar",
+      "size": 687062,
       "root": true
     },
     {
@@ -2210,26 +2229,6 @@
       "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/Hf91FuVF/resourcefullib-fabric-1.21-3.0.12.jar",
       "size": 485586,
       "root": false
-    },
-    {
-      "path": "mods/roadarchitect-1.6.6-fabric+1.21.1.jar",
-      "slug": "roadarchitect",
-      "name": "RoadArchitect",
-      "project-id": "dLRvLyY3",
-      "version-id": "SRa3N6UF",
-      "version": "1.6.6-fabric",
-      "channel": "release",
-      "sides": [
-        "client",
-        "server"
-      ],
-      "hashes": {
-        "sha512": "b48dbb012bdc380120075425791d187b5713e3b0e014279136fee50363ce7e8ed083ef490fdec333dc4bbc34734329b45615bad5e2fd94a980fcab7668810c0e",
-        "sha1": "bf72bac35915a364e8ec04967a4bf3eba1831014"
-      },
-      "url": "https://cdn.modrinth.com/data/dLRvLyY3/versions/SRa3N6UF/roadarchitect-1.6.6-fabric%2B1.21.1.jar",
-      "size": 1255462,
-      "root": true
     },
     {
       "path": "mods/rogues-fabric-3.1.3+1.21.1.jar",

@@ -1,6 +1,10 @@
-# Saltimbocca Vanilla+ 0.1.20-pilot
+# Saltimbocca Vanilla+ 0.1.21-pilot
 
-Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. [Примечания к выпуску](../release-notes/v0.1.20-pilot.md) · [Выпуск и автообновление](deploy/README.md).
+Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. [Примечания к выпуску](../release-notes/v0.1.21-pilot.md) · [Выпуск и автообновление](deploy/README.md).
+
+Серверный [Countered’s Settlement Roads](https://modrinth.com/mod/countereds-settlement-roads/version/u7OLSWhn) заменяет RoadArchitect и строит дороги между деревнями при генерации новых чанков. Старые чанки не пересоздаются. Перед запуском поставьте прегенерацию на паузу.
+
+## Предыдущий выпуск 0.1.20-pilot
 
 [Fabric Tailor 2.5.0](https://modrinth.com/mod/fabrictailor/version/UDZdkBPN) включён в клиентскую и серверную сборки. На клиенте клавиша `K` по умолчанию открывает экран смены скина, где можно выбрать PNG с компьютера. Без мода на клиенте доступна команда `/skin`.
 
@@ -20,7 +24,7 @@ Loot & Explore и Illager Invasion заменяют Draugr Invasion на кли�
 
 RoadArchitect строит сеть между ближайшими деревнями из земляных тропинок, на которых Path Exponential ускоряет пеших игроков и ездовых животных. Via Romana добавляет быстрое перемещение по табличкам после записи маршрута с картой мода. RoadArchitect и Via Romana устанавливаются на клиент и сервер. Не рассчитывайте на автоматическую прокладку дорог в уже сгенерированных чанках; перед обновлением сохраните резервную копию мира.
 
-Собрать локально: `python3 pack/build.py`. Архивы текущей версии: `dist/saltimbocca-0.1.20-pilot.mrpack` и `dist/saltimbocca-0.1.20-pilot-server.zip`. Для серверного архива с Idle Pregen 0.3.0 передайте `--pregen-jar /путь/к/saltimbocca-player-pregen-0.3.0.jar`. Для основного сервера используйте штатное автообновление из GitHub Releases.
+Собрать локально: `python3 pack/build.py`. Архивы текущей версии: `dist/saltimbocca-0.1.21-pilot.mrpack` и `dist/saltimbocca-0.1.21-pilot-server.zip`. Для серверного архива с Idle Pregen 0.3.0 передайте `--pregen-jar /путь/к/saltimbocca-player-pregen-0.3.0.jar`. Для основного сервера используйте штатное автообновление из GitHub Releases.
 
 ## Предыдущий выпуск 0.1.15-pilot
 
@@ -49,7 +53,7 @@ Hands-On Let’s Do и его зависимость Diegesis API удалены
 
 ## Что в пилоте
 
-Loot & Explore, Illager Invasion, Elder Scrolls Core, Artifacts, Lootr, Relics RPG + More Relics, все 13 отобранных классовых модов и четыре LNE-аддона, Let’s Do, Tectonic, дороги RoadArchitect с ускорением Path Exponential, книжный атлас с выключенным HUD, звук и анимации. DH включён с обеих сторон; Chunky — серверный запасной прегенератор. Нет Waystones, приватов и Voxy. Let’s Do Legacy 1.0.3 исключён: падение на регистрации сети через Architectury 13.0.11 и 13.0.12. Остальные 18 модулей Let’s Do из списка оставлены.
+Loot & Explore, Illager Invasion, Elder Scrolls Core, Artifacts, Lootr, Relics RPG + More Relics, все 13 отобранных классовых модов и четыре LNE-аддона, Let’s Do, Tectonic, дороги Countered’s Settlement Roads и ускорение на подходящих блоках от Path Exponential, книжный атлас с выключенным HUD, звук и анимации. DH включён с обеих сторон; Chunky — серверный запасной прегенератор. Нет Waystones, приватов и Voxy. Let’s Do Legacy 1.0.3 исключён: падение на регистрации сети через Architectury 13.0.11 и 13.0.12. Остальные 18 модулей Let’s Do из списка оставлены.
 
 ## Русский язык
 

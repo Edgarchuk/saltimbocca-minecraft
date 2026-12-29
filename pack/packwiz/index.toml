@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/roadarchitect.json"
-hash = "5329e488b87d279316d0e18a1f8c0b27cc307ac5a9c520229b5647f9aa65396e"
-
-[[files]]
 file = "mods/aa4-atlas.pw.toml"
 hash = "cc70fb82697e6b5f4871c866abc7ef37c582f0faa041881888fd57de9f1a013c"
 metafile = true
@@ -117,6 +113,11 @@ metafile = true
 [[files]]
 file = "mods/coolrain.pw.toml"
 hash = "49d517653ad68b911790f418680b1c15f1a9e29a57c8e9acc5807cefad739374"
+metafile = true
+
+[[files]]
+file = "mods/countereds-settlement-roads.pw.toml"
+hash = "01803545ce1d7f58be2466669a84cde69f990afa06ee0e3ac68b196555dfb86e"
 metafile = true
 
 [[files]]
@@ -542,11 +543,6 @@ metafile = true
 [[files]]
 file = "mods/resourceful-lib.pw.toml"
 hash = "d5585aeedf7e26bb9ead7b08a30e98f34aebafcfcb17029f87acad11b3571d10"
-metafile = true
-
-[[files]]
-file = "mods/roadarchitect.pw.toml"
-hash = "1058435a08df07aba4b1705a68847e32576b5b3f4a059ef7e088bbc14f0c0558"
 metafile = true
 
 [[files]]

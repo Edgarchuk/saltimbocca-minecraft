@@ -1,0 +1,5 @@
+{
+  "avoidLoadedChunks": true,
+  "pathfindingThreads": 2,
+  "enablePoiSpurTrails": false
+}
