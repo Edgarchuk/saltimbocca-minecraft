@@ -1,0 +1,13 @@
+name = "EMF Compat: Better Combat"
+filename = "emf_compat_better_combat_fabric_1.21.1_2.1.2.jar"
+side = "client"
+pin = true
+
+[download]
+url = "https://cdn.modrinth.com/data/Smytm33T/versions/Cs1YnHc2/emf_compat_better_combat_fabric_1.21.1_2.1.2.jar"
+hash-format = "sha512"
+hash = "4434abbd0b38f030945246c751a645a9a207aa2d199f39789ea711a0a61fd7e37522babd13d3e31eb9b1250b5cb46e7d83e2a9bc0c4fc518b7916b4ced402b94"
+
+[update.modrinth]
+mod-id = "Smytm33T"
+version = "Cs1YnHc2"

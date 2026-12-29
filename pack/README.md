@@ -1,6 +1,10 @@
-# Saltimbocca Vanilla+ 0.1.18-pilot
+# Saltimbocca Vanilla+ 0.1.19-pilot
 
-Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. [Примечания к выпуску](../release-notes/v0.1.18-pilot.md) · [Выпуск и автообновление](deploy/README.md).
+Minecraft 1.21.1 · Fabric 0.20.1 · Java 21. [Примечания к выпуску](../release-notes/v0.1.19-pilot.md) · [Выпуск и автообновление](deploy/README.md).
+
+Better Combat 2.4.0 установлен на клиент и сервер. Обычные взмахи от первого лица оставлены Punchy, а от третьего лица Better Combat работает с Fresh Animations: Player Extension через EMF Compat. Для устранения задержки при входе убраны JEI и Mouse Wheelie, оставлен EMI, а предметы Every Compat больше не дублируются во вкладках других модов.
+
+## Предыдущий выпуск 0.1.18-pilot
 
 В выпуск включены «Книга Сальтимбокки» и все 4 219 подготовленных вариантов Chipped: кирпич, ткани, дерево, камень, стекло и кровля.
 
@@ -12,7 +16,7 @@ Loot & Explore и Illager Invasion заменяют Draugr Invasion на кли�
 
 RoadArchitect строит сеть между ближайшими деревнями из земляных тропинок, на которых Path Exponential ускоряет пеших игроков и ездовых животных. Via Romana добавляет быстрое перемещение по табличкам после записи маршрута с картой мода. RoadArchitect и Via Romana устанавливаются на клиент и сервер. Не рассчитывайте на автоматическую прокладку дорог в уже сгенерированных чанках; перед обновлением сохраните резервную копию мира.
 
-Собрать локально: `python3 pack/build.py`. Архивы текущей версии: `dist/saltimbocca-0.1.18-pilot.mrpack` и `dist/saltimbocca-0.1.18-pilot-server.zip`. Для серверного архива с Idle Pregen 0.3.0 передайте `--pregen-jar /путь/к/saltimbocca-player-pregen-0.3.0.jar`. Для основного сервера используйте штатное автообновление из GitHub Releases.
+Собрать локально: `python3 pack/build.py`. Архивы текущей версии: `dist/saltimbocca-0.1.19-pilot.mrpack` и `dist/saltimbocca-0.1.19-pilot-server.zip`. Для серверного архива с Idle Pregen 0.3.0 передайте `--pregen-jar /путь/к/saltimbocca-player-pregen-0.3.0.jar`. Для основного сервера используйте штатное автообновление из GitHub Releases.
 
 ## Предыдущий выпуск 0.1.15-pilot
 

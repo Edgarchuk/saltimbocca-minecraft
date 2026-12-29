@@ -70,6 +70,11 @@ hash = "a2be5f7be22ed8bdfa8f6ff10d27bbb02674a19002e7c4ca54c72a9c9567c0da"
 metafile = true
 
 [[files]]
+file = "mods/better-combat.pw.toml"
+hash = "ac3a74c0c635ade6f0bc2d973aaf0e9f30b9aeaec58242f4fa0d4fe900e9afbd"
+metafile = true
+
+[[files]]
 file = "mods/biolith.pw.toml"
 hash = "3445015f7537df9c24454540e239dc3453cc9249bbddf51c7973a9b097490614"
 metafile = true
@@ -142,6 +147,16 @@ metafile = true
 [[files]]
 file = "mods/elemental-wizards-rpg.pw.toml"
 hash = "f0f14f92e52545ea259150bec9b78a18b5945638ecfe8d5b48fe3003aa793b99"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-better-combat.pw.toml"
+hash = "ef2cbe1230c1fb50f3e8e433d15a3f3e32249a297e0e78fdabe64e5572ac9f1d"
+metafile = true
+
+[[files]]
+file = "mods/emf-compat-core.pw.toml"
+hash = "7975e9a1c2d5b8155f51fedcb022a5a50ac61ead4517584d978ca15baef40c5d"
 metafile = true
 
 [[files]]
@@ -262,11 +277,6 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "6aca001974d164a43dea46a195b8e7fe1bc287c2bba421b7619f529dfad1e146"
-metafile = true
-
-[[files]]
-file = "mods/jei.pw.toml"
-hash = "be0a63df3f93a7bda3013dec867bdc0267039bc0e858e89c11cd2e6b5cb05a19"
 metafile = true
 
 [[files]]
@@ -445,11 +455,6 @@ hash = "99ebcc0e53d52ebd9a6229ca947855cfadddb17020fa6af57fa9095e3490fd18"
 metafile = true
 
 [[files]]
-file = "mods/mezzconfig.pw.toml"
-hash = "47cae19d8b880293660f9e0bb7c30b34f65a0bcebec728857c5ac765b4000d96"
-metafile = true
-
-[[files]]
 file = "mods/midnightlib.pw.toml"
 hash = "ece8ad46338b655c9485df8acb8833729ebf09aeeca990c82d6c190e890cd008"
 metafile = true
@@ -472,11 +477,6 @@ metafile = true
 [[files]]
 file = "mods/more-rpg-library.pw.toml"
 hash = "ef39e9bb6aba36e308b2e169f2e51d0507ede93e0010100920142717e969fede"
-metafile = true
-
-[[files]]
-file = "mods/mouse-wheelie.pw.toml"
-hash = "e5899541eb2aa01bf35ba603192f3282d4ea28e66841d7f88dd647335570e0c2"
 metafile = true
 
 [[files]]

@@ -1,6 +1,6 @@
 {
   "name": "Saltimbocca Vanilla+",
-  "version": "0.1.18-pilot",
+  "version": "0.1.19-pilot",
   "minecraft": "1.21.1",
   "fabric-loader": "0.20.1",
   "files": [
@@ -260,6 +260,26 @@
       },
       "url": "https://cdn.modrinth.com/data/8hqOZzxM/versions/aGhHftpF/berserker_rpg-fabric-3.2.2%2B1.21.1.jar",
       "size": 624878,
+      "root": true
+    },
+    {
+      "path": "mods/bettercombat-fabric-2.4.0+1.21.1.jar",
+      "slug": "better-combat",
+      "name": "Better Combat",
+      "project-id": "5sy6g3kz",
+      "version-id": "JJQpBecL",
+      "version": "2.4.0+1.21.1-fabric",
+      "channel": "release",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "hashes": {
+        "sha1": "38d1d1f22e9255092baf85abf93a3b9746fa6ed1",
+        "sha512": "b6cad9d368a4b0647e0b9949106660f33446c3af41d3343b410d82e6288ec50d174f0773c6ac454638ebcb131fbb33ec4372d76a493435a70cb74a3b978bb311"
+      },
+      "url": "https://cdn.modrinth.com/data/5sy6g3kz/versions/JJQpBecL/bettercombat-fabric-2.4.0%2B1.21.1.jar",
+      "size": 930023,
       "root": true
     },
     {
@@ -593,6 +613,44 @@
       },
       "url": "https://cdn.modrinth.com/data/PeZ4h4i0/versions/9s4F2FkO/elemental_wizards_rpg-fabric-3.2.3%2B1.21.1.jar",
       "size": 1382375,
+      "root": true
+    },
+    {
+      "path": "mods/emf_compat_better_combat_fabric_1.21.1_2.1.2.jar",
+      "slug": "emf-compat-better-combat",
+      "name": "EMF Compat: Better Combat",
+      "project-id": "Smytm33T",
+      "version-id": "Cs1YnHc2",
+      "version": "2.1.2",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "e3529c09f766077f7d3912f4d5e38b0f8b171261",
+        "sha512": "4434abbd0b38f030945246c751a645a9a207aa2d199f39789ea711a0a61fd7e37522babd13d3e31eb9b1250b5cb46e7d83e2a9bc0c4fc518b7916b4ced402b94"
+      },
+      "url": "https://cdn.modrinth.com/data/Smytm33T/versions/Cs1YnHc2/emf_compat_better_combat_fabric_1.21.1_2.1.2.jar",
+      "size": 170084,
+      "root": true
+    },
+    {
+      "path": "mods/emf_compat_core_fabric_1.21.1_2.4.0.jar",
+      "slug": "emf-compat-core",
+      "name": "EMF Compat: Core",
+      "project-id": "hbGct5uU",
+      "version-id": "7MFYnOJV",
+      "version": "2.4.0",
+      "channel": "release",
+      "sides": [
+        "client"
+      ],
+      "hashes": {
+        "sha1": "b7241dd9405914d6c3eed1f9e874ac6d427999e0",
+        "sha512": "caf13063b2392bb47f6ca41a10564b8fe36ed6e693ef792343958a60dc960550cef9d1be5cf28b47e0d649e51633ad7dd3ec86c08d7d89db42b90ab9dcae1324"
+      },
+      "url": "https://cdn.modrinth.com/data/hbGct5uU/versions/7MFYnOJV/emf_compat_core_fabric_1.21.1_2.4.0.jar",
+      "size": 194278,
       "root": true
     },
     {
@@ -1099,25 +1157,6 @@
       },
       "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/adpNvTZS/Jade-1.21.1-Fabric-15.10.6.jar",
       "size": 740746,
-      "root": true
-    },
-    {
-      "path": "mods/jei-1.21.1-fabric-19.76.1.484.jar",
-      "slug": "jei",
-      "name": "Just Enough Items (JEI)",
-      "project-id": "u6dRKJwZ",
-      "version-id": "VCxABAyw",
-      "version": "19.76.1.484",
-      "channel": "release",
-      "sides": [
-        "client"
-      ],
-      "hashes": {
-        "sha1": "657edddc98fa3e387426548d0079aec60a803dbf",
-        "sha512": "8751468c71ff32b9e6f34a9826cefb971ba84981965e76e6cec10fa65aaa22fb2daaded42aa3a8983077917c1e3dd716b180be47ea8b7a4f0b70bc2a2a98edb2"
-      },
-      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/VCxABAyw/jei-1.21.1-fabric-19.76.1.484.jar",
-      "size": 7141160,
       "root": true
     },
     {
@@ -1817,25 +1856,6 @@
       "root": true
     },
     {
-      "path": "mods/mezz_config-1.21.1-fabric-0.7.6.jar",
-      "slug": "mezzconfig",
-      "name": "MezzConfig",
-      "project-id": "7tEfOcA7",
-      "version-id": "PX8ilsBA",
-      "version": "0.7.6",
-      "channel": "beta",
-      "sides": [
-        "client"
-      ],
-      "hashes": {
-        "sha1": "3e07ce752e802e66b4caf052cce88e676573851f",
-        "sha512": "282826b74c87e2e6d5d15ae56de8d38f10474f16d42c20e437ccbcc1690fd5394fc655e6fad7c9c813089661a40e3417290bae192e22cfea4d6c0de6326cf7cf"
-      },
-      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/PX8ilsBA/mezz_config-1.21.1-fabric-0.7.6.jar",
-      "size": 395153,
-      "root": false
-    },
-    {
       "path": "mods/midnightlib-fabric-1.9.3+1.21.1.jar",
       "slug": "midnightlib",
       "name": "MidnightLib",
@@ -1933,25 +1953,6 @@
       "url": "https://cdn.modrinth.com/data/Wkc3lwHo/versions/TdQ9DlJj/mrpg-lib-fabric-2.8.4%2B1.21.1.jar",
       "size": 2461629,
       "root": false
-    },
-    {
-      "path": "mods/mouse-wheelie-1.16.7+mc1.21.1.jar",
-      "slug": "mouse-wheelie",
-      "name": "Mouse Wheelie",
-      "project-id": "u5Ic2U1u",
-      "version-id": "aEN4O6Ig",
-      "version": "1.16.7+mc1.21.1",
-      "channel": "release",
-      "sides": [
-        "client"
-      ],
-      "hashes": {
-        "sha512": "dda025b0a184dddb3f3b24aa91fd01542a909657453e22157d2a8870ac9d4edf70518911e8fa2434422690d4cce20cc92b874b8a46336ba84c73b64f7756d33e",
-        "sha1": "bd96fefe0a2d91ec268c5255706e93140d1bdcfc"
-      },
-      "url": "https://cdn.modrinth.com/data/u5Ic2U1u/versions/aEN4O6Ig/mouse-wheelie-1.16.7%2Bmc1.21.1.jar",
-      "size": 1145262,
-      "root": true
     },
     {
       "path": "mods/owo-lib-0.12.15.4+1.21.jar",
